@@ -710,9 +710,18 @@ function renderSentiment() {
     return;
   }
   if (el) { el.textContent = SENT.composite; el.style.color = SENT.color || 'var(--txt-1)'; }
-  if (lab) { lab.textContent = SENT.label.toUpperCase(); lab.style.color = SENT.color || 'var(--txt-1)'; }
+  if (lab) {
+    const d = SENT.as_of ? new Date(SENT.as_of + 'T00:00:00').toLocaleDateString('en-GB',{day:'2-digit',month:'short'}).toUpperCase() : '';
+    lab.textContent = SENT.label.toUpperCase() + (d ? ' · ' + d + ' CLOSE' : '');
+    lab.style.color = SENT.color || 'var(--txt-1)';
+  }
   if (needle) needle.style.left = Math.max(2, Math.min(98, SENT.composite)) + '%';
-  if (note) note.textContent = SENT.method || '';
+  if (note) {
+    const asOf = SENT.as_of
+      ? 'Scored on the ' + new Date(SENT.as_of + 'T00:00:00').toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}) + ' close. '
+      : '';
+    note.textContent = asOf + (SENT.method || '');
+  }
 
   if (comps) {
     comps.innerHTML = SENT.components.map(c => {
@@ -1002,6 +1011,8 @@ async function refreshAll(){
     const when   = DATA_TS
       ? new Date(DATA_TS).toLocaleString('en-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})
       : 'unknown';
+    const stamp = $('dataStamp');
+    if (stamp) stamp.textContent = DATA_TS ? new Date(DATA_TS).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'}) : '—';
     const closed = fresh === 0 && got > 0 ? ' · markets closed, last close' : '';
     $('lastRefresh').textContent = `${dot} ${got} instruments${closed} · data as of ${when}`;
 

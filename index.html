@@ -49,7 +49,7 @@
       <span class="session-pill" id="sessionPill">DETECTING...</span>
       <div class="live-badge">
         <div class="live-dot"></div>
-        AUTO
+        SNAPSHOT
       </div>
       <div class="clock" id="headerTime">--:--:-- UTC</div>
       <button class="refresh-btn" id="refreshBtn" onclick="refreshAll()">
@@ -105,7 +105,7 @@
       <strong>MacroPulse</strong> — Loading market data...
     </div>
     <div class="summary-refresh">
-      Data: every 10 min<br>
+      Data file: <span id="dataStamp">...</span><br>
       Re-check in <span id="nextRefresh">...</span>
     </div>
   </div>
@@ -365,7 +365,7 @@
   <div class="sec-hdr">
     <span class="sec-tag tag-india">🇮🇳 India Focus</span>
     <span class="sec-title">India Macro Snapshot</span>
-    <span class="sec-sub">Live prices · data.json refreshed every 10 minutes</span>
+    <span class="sec-sub">Prices from the latest data file</span>
   </div>
   <div class="india-panel">
     <div style="font-size:10px;font-family:var(--f-mono);color:var(--txt-3);text-transform:uppercase;letter-spacing:1px;">
