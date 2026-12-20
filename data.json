@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:59:19.970Z",
+ "generated_at": "2026-12-20T21:07:53.805Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 69.3100000000004,
    "changePct": 1.1453775069076362,
    "ts": 1797613200000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -222,54 +222,54 @@
   },
   "GC=F": {
    "price": 3677.9,
-   "prev": 3734.6,
-   "change": -56.69999999999982,
-   "changePct": -1.5182348845927225,
+   "prev": 3677.9,
+   "change": 0,
+   "changePct": 0,
    "ts": 1797631196000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
    "price": 43.139,
-   "prev": 43.722,
-   "change": -0.5829999999999984,
-   "changePct": -1.3334248204565171,
+   "prev": 43.139,
+   "change": 0,
+   "changePct": 0,
    "ts": 1797631196000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
    "price": 5.45,
-   "prev": 5.481,
-   "change": -0.030999999999999694,
-   "changePct": -0.565590220762629,
+   "prev": 5.45,
+   "change": 0,
+   "changePct": 0,
    "ts": 1797631185000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
    "price": 80.69,
-   "prev": 80.91,
-   "change": -0.21999999999999886,
-   "changePct": -0.27190705722407477,
+   "prev": 80.69,
+   "change": 0,
+   "changePct": 0,
    "ts": 1797631193000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
    "price": 87.8,
-   "prev": 87.71,
-   "change": 0.09000000000000341,
-   "changePct": 0.1026108767529397,
+   "prev": 87.8,
+   "change": 0,
+   "changePct": 0,
    "ts": 1797631170000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
    "price": 3.571,
-   "prev": 3.607,
-   "change": -0.03600000000000003,
-   "changePct": -0.9980593290823406,
+   "prev": 3.571,
+   "change": 0,
+   "changePct": 0,
    "ts": 1797631199000,
    "currency": "USD",
    "exchange": "NYM"
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46686.99,
+   "price": 46642.71,
    "prev": 47038.066,
-   "change": -351.07600000000093,
-   "changePct": -0.7463657200532031,
-   "ts": 1797789555000,
+   "change": -395.35599999999977,
+   "changePct": -0.8405022434383246,
+   "ts": 1797800869000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1547.37,
+   "price": 1547.58,
    "prev": 1563.3247,
-   "change": -15.954700000000003,
-   "changePct": -1.0205621391384658,
-   "ts": 1797789552000,
+   "change": -15.744699999999966,
+   "changePct": -1.007129229135826,
+   "ts": 1797800867000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.11,
+   "price": 60.09,
    "prev": 60.281895,
-   "change": -0.17189499999999924,
-   "changePct": -0.2851519515104813,
-   "ts": 1797789551000,
+   "change": -0.19189499999999526,
+   "changePct": -0.3183294088548399,
+   "ts": 1797800866000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46686.99,
-    "price_change_percentage_24h": -0.7463657200532031,
+    "current_price": 46642.71,
+    "price_change_percentage_24h": -0.8405022434383246,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1547.37,
-    "price_change_percentage_24h": -1.0205621391384658,
+    "current_price": 1547.58,
+    "price_change_percentage_24h": -1.007129229135826,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.11,
-    "price_change_percentage_24h": -0.2851519515104813,
+    "current_price": 60.09,
+    "price_change_percentage_24h": -0.3183294088548399,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.263908243129855,
-    "eth": 10.927274179365376,
-    "usdt": 9.810043751944713,
-    "usdc": 3.99878593522638,
-    "bnb": 3.4297873377133485,
-    "xrp": 2.894875730062741,
-    "sol": 2.0733340443270776,
-    "trx": 1.539108134387771,
-    "hype": 0.9021106306308937,
-    "steth": 0.8592871182567655
+    "btc": 54.21162892302167,
+    "eth": 10.927224065134826,
+    "usdt": 9.837041905098792,
+    "usdc": 4.0097675418382535,
+    "bnb": 3.4294848876622304,
+    "xrp": 2.888599342554975,
+    "sol": 2.0681811741193346,
+    "trx": 1.5419083025598974,
+    "hype": 0.9160929967623712,
+    "steth": 0.8580417813197807
    }
   }
  },
@@ -554,39 +554,32 @@
  },
  "news": [
   {
-   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-   "pubDate": "Sun, 20 Dec 2026 17:39:54 GMT",
+   "pubDate": "Sun, 20 Dec 2026 20:06:14 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
   },
   {
-   "title": "Running shoes are booming. Wall Street isn't sold",
-   "description": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-   "pubDate": "Sun, 20 Dec 2026 13:00:01 GMT",
+   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "pubDate": "Sun, 20 Dec 2026 21:03:41 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html"
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
   },
   {
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "description": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-   "pubDate": "Sun, 20 Dec 2026 12:45:45 GMT",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "pubDate": "Sun, 20 Dec 2026 19:30:58 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
   },
   {
-   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-   "pubDate": "Sun, 20 Dec 2026 13:26:34 GMT",
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "description": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "pubDate": "Sun, 20 Dec 2026 18:18:29 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
-  },
-  {
-   "title": "New Berkshire buys push its Delta stake above 10%",
-   "description": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-   "pubDate": "Sun, 20 Dec 2026 12:30:21 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
+   "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
   }
  ]
 }
