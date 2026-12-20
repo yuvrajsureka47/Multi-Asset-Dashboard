@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:12:53.214Z",
+ "generated_at": "2026-12-20T14:17:13.809Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 69.3100000000004,
    "changePct": 1.1453775069076362,
    "ts": 1797613200000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46504.93,
+   "price": 46507.81,
    "prev": 47038.066,
-   "change": -533.1359999999986,
-   "changePct": -1.1334139460580686,
-   "ts": 1797775970000,
+   "change": -530.2560000000012,
+   "changePct": -1.1272912453500985,
+   "ts": 1797776229000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1538.91,
+   "price": 1538.2,
    "prev": 1563.3247,
-   "change": -24.41469999999981,
-   "changePct": -1.5617165135304145,
-   "ts": 1797775968000,
+   "change": -25.124699999999848,
+   "changePct": -1.6071325425869527,
+   "ts": 1797776228000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 60.281895,
    "change": 0.058105000000004736,
    "changePct": 0.09638880794972476,
-   "ts": 1797775966000,
+   "ts": 1797776227000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46504.93,
-    "price_change_percentage_24h": -1.1334139460580686,
+    "current_price": 46507.81,
+    "price_change_percentage_24h": -1.1272912453500985,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1538.91,
-    "price_change_percentage_24h": -1.5617165135304145,
+    "current_price": 1538.2,
+    "price_change_percentage_24h": -1.6071325425869527,
     "total_volume": null
    },
    {
@@ -470,7 +470,20 @@
     "total_volume": null
    }
   ],
-  "global": null
+  "global": {
+   "market_cap_percentage": {
+    "btc": 53.24229016415728,
+    "eth": 10.714983202936612,
+    "usdt": 9.674815943442153,
+    "usdc": 3.9451057745139377,
+    "bnb": 3.3724117941397735,
+    "xrp": 2.8470625268200473,
+    "sol": 2.043787522667164,
+    "figr_heloc": 1.7339422288028556,
+    "trx": 1.5193224114652264,
+    "hype": 0.8863813298604136
+   }
+  }
  },
  "sentiment": {
   "composite": 46,
