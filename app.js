@@ -496,7 +496,13 @@ function renderSignalBar() {
   });
   // Yield
   const tnx=GD['^TNX'];
-  if(tnx){ $('sig-yield').textContent=tnx.price?tnx.price.toFixed(3)+'%':'—'; const c=$('sig-yield-ch'); if(c){c.textContent=fmtPct(tnx.changePct);c.className='sig-chg '+clr(tnx.changePct);}}
+  if(tnx){
+    $('sig-yield').textContent=tnx.price?tnx.price.toFixed(3)+'%':'—';
+    // basis points of the yield itself, same as the ticker and the yield table
+    const bp=(tnx.price-tnx.prev)*100;
+    const c=$('sig-yield-ch');
+    if(c){ c.textContent=(bp>=0?'+':'')+bp.toFixed(1)+'bp'; c.className='sig-chg '+clr(bp); }
+  }
   // DXY
   const dxy=GD['DX-Y.NYB'];
   if(dxy){ $('sig-dxy').textContent=fmt(dxy.price,2); const c=$('sig-dxy-ch'); if(c){c.textContent=fmtPct(dxy.changePct);c.className='sig-chg '+clr(dxy.changePct);}}
