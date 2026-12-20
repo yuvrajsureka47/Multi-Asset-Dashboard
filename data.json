@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:17:13.809Z",
+ "generated_at": "2026-12-20T17:59:19.970Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -212,11 +212,11 @@
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 92.31,
+   "price": 92.295,
    "prev": 92.283,
-   "change": 0.027000000000001023,
-   "changePct": 0.029257826468581456,
-   "ts": 1797737405000,
+   "change": 0.012000000000000455,
+   "changePct": 0.013003478430480647,
+   "ts": 1797783743000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46507.81,
+   "price": 46686.99,
    "prev": 47038.066,
-   "change": -530.2560000000012,
-   "changePct": -1.1272912453500985,
-   "ts": 1797776229000,
+   "change": -351.07600000000093,
+   "changePct": -0.7463657200532031,
+   "ts": 1797789555000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1538.2,
+   "price": 1547.37,
    "prev": 1563.3247,
-   "change": -25.124699999999848,
-   "changePct": -1.6071325425869527,
-   "ts": 1797776228000,
+   "change": -15.954700000000003,
+   "changePct": -1.0205621391384658,
+   "ts": 1797789552000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.34,
+   "price": 60.11,
    "prev": 60.281895,
-   "change": 0.058105000000004736,
-   "changePct": 0.09638880794972476,
-   "ts": 1797776227000,
+   "change": -0.17189499999999924,
+   "changePct": -0.2851519515104813,
+   "ts": 1797789551000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46507.81,
-    "price_change_percentage_24h": -1.1272912453500985,
+    "current_price": 46686.99,
+    "price_change_percentage_24h": -0.7463657200532031,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1538.2,
-    "price_change_percentage_24h": -1.6071325425869527,
+    "current_price": 1547.37,
+    "price_change_percentage_24h": -1.0205621391384658,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.34,
-    "price_change_percentage_24h": 0.09638880794972476,
+    "current_price": 60.11,
+    "price_change_percentage_24h": -0.2851519515104813,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.24229016415728,
-    "eth": 10.714983202936612,
-    "usdt": 9.674815943442153,
-    "usdc": 3.9451057745139377,
-    "bnb": 3.3724117941397735,
-    "xrp": 2.8470625268200473,
-    "sol": 2.043787522667164,
-    "figr_heloc": 1.7339422288028556,
-    "trx": 1.5193224114652264,
-    "hype": 0.8863813298604136
+    "btc": 54.263908243129855,
+    "eth": 10.927274179365376,
+    "usdt": 9.810043751944713,
+    "usdc": 3.99878593522638,
+    "bnb": 3.4297873377133485,
+    "xrp": 2.894875730062741,
+    "sol": 2.0733340443270776,
+    "trx": 1.539108134387771,
+    "hype": 0.9021106306308937,
+    "steth": 0.8592871182567655
    }
   }
  },
@@ -554,6 +554,13 @@
  },
  "news": [
   {
+   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "pubDate": "Sun, 20 Dec 2026 17:39:54 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+  },
+  {
    "title": "Running shoes are booming. Wall Street isn't sold",
    "description": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
    "pubDate": "Sun, 20 Dec 2026 13:00:01 GMT",
@@ -580,13 +587,6 @@
    "pubDate": "Sun, 20 Dec 2026 12:30:21 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
-  },
-  {
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "pubDate": "Sun, 20 Dec 2026 09:37:08 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
