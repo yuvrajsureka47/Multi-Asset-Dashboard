@@ -1028,7 +1028,7 @@ function startCountdown(){
   if(countdownInt) clearInterval(countdownInt);
   countdownInt=setInterval(()=>{
     n--;
-    if(el) el.textContent='Next: '+n+'s';
+    if(el) el.textContent=n+'s';
     if(n<=0) clearInterval(countdownInt);
   },1000);
 }
