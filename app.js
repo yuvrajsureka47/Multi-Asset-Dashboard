@@ -112,14 +112,13 @@ const QS = {
   nvdaPct:null, tsmPct:null, amdPct:null, msftPct:null,
   inrPct:null, inrPrice:null, niftyPct:null, niftyPrice:null, bniftyPct:null,
   btcPct:null, ethPct:null, btcDom:null,
-  curveSpread:null,  // 10Y - 3M
-  fg: { composite:null, label:'No Data', color:'var(--txt-3)',
-        equityMomentum:null, volatilityRegime:null, usdLiquidity:null,
-        yieldCurve:null, goldSafeHaven:null, cryptoRisk:null, attribution:'' },
-  regime: { dominant:'UNKNOWN', label:'Awaiting Data', confidence:0,
-            scores:{growth:0,inflation:0,liquidity:0,stress:0},
-            assetImplication:'', historicalAnalog:'' }
+  curveSpread:null   // 10Y - 3M
 };
+
+// Sentiment index and macro tilt, both computed server-side in
+// scripts/sentiment.mjs and delivered in data.json.
+let SENT = null;
+let TILT = null;
 
 // ================================================================
 // FETCH LAYER
@@ -427,130 +426,6 @@ function populateQS() {
 // Weighted composite — 0=Extreme Fear, 100=Extreme Greed
 // Only runs when ≥4 of 6 core inputs have real data
 // ================================================================
-function computeFearGreed() {
-  const inputs  = [QS.spxPct, QS.ndxPct, QS.yield10yPct, QS.dxyPct, QS.goldPct, QS.btcPct];
-  const loaded  = inputs.filter(v=>v!==null&&!isNaN(v)).length;
-
-  if (loaded < 4) {
-    QS.fg = { composite:null, label:'Awaiting Live Data', color:'var(--txt-3)', attribution:'' };
-    return;
-  }
-
-  const sc = {};
-
-  // 1. Equity Momentum (25%)
-  const breadth = ['^GSPC','^NDX','^DJI','^RUT','^STOXX50E','^NSEI']
-    .map(s=>GD[s]?.changePct).filter(v=>v!=null);
-  const bScore  = breadth.length ? (breadth.filter(p=>p>0).length/breadth.length)*100 : 50;
-  const spxZ    = DS.zScore('^GSPC');
-  const zScore  = DS.zToScore(spxZ) ?? 50;
-  const avgPct  = breadth.length ? breadth.reduce((a,b)=>a+b,0)/breadth.length : 0;
-  const avgScore= Math.max(0,Math.min(100, 50+avgPct*25));
-  sc.equityMomentum = 0.5*bScore + 0.3*zScore + 0.2*avgScore;
-
-  // 2. Volatility Regime (20%) — invert: high vol = fear
-  const yVol = Math.abs(QS.yield10yPct||0);
-  const dVol = Math.abs(QS.dxyPct||0);
-  const gVol = Math.abs(QS.goldPct||0);
-  sc.volatilityRegime = 0.5*Math.max(0,Math.min(100,100-yVol*80))
-                      + 0.3*Math.max(0,Math.min(100,100-dVol*60))
-                      + 0.2*Math.max(0,Math.min(100,100-gVol*20));
-
-  // 3. USD Liquidity (15%) — falling dollar = easing = greed
-  const dxyZ = DS.zScore('DX-Y.NYB');
-  const dxyS = dxyZ!=null ? DS.zToScore(-dxyZ) : Math.max(0,Math.min(100,50-(QS.dxyPct||0)*20));
-  const eurPct = GD['EURUSD=X']?.changePct||0;
-  sc.usdLiquidity = 0.7*(dxyS??50) + 0.3*Math.max(0,Math.min(100,50+eurPct*20));
-
-  // 4. Yield Curve (15%)
-  let curveScore = 50;
-  if (QS.curveSpread!=null) {
-    curveScore = Math.max(0,Math.min(100,((QS.curveSpread+1.5)/4.5)*100));
-  }
-  const velScore = (QS.yield10yPct!=null&&QS.yield3mPct!=null)
-    ? Math.max(0,Math.min(100,50+(QS.yield10yPct-QS.yield3mPct)*15)) : 50;
-  sc.yieldCurve = 0.7*curveScore + 0.3*velScore;
-
-  // 5. Gold Safe Haven (10%)
-  const gp=QS.goldPct||0, sp=QS.spxPct||0;
-  let goldSafe;
-  if (gp>0&&sp<0)      goldSafe = Math.max(0,  50-(Math.abs(gp)+Math.abs(sp))/2*15);
-  else if (gp<0&&sp>0) goldSafe = Math.min(100, 50+(Math.abs(gp)+Math.abs(sp))/2*15);
-  else                 goldSafe = Math.max(0,Math.min(100, 50-gp*8));
-  const gcSpread = gp-(QS.copperPct||0);
-  sc.goldSafeHaven = 0.6*goldSafe + 0.4*Math.max(0,Math.min(100,50-gcSpread*8));
-
-  // 6. Crypto Risk (15%)
-  const btcZ = DS.zToScore(DS.zScore('^GSPC')); // use SPX z as proxy if no BTC history
-  const btcS = btcZ ?? Math.max(0,Math.min(100,50+(QS.btcPct||0)*5));
-  const domS = QS.btcDom!=null ? (QS.btcDom>65?35:QS.btcDom>55?42:QS.btcDom>50?50:QS.btcDom>45?58:68) : 52;
-  const relS = Math.max(0,Math.min(100,50-((QS.btcPct||0)-(QS.ethPct||0))*4));
-  sc.cryptoRisk = 0.5*btcS + 0.3*domS + 0.2*relS;
-
-  // Weighted composite
-  const W = {equityMomentum:.25,volatilityRegime:.20,usdLiquidity:.15,yieldCurve:.15,goldSafeHaven:.10,cryptoRisk:.15};
-  const composite = Math.round(Math.max(0,Math.min(100,
-    Object.entries(W).reduce((acc,[k,w])=>acc+w*(sc[k]??50), 0)
-  )));
-
-  // Label
-  const {label,color} = composite<=20 ? {label:'Extreme Fear',  color:'var(--red)'}
-    : composite<=35 ? {label:'Fear',            color:'#ff7a35'}
-    : composite<=50 ? {label:'Neutral-Fearful', color:'var(--gold)'}
-    : composite<=65 ? {label:'Neutral-Greedy',  color:'#a8d8a8'}
-    : composite<=80 ? {label:'Greed',           color:'#4ddd9a'}
-    : {label:'Extreme Greed', color:'var(--green)'};
-
-  // Attribution — which component deviated most from neutral (50)
-  const topK = Object.entries(W).map(([k,w])=>({k,dev:w*Math.abs((sc[k]??50)-50)})).sort((a,b)=>b.dev-a.dev)[0]?.k;
-  const lblMap = {equityMomentum:'equity breadth & momentum',volatilityRegime:'cross-asset volatility',usdLiquidity:'dollar liquidity',yieldCurve:'yield curve shape',goldSafeHaven:'gold/copper ratio',cryptoRisk:'crypto risk appetite'};
-  const dir = (sc[topK]??50)>50?'greed':'fear';
-
-  QS.fg = { ...sc, composite, label, color, attribution:`Driven by ${lblMap[topK]||topK} signalling ${dir}.` };
-}
-
-// ================================================================
-// MACRO REGIME ENGINE — 4-Factor Model
-// ================================================================
-function computeRegime() {
-  const inputs = [QS.spxPct, QS.yield10yPct, QS.dxyPct, QS.oilPct, QS.copperPct];
-  if (inputs.filter(v=>v!=null).length < 3) {
-    QS.regime = {dominant:'UNKNOWN',label:'Awaiting Data',confidence:0,scores:{growth:0,inflation:0,liquidity:0,stress:0},assetImplication:'',historicalAnalog:''};
-    return;
-  }
-
-  const norm = (v,mn,mx) => v==null ? 0.5 : Math.max(0,Math.min(1,(v-mn)/(mx-mn)));
-  const f = {};
-
-  // Growth: equities up + copper up + curve positive + breadth
-  const eq = ['^GSPC','^NDX','^DJI','^STOXX50E','^NSEI'].map(s=>GD[s]?.changePct??0);
-  const breadth = eq.filter(p=>p>0).length/eq.length;
-  f.growth = (breadth*.35 + norm(QS.copperPct,-1,2)*.25 + (QS.curveSpread>0?1:.2)*.25 + norm(QS.ndxPct,-1,2)*.15)*100;
-
-  // Inflation: energy up + yield 3M rising + strong USD
-  f.inflation = (norm(QS.oilPct,-1,3)*.30 + norm(QS.brentPct,-1,3)*.15 + norm(QS.goldPct,-.5,1.5)*.20 + ((QS.yield3mPct||0)>0?.8:.3)*.20 + ((QS.dxyPct||0)>.1?.7:.35)*.15)*100;
-
-  // Liquidity: DXY falling + bonds rallying + equities + crypto up
-  f.liquidity = (norm(-(QS.dxyPct||0),-.3,.3)*.30 + norm(-(QS.yield10yPct||0),-.2,.2)*.25 + norm(QS.spxPct||0,-.5,1.5)*.25 + norm(QS.btcPct||0,-2,5)*.20)*100;
-
-  // Stress: gold up + equities down + yields spiking + USD surging + curve inverted
-  const goldFlight = (QS.goldPct||0)>0 && (QS.spxPct||0)<0 ? Math.min(1,((QS.goldPct||0)-( QS.spxPct||0))/3) : .2;
-  f.stress = (goldFlight*.25 + norm(-(QS.spxPct||0),-.5,2)*.25 + (Math.abs(QS.yield10yPct||0)>.3?.7:.3)*.15 + norm(QS.dxyPct||0,0,.8)*.20 + (QS.curveSpread!=null&&QS.curveSpread<0?.8:.3)*.15)*100;
-
-  const sorted = Object.entries(f).sort((a,b)=>b[1]-a[1]);
-  const [topKey, topVal] = sorted[0];
-  const confidence = Math.max(25, Math.min(95, Math.round(topVal*.6+(topVal-sorted[1][1])*.8)));
-
-  const META = {
-    growth:    {label:'Cyclical Expansion',    assetImplication:'Long equities, copper, EM. Short bonds, defensives.', historicalAnalog:'Analogs: 2017 reflation, 2021 post-COVID reopening.'},
-    inflation: {label:'Inflationary Pressure', assetImplication:'Long commodities, energy, TIPS. Underweight long-duration.',historicalAnalog:'Analogs: 2022 supply shock, 2008 pre-crisis commodity surge.'},
-    liquidity: {label:'Liquidity Easing',      assetImplication:'Long growth equities, credit, crypto. Short USD.',      historicalAnalog:'Analogs: 2020 QE expansion, 2016 post-Brexit reflation.'},
-    stress:    {label:'Risk Stress / Caution', assetImplication:'Long gold, short-end bonds. Raise cash, cut beta.',      historicalAnalog:'Analogs: 2020 COVID crash, 2018 Q4 liquidity crunch.'},
-  };
-  const m = META[topKey];
-  QS.regime = { dominant:topKey.toUpperCase(), ...m, confidence, scores:f };
-}
-
 // ================================================================
 // RENDER FUNCTIONS
 // ================================================================
@@ -594,7 +469,9 @@ function renderTicker() {
     const d = GD[sym]; if (!d) return;
     const pct = d.changePct||0;
     const col = pct>0?'var(--green)':pct<0?'var(--red)':'var(--txt-2)';
-    const txt = (pre||'') + fmt(d.price,2) + (suf||'') + ' (' + fmtPct(pct) + ')';
+    const bp = sym === '^TNX' ? (d.price - d.prev) * 100 : null;
+    const chgTxt = bp == null ? fmtPct(pct) : (bp>=0?'+':'') + bp.toFixed(1) + 'bp';
+    const txt = (pre||'') + fmt(d.price,2) + (suf||'') + ' (' + chgTxt + ')';
     [`${id}`,`${id}2`].forEach(i=>{
       const el = $(i); if(el){ el.textContent=txt; el.style.color=col; }
     });
@@ -658,8 +535,11 @@ function renderMarketRow(sym) {
     else                 timeLabel = Math.round(diff/1440) + 'd ago';
   }
 
-  const staleTag = d?.stale
-    ? '<span style="font-size:9px;color:var(--gold);margin-left:4px">CACHED</span>'
+  const closeDate = d?.stale && d?.lastTradeTs
+    ? new Date(d.lastTradeTs).toLocaleDateString('en-GB',{day:'2-digit',month:'short'}).toUpperCase() + ' CLOSE'
+    : null;
+  const staleTag = closeDate
+    ? `<span style="font-size:9px;color:var(--gold);margin-left:4px">${closeDate}</span>`
     : (timeLabel ? `<span style="font-size:9px;color:var(--txt-3);margin-left:4px">${timeLabel}</span>` : '');
 
   return `<div class="mkt-row" title="${NAMES[sym]||sym}: ${d?fmt(d.price,2):'N/A'} (${fmtPct(pct)})">
@@ -718,32 +598,37 @@ function renderAITracker() {
 
 function renderCommodities() {
   const comms=[
-    {sym:'GC=F', name:'Gold',        icon:'🥇', unit:'/oz',   sig:pct=>pct>.5?'Safe-haven buying — risk-off signal':pct<-.5?'Gold weak — risk appetite returning':'Stable — no flight to safety'},
-    {sym:'SI=F', name:'Silver',      icon:'⚪', unit:'/oz',   sig:pct=>pct>1?'Industrial + safe-haven demand surge':'Subdued'},
-    {sym:'HG=F', name:'Copper',      icon:'🟤', unit:'/lb',   sig:pct=>pct>.5?'▲ Growth signal — industrial demand rising':pct<-.5?'▼ Demand concern — growth slowing':'Neutral'},
-    {sym:'CL=F', name:'WTI Crude',   icon:'🛢️', unit:'/bbl',  sig:pct=>pct>1?'Inflation pressure rising':pct<-1?'Demand weakness / deflationary':'Balanced supply-demand'},
-    {sym:'BZ=F', name:'Brent Crude', icon:'⛽', unit:'/bbl',  sig:pct=>pct>0?'Global tightening':'Supply ample'},
-    {sym:'NG=F', name:'Natural Gas', icon:'🔥', unit:'/MMBtu',sig:pct=>pct>2?'Energy spike — supply cut or demand surge':'Gas prices subdued'},
+    {sym:'GC=F', name:'Gold',        icon:'🥇', unit:'/oz'},
+    {sym:'SI=F', name:'Silver',      icon:'⚪', unit:'/oz'},
+    {sym:'HG=F', name:'Copper',      icon:'🟤', unit:'/lb'},
+    {sym:'CL=F', name:'WTI Crude',   icon:'🛢️', unit:'/bbl'},
+    {sym:'BZ=F', name:'Brent Crude', icon:'⛽', unit:'/bbl'},
+    {sym:'NG=F', name:'Natural Gas', icon:'🔥', unit:'/MMBtu'},
   ];
   const el=$('commodityGrid'); if(!el) return;
   el.innerHTML=comms.map(c=>{
     const d=GD[c.sym]; const pct=d?.changePct||0;
-    return `<div class="comm-card"><div class="comm-icon">${c.icon}</div><div class="comm-name">${c.name}</div><div class="comm-price">${d?fmt(d.price,2):'—'}</div><div class="comm-chg ${clr(pct)}">${fmtPct(pct)} <span style="font-size:10px;color:var(--txt-3);font-weight:400;">${c.unit}</span></div><div class="comm-sig">${c.sig(pct)}</div></div>`;
+    const dayTxt = d ? (d.change>=0?'+':'') + fmt(d.change,2) + ' on the day' : '';
+    return `<div class="comm-card"><div class="comm-icon">${c.icon}</div><div class="comm-name">${c.name}</div><div class="comm-price">${d?fmt(d.price,2):'—'}</div><div class="comm-chg ${clr(pct)}">${fmtPct(pct)} <span style="font-size:10px;color:var(--txt-3);font-weight:400;">${c.unit}</span></div><div class="comm-sig">${dayTxt}</div></div>`;
   }).join('');
 }
 
 function renderYields() {
   const ys=[
-    {sym:'^IRX',label:'3-Month T-Bill', sub:'Fed funds proxy'},
+    {sym:'^IRX',label:'3-Month T-Bill', sub:'13-week bill'},
     {sym:'^FVX',label:'5-Year Note',    sub:'Medium-term'},
     {sym:'^TNX',label:'10-Year Note',   sub:'Benchmark rate'},
     {sym:'^TYX',label:'30-Year Bond',   sub:'Long-term'},
   ];
   const el=$('yieldsTable'); if(!el) return;
   el.innerHTML=ys.map(y=>{
-    const d=GD[y.sym]; const pct=d?.changePct||0;
+    const d=GD[y.sym];
+    // Yield changes are shown in basis points of the yield itself, not the
+    // percent change of the yield, which would read as a far bigger move.
+    const bp = d ? (d.price - d.prev) * 100 : null;
     const gauge=Math.min(100,(d?.price||0)/8*100);
-    return `<div class="rate-row"><div><div class="rate-name">${y.label}</div><div class="rate-sub">${y.sub}</div></div><div class="rate-bar"><div class="rate-bar-fill" style="width:${gauge}%"></div></div><div class="rate-val">${d?d.price.toFixed(3)+'%':'—'}</div><div class="rate-chg ${clr(pct)}">${fmtPct(pct)}</div></div>`;
+    const bpTxt = bp==null ? '—' : (bp>=0?'+':'') + bp.toFixed(1) + 'bp';
+    return `<div class="rate-row"><div><div class="rate-name">${y.label}</div><div class="rate-sub">${y.sub}</div></div><div class="rate-bar"><div class="rate-bar-fill" style="width:${gauge}%"></div></div><div class="rate-val">${d?d.price.toFixed(3)+'%':'—'}</div><div class="rate-chg ${clr(bp)}">${bpTxt}</div></div>`;
   }).join('');
 
   // Yield curve chart
@@ -814,50 +699,67 @@ function renderCrypto() {
   const el=$('total-mcap'); if(el&&mc) el.textContent='MCap: $'+(mc/1e12).toFixed(2)+'T';
 }
 
-function renderFearGreed() {
-  const fg=QS.fg;
-  const s=$('gaugeScore'); if(s){s.textContent=fg.composite??'N/A';s.style.color=fg.color;}
-  const l=$('gaugeLabel'); if(l){l.textContent=(fg.label).toUpperCase();l.style.color=fg.color;}
-  const n=$('gaugeNeedle'); if(n) n.style.left=(fg.composite??50)+'%';
+function renderSentiment() {
+  const el = $('gaugeScore'), lab = $('gaugeLabel'), needle = $('gaugeNeedle');
+  const comps = $('gaugeComps');
+  const note = $('sentimentNote');
+  if (!SENT || SENT.composite == null) {
+    if (el) { el.textContent = '—'; el.style.color = 'var(--txt-3)'; }
+    if (lab) { lab.textContent = SENT && SENT.coverage ? 'ONLY ' + SENT.coverage + '/4 INPUTS' : 'NO DATA'; lab.style.color = 'var(--txt-3)'; }
+    if (comps) comps.innerHTML = '';
+    if (note) note.textContent = 'Sentiment needs at least three of its four inputs.';
+    return;
+  }
+  if (el) { el.textContent = SENT.composite; el.style.color = SENT.color || 'var(--txt-1)'; }
+  if (lab) { lab.textContent = SENT.label.toUpperCase(); lab.style.color = SENT.color || 'var(--txt-1)'; }
+  if (needle) needle.style.left = Math.max(2, Math.min(98, SENT.composite)) + '%';
+  if (note) note.textContent = SENT.method || '';
 
-  const comps=[
-    ['gc-eq','gcb-eq',  fg.equityMomentum],
-    ['gc-vol','gcb-vol',fg.volatilityRegime],
-    ['gc-usd','gcb-usd',fg.usdLiquidity],
-    ['gc-crv','gcb-crv',fg.yieldCurve],
-    ['gc-gld','gcb-gld',fg.goldSafeHaven],
-    ['gc-cry','gcb-cry',fg.cryptoRisk],
-  ];
-  const gc=v=>v<=30?'var(--red)':v<=45?'#ff7a35':v<=55?'var(--gold)':v<=70?'#4ddd9a':'var(--green)';
-  comps.forEach(([vi,bi,val])=>{
-    const v=Math.round(val??50);
-    const ve=$(vi); if(ve){ve.textContent=fg.composite!==null?v:'—';ve.style.color=gc(v);}
-    const be=$(bi); if(be){be.style.width=(fg.composite!==null?v:0)+'%';be.style.background=gc(v);}
-  });
+  if (comps) {
+    comps.innerHTML = SENT.components.map(c => {
+      const col = c.score > 55 ? 'var(--green)' : c.score < 45 ? 'var(--red)' : 'var(--gold)';
+      return `<div class="gauge-comp">
+        <div class="gc-name">${c.label}</div>
+        <div class="gc-val" style="color:${col}">${c.score}</div>
+        <div class="gc-bar"><div class="gc-fill" style="width:${c.score}%;background:${col}"></div></div>
+        <div class="gc-detail">${c.detail}</div>
+      </div>`;
+    }).join('');
+  }
 }
 
-function renderRegime() {
-  const r=QS.regime;
-  const el=$('regimeItems'); if(!el) return;
-  const CLS={growth:'active-growth',inflation:'active-inflation',liquidity:'active-liquidity',stress:'active-stress'};
-  el.innerHTML=Object.keys(CLS).map(k=>{
-    const score=Math.round(r.scores?.[k]||0);
-    const active=k===r.dominant.toLowerCase();
-    return `<div class="regime-item ${active?CLS[k]:''}" title="${k}: ${score}/100">${k.charAt(0).toUpperCase()+k.slice(1)}${active?` <span style="font-size:9px;opacity:.7">(${r.confidence}%)</span>`:''}</div>`;
-  }).join('');
-  const c=$('regimeConf'); if(c) c.textContent=`${r.label} — ${r.confidence}% confidence`;
-  const f=$('confFill'); if(f) f.style.width=r.confidence+'%';
+function renderTilt() {
+  const el = $('regimeItems'), c = $('regimeConf'), f = $('confFill');
+  if (!TILT || !TILT.factors || !TILT.factors.length) {
+    if (el) el.innerHTML = '';
+    if (c) c.textContent = 'No tilt data';
+    if (f) f.style.width = '0%';
+    return;
+  }
+  const CLS = { growth:'active-growth', inflation:'active-inflation', liquidity:'active-liquidity', stress:'active-stress' };
+  if (el) {
+    el.innerHTML = TILT.factors.map(x => {
+      const active = x.key === TILT.leading;
+      return `<div class="regime-item ${active ? CLS[x.key] : ''}" title="${x.label}: percentile ${x.pct} of its own two-year range">${x.label}${active ? ` <span style="font-size:9px;opacity:.7">${x.pct}</span>` : ''}</div>`;
+    }).join('');
+  }
+  const ord = n => n + (n%10===1&&n%100!==11?'st':n%10===2&&n%100!==12?'nd':n%10===3&&n%100!==13?'rd':'th');
+  if (c) c.textContent = `Leading tilt: ${TILT.leading_label} (${ord(TILT.leading_pct)} percentile)`;
+  if (f) f.style.width = TILT.leading_pct + '%';
 }
 
 function renderSummary(got) {
-  const fg=QS.fg, r=QS.regime, el=$('summaryText');
+  const el=$('summaryText');
   if(!el) return;
-  if(!got||fg.composite===null){
+  if(!got){
     el.innerHTML=`<strong>MacroPulse</strong> — <strong style="color:var(--red)">Data file not loaded.</strong> The 10-minute data job may not have run yet. Auto-retrying every 45s; if this persists, hard-refresh (Ctrl+Shift+R). Curated by <strong>Yuvraj Sureka</strong>.`;
     return;
   }
   const q=got>30?'Full':got>15?'Partial':'Limited';
-  el.innerHTML=`<strong>MacroPulse</strong> — ${q} data (${got} instruments). Fear &amp; Greed: <strong style="color:${fg.color}">${fg.label} (${fg.composite}/100)</strong>. ${fg.attribution} Regime: <strong>${r.label}</strong>. ${r.assetImplication} Curated by <strong>Yuvraj Sureka</strong>.`;
+  const fg = (SENT && SENT.composite!=null)
+    ? `Fear &amp; Greed: <strong style="color:${SENT.color}">${SENT.label} (${SENT.composite}/100)</strong> from ${SENT.coverage} inputs.`
+    : `Fear &amp; Greed: <strong>not enough inputs</strong>.`;
+  el.innerHTML=`<strong>MacroPulse</strong> — ${q} data (${got} instruments). ${fg} Curated by <strong>Yuvraj Sureka</strong>.`;
 }
 
 function renderNews(articles) {
@@ -870,16 +772,25 @@ function renderNews(articles) {
   ];
   const classify = t => { const tl=t.toLowerCase(); for(const c of CATS) if(c.keys.some(k=>tl.includes(k))) return c; return {cat:'nc-macro',label:'MARKETS'}; };
   const sentiment= t => { const tl=t.toLowerCase(); const b=['surge','rally','rise','gain','beat','strong','record','cut rate','soar','jump','boost'].filter(w=>tl.includes(w)).length; const r=['fall','drop','crash','decline','miss','weak','recession','war','tighten','slump','plunge'].filter(w=>tl.includes(w)).length; return b>r?'bullish':r>b?'bearish':'neutral'; };
+  const MAX_AGE_MIN = 360;  // 6 hours: older stories are not shown at all
   const ago = d => {
     const diff = (Date.now()-new Date(d).getTime())/60000;
     if (isNaN(diff)||diff<0) return 'just now';
     return diff<60?Math.round(diff)+'m ago':diff<1440?Math.round(diff/60)+'h ago':Math.round(diff/1440)+'d ago';
   };
+  const clock = d => {
+    const dt = new Date(d);
+    return isNaN(dt) ? '' : dt.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
+  };
+  articles = (articles||[]).filter(a=>{
+    const age = (Date.now()-new Date(a.pubDate).getTime())/60000;
+    return !isNaN(age) && age <= MAX_AGE_MIN;
+  });
 
   const el=$('newsGrid'); if(!el) return;
   if(!articles||!articles.length){
     el.innerHTML=`<div class="news-item" style="grid-column:1/-1;text-align:center;padding:24px;color:var(--txt-3);font-family:var(--f-mono);font-size:11px;">News unavailable — all sources failed. Will retry on next refresh.</div>`;
-    const ts=$('newsTimestamp'); if(ts) ts.textContent='Failed — retrying in 45s';
+    const ts=$('newsTimestamp'); if(ts) ts.textContent='No headline under 6 hours old — next data update will retry';
     return;
   }
   el.innerHTML=articles.slice(0,6).map(a=>{
@@ -887,10 +798,10 @@ function renderNews(articles) {
     const imp=sentiment(a.title);
     const desc=(a.description||'').replace(/\n/g,' ').trim().slice(0,130);
     const link=a.link&&a.link!=='#'?`href="${a.link}" target="_blank" rel="noopener"`:'';
-    return `<div class="news-item" style="cursor:${link?'pointer':'default'}" ${link?`onclick="window.open('${a.link}','_blank')"`:''}><div class="news-hdr"><span class="news-cat ${cat.cat}">${cat.label}</span><span class="news-time">${ago(a.pubDate)}</span></div><div class="news-hl">${a.title}</div><div class="news-imp ${imp}">→ ${desc||'Click to read full article.'}${desc.length>=130?'...':''}</div><div class="news-src">${a.source}</div></div>`;
+    return `<div class="news-item" style="cursor:${link?'pointer':'default'}" ${link?`onclick="window.open('${a.link}','_blank')"`:''}><div class="news-hdr"><span class="news-cat ${cat.cat}">${cat.label}</span><span class="news-time" title="${a.pubDate}">${clock(a.pubDate)} · ${ago(a.pubDate)}</span></div><div class="news-hl">${a.title}</div><div class="news-imp ${imp}">→ ${desc||'Click to read full article.'}${desc.length>=130?'...':''}</div><div class="news-src">${a.source}</div></div>`;
   }).join('');
   const ts=$('newsTimestamp');
-  if(ts) ts.textContent='Updated '+new Date().toLocaleTimeString()+' (load #'+newsCallCount+')';
+  if(ts) ts.textContent = 'Headlines within 6h · file updated ' + (DATA_TS ? new Date(DATA_TS).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'}) : '—');
 }
 
 function renderIndiaPanel() {
@@ -913,19 +824,25 @@ function renderIndiaPanel() {
   set('ind-rel',   'ind-rel-sub',    rel);
   set('ind-tcs',   'ind-tcs-sub',    tcs);
 
-  // Computed signal
+  // Plain facts, no causal claims
   const sig=$('indiaSignalText'); if(!sig) return;
-  const msgs=[];
-  if(nifty)  msgs.push(`Nifty ${fmtPct(nifty.changePct)} ${(nifty.changePct||0)>1?'— strong domestic bid.':(nifty.changePct||0)<-1?'— selling pressure.':'— rangebound.'}`);
-  if(bnifty&&nifty){ const sp=(bnifty.changePct||0)-(nifty.changePct||0); msgs.push(sp>.5?'Banks outperforming — rate-cut optimism.':sp<-.5?'Banks lagging — NIM concerns.':'Broad market aligned with banks.'); }
-  if(inr){ const p=inr.changePct||0; msgs.push(p>.3?'INR under pressure — watch RBI intervention.':p<-.3?'INR strengthening — FII inflows or USD softness.':'INR stable.'); }
-  if(QS.dxyPct!=null&&QS.dxyPct<-.2) msgs.push('Weak USD supportive for INR and EM inflows.');
-  if(QS.goldPct!=null&&QS.goldPct>.5&&QS.spxPct!=null&&QS.spxPct<0) msgs.push('Global risk-off — monitor FII outflow risk.');
-  sig.textContent=msgs.length?msgs.join(' '):'All India indicators within normal range.';
+  const parts=[];
+  if(nifty)  parts.push(`Nifty ${fmtPct(nifty.changePct)}`);
+  if(bnifty) parts.push(`Bank Nifty ${fmtPct(bnifty.changePct)}`);
+  if(bnifty&&nifty){
+    const sp=(bnifty.changePct||0)-(nifty.changePct||0);
+    parts.push(`spread ${(sp>=0?'+':'')+sp.toFixed(2)}pp`);
+  }
+  if(inr)    parts.push(`USD/INR ${fmt(inr.price,2)} (${fmtPct(inr.changePct)})`);
+  if(rel)    parts.push(`Reliance ${fmtPct(rel.changePct)}`);
+  if(tcs)    parts.push(`TCS ${fmtPct(tcs.changePct)}`);
+  sig.textContent = parts.length ? parts.join(' · ') : 'No India data.';
 }
 
 function renderCrossAssetSignals() {
   const inputs=[QS.spxPct,QS.yield10yPct,QS.dxyPct];
+  const bp10 = QS.yield10yPct!=null && GD['^TNX'] ? (GD['^TNX'].price-GD['^TNX'].prev)*100 : null;
+  const y10 = bp10==null ? '—' : (bp10>=0?'+':'')+bp10.toFixed(1)+'bp';
   const el=$('signalsGrid'); if(!el) return;
   if(inputs.filter(v=>v!=null).length<2){
     el.innerHTML=`<div class="signal-card"><div class="sig-icon">📡</div><div class="sig-content"><span class="sig-type type-watch">NO DATA</span><div class="sig-heading">Signal engine requires live data</div><div class="sig-desc">Host on GitHub Pages or Netlify to enable live cross-asset signals.</div></div></div>`;
@@ -937,41 +854,40 @@ function renderCrossAssetSignals() {
   // Equity vs Yield
   if(QS.spxPct!=null&&QS.yield10yPct!=null){
     const se=QS.spxPct>.3,ed=QS.spxPct<-.3,yu=QS.yield10yPct>.05,yd=QS.yield10yPct<-.05;
-    if(se&&yd) sigs.push({icon:'💧',type:'type-bullish',label:'LIQUIDITY RALLY',h:`SPX ${fmtV(QS.spxPct)} + Yields ${fmtV(QS.yield10yPct)}`,d:`Equities up while yields fall signals liquidity-driven rally, not growth. Bond market pricing lower-for-longer, boosting equity multiples. ${QS.curveSpread!=null?`10Y–3M spread: ${Math.round(QS.curveSpread*100)}bps.`:''} Watch DXY for dollar liquidity confirmation.`});
-    else if(se&&yu) sigs.push({icon:'⚡',type:'type-watch',label:'GROWTH RALLY',h:`SPX ${fmtV(QS.spxPct)} + Yields ${fmtV(QS.yield10yPct)}`,d:'Co-movement of equities and yields signals growth optimism, not just liquidity. Markets pricing stronger nominal GDP. Cyclical sectors and value over growth in this regime.'});
-    else if(ed&&yu) sigs.push({icon:'🔴',type:'type-bearish',label:'STAGFLATION SIGNAL',h:`SPX ${fmtV(QS.spxPct)} + Yields ${fmtV(QS.yield10yPct)}`,d:'Equities falling while yields rise is the worst combo for multi-asset portfolios. Inflation forcing yields up while growth deteriorates. Reduce duration and equity beta simultaneously.'});
-    else if(ed&&yd) sigs.push({icon:'🛡️',type:'type-caution',label:'FLIGHT TO QUALITY',h:`SPX ${fmtV(QS.spxPct)} + Bonds rallying`,d:'Classic risk-off. Treasuries functioning as equity hedge. Duration likely to outperform. Watch credit spreads for severity assessment.'});
+    if(se&&yd) sigs.push({icon:'💧',type:'type-bullish',label:'EQUITIES UP, YIELDS DOWN',h:`S&P 500 ${fmtV(QS.spxPct)} · US 10Y ${y10}`,d:`Equities up while the 10-year yield falls. ${QS.curveSpread!=null?`10Y–3M spread: ${Math.round(QS.curveSpread*100)}bp.`:''} Consistent with easier financial conditions rather than stronger growth.`});
+    else if(se&&yu) sigs.push({icon:'⚡',type:'type-watch',label:'EQUITIES UP, YIELDS UP',h:`S&P 500 ${fmtV(QS.spxPct)} · US 10Y ${y10}`,d:'Equities and yields rising together. Consistent with stronger nominal growth expectations.'});
+    else if(ed&&yu) sigs.push({icon:'🔴',type:'type-bearish',label:'EQUITIES DOWN, YIELDS UP',h:`S&P 500 ${fmtV(QS.spxPct)} · US 10Y ${y10}`,d:'Equities falling while yields rise: the combination that pressures equity multiples and bond duration at the same time.'});
+    else if(ed&&yd) sigs.push({icon:'🛡️',type:'type-caution',label:'EQUITIES DOWN, YIELDS DOWN',h:`S&P 500 ${fmtV(QS.spxPct)} · US 10Y ${y10}`,d:'Equities falling while yields fall: Treasuries are acting as the hedge in this move.'});
   }
 
   // Yield curve
   if(QS.curveSpread!=null){
     const bps=Math.round(QS.curveSpread*100);
-    if(QS.curveSpread<-.25) sigs.push({icon:'⚠️',type:'type-bearish',label:'CURVE INVERTED',h:`10Y–3M: ${bps}bps INVERTED`,d:`The 10Y–3M spread is the Fed's preferred recession indicator (Estrella-Mishkin). At ${bps}bps inversion, historical recession probability within 12 months is elevated. Bank NIMs compressed — watch credit conditions.`});
-    else if(QS.curveSpread>1.5) sigs.push({icon:'📈',type:'type-bullish',label:'STEEP CURVE',h:`10Y–3M: +${bps}bps`,d:'Steep positive curve signals growth expectations without immediate rate hike pressure. Bank profitability improves. Historically early-cycle expansion signal.'});
+    if(QS.curveSpread<-.25) sigs.push({icon:'⚠️',type:'type-bearish',label:'CURVE INVERTED',h:`10Y–3M: ${bps}bp (inverted)`,d:'The 10Y–3M spread is negative. Inversions have preceded US recessions historically (Estrella–Mishkin); it is a warning, not a timing signal.'});
+    else if(QS.curveSpread>1.5) sigs.push({icon:'📈',type:'type-bullish',label:'STEEP CURVE',h:`10Y–3M: +${bps}bp`,d:'A steep positive 10Y–3M spread. Historically this shape accompanies early-cycle expansion and wider bank margins.'});
   }
 
   // Dollar liquidity
   if(QS.dxyPct!=null){
-    if(QS.dxyPct>.3&&QS.spxPct!=null&&QS.spxPct<0) sigs.push({icon:'💵',type:'type-bearish',label:'USD TIGHTENING',h:`DXY ${fmtV(QS.dxyPct)} — Dollar Stress`,d:'Strong dollar + equity weakness signals global dollar liquidity tightening. EM currencies under pressure. Mechanically tightens financial conditions globally without Fed action.'});
-    else if(QS.dxyPct<-.3&&QS.spxPct!=null&&QS.spxPct>.3) sigs.push({icon:'🌊',type:'type-bullish',label:'DOLLAR EASING',h:`DXY ${fmtV(QS.dxyPct)} — Liquidity Released`,d:'Weaker dollar easing global financial conditions — passive stimulus for EM economies. Capital rotating into EM equities and commodities. INR should benefit; watch FII flows into India.'});
+    if(QS.dxyPct>.3&&QS.spxPct!=null&&QS.spxPct<0) sigs.push({icon:'💵',type:'type-bearish',label:'USD TIGHTENING',h:`DXY ${fmtV(QS.dxyPct)} — Dollar Stress`,d:'Dollar up with equities down. Consistent with tighter global financial conditions, which typically pressures emerging-market currencies.'});
+    else if(QS.dxyPct<-.3&&QS.spxPct!=null&&QS.spxPct>.3) sigs.push({icon:'🌊',type:'type-bullish',label:'DOLLAR EASING',h:`DXY ${fmtV(QS.dxyPct)} — Liquidity Released`,d:'Dollar down with equities up. Consistent with easier global financial conditions.'});
   }
 
   // Commodities
   if(QS.oilPct!=null&&QS.copperPct!=null){
-    if(QS.oilPct>1&&QS.copperPct>1) sigs.push({icon:'🏭',type:'type-watch',label:'COMMODITY SURGE',h:`Oil ${fmtV(QS.oilPct)} + Copper ${fmtV(QS.copperPct)}`,d:'Energy and industrial metals rising together signals genuine global demand expansion. Positive for commodity exporters. Inflationary for import-dependent economies like India and Japan.'});
-    else if(QS.oilPct>1.5&&QS.copperPct<-.5) sigs.push({icon:'🛢️',type:'type-bearish',label:'SUPPLY SHOCK OIL',h:`Oil ${fmtV(QS.oilPct)} surging, Copper ${fmtV(QS.copperPct)}`,d:'Oil supply disruption pattern (not demand-driven). Inflates CPI while copper weakness signals soft industrial demand. Stagflation risk. Central banks face policy dilemma.'});
+    if(QS.oilPct>1&&QS.copperPct>1) sigs.push({icon:'🏭',type:'type-watch',label:'COMMODITY SURGE',h:`Oil ${fmtV(QS.oilPct)} + Copper ${fmtV(QS.copperPct)}`,d:'Energy and copper rising together. Consistent with stronger industrial demand rather than a single-commodity supply story.'});
+    else if(QS.oilPct>1.5&&QS.copperPct<-.5) sigs.push({icon:'🛢️',type:'type-bearish',label:'SUPPLY SHOCK OIL',h:`Oil ${fmtV(QS.oilPct)} surging, Copper ${fmtV(QS.copperPct)}`,d:'Oil up while copper falls: the pattern of a supply-driven oil move rather than a demand-led one.'});
   }
 
   // AI semis
   if(QS.nvdaPct!=null&&QS.tsmPct!=null){
     const avg=(QS.nvdaPct+QS.tsmPct+(QS.amdPct||0))/3;
-    const z=DS.zScore('NVDA');
-    if(z!=null&&Math.abs(z)>1.5) sigs.push({icon:'🧠',type:z>0?'type-bullish':'type-bearish',label:z>0?'AI CAPEX SURGE':'SEMI CONCERN',h:`NVDA ${fmtV(QS.nvdaPct)} | TSM ${fmtV(QS.tsmPct)} | AMD ${fmtV(QS.amdPct)}`,d:z>0?`Semiconductor complex at ${Math.abs(z).toFixed(1)}σ above recent average — statistically significant AI capex momentum. NVDA/TSM co-movement confirms demand-driven, not NVDA-specific.`:`Semiconductor complex at ${Math.abs(z).toFixed(1)}σ below average — potential inventory correction or demand pull-forward. Watch NVDA data center guidance and TSMC utilization.`});
-    else if(avg>1.5) sigs.push({icon:'🧠',type:'type-bullish',label:'AI FLOW +',h:`Semi breadth: NVDA ${fmtV(QS.nvdaPct)}, TSM ${fmtV(QS.tsmPct)}`,d:'Semiconductor sector breadth positive across US and Taiwan — supply chain confirmation of AI infrastructure spending. Both NVDA (demand) and TSM (capacity) rising = capex cycle intact.'});
+    if(avg>1.5) sigs.push({icon:'🧠',type:'type-bullish',label:'SEMIS UP',h:`NVDA ${fmtV(QS.nvdaPct)} · TSM ${fmtV(QS.tsmPct)} · AMD ${fmtV(QS.amdPct)}`,d:'Semiconductors up across the US and Taiwan listings on the same day.'});
+    else if(avg<-1.5) sigs.push({icon:'🧠',type:'type-bearish',label:'SEMIS DOWN',h:`NVDA ${fmtV(QS.nvdaPct)} · TSM ${fmtV(QS.tsmPct)} · AMD ${fmtV(QS.amdPct)}`,d:'Semiconductors down across the US and Taiwan listings on the same day.'});
   }
 
   if(!sigs.length){
-    el.innerHTML=`<div class="signal-card"><div class="sig-icon">🔎</div><div class="sig-content"><span class="sig-type type-watch">MONITORING</span><div class="sig-heading">No significant cross-asset divergences detected</div><div class="sig-desc">All major relationships within normal ranges. Regime: ${QS.regime.label}. Monitor for directional signal.</div></div></div>`;
+    el.innerHTML=`<div class="signal-card"><div class="sig-icon">🔎</div><div class="sig-content"><span class="sig-type type-watch">MONITORING</span><div class="sig-heading">No significant cross-asset divergences detected</div><div class="sig-desc">No cross-asset pattern crossed its threshold today.</div></div></div>`;
     return;
   }
   el.innerHTML=sigs.map(s=>`<div class="signal-card"><div class="sig-icon">${s.icon}</div><div class="sig-content"><span class="sig-type ${s.type}">${s.label}</span><div class="sig-heading">${s.h}</div><div class="sig-desc">${s.d}</div></div></div>`).join('');
@@ -1057,8 +973,9 @@ async function refreshAll(){
 
     // Quant engine
     populateQS();
-    computeFearGreed();
-    computeRegime();
+    const payload = DATA_FILE.payload || {};
+    SENT = payload.sentiment || null;
+    TILT = payload.tilt || null;
 
     // Render everything
     renderSignalBar();
@@ -1070,8 +987,8 @@ async function refreshAll(){
     renderYields();
     renderFX();
     renderCrypto();
-    renderFearGreed();
-    renderRegime();
+    renderSentiment();
+    renderTilt();
     renderCrossAssetSignals();
     renderIndiaPanel();
     renderSummary(got);

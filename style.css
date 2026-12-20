@@ -437,3 +437,7 @@ body::after {
   .heatmap-grid { grid-template-columns: repeat(3,1fr); }
   .gauge-section{ flex-direction: column; align-items: flex-start; }
 }
+
+/* sentiment component detail + method note */
+.gc-detail { font-size: 9px; color: var(--txt-3); font-family: var(--f-mono); margin-top: 6px; line-height: 1.35; }
+.sentiment-note { font-size: 10px; color: var(--txt-3); font-family: var(--f-mono); margin-top: 10px; }

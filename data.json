@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:52:14.095Z",
+ "generated_at": "2026-12-20T14:12:53.214Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46479.41,
+   "price": 46504.93,
    "prev": 47038.066,
-   "change": -558.6559999999954,
-   "changePct": -1.1876678773315115,
-   "ts": 1797771131000,
+   "change": -533.1359999999986,
+   "changePct": -1.1334139460580686,
+   "ts": 1797775970000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1554.02,
+   "price": 1538.91,
    "prev": 1563.3247,
-   "change": -9.304699999999912,
-   "changePct": -0.5951866557216112,
-   "ts": 1797771127000,
+   "change": -24.41469999999981,
+   "changePct": -1.5617165135304145,
+   "ts": 1797775968000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.95,
+   "price": 60.34,
    "prev": 60.281895,
-   "change": -0.33189499999999583,
-   "changePct": -0.550571610265397,
-   "ts": 1797771130000,
+   "change": 0.058105000000004736,
+   "changePct": 0.09638880794972476,
+   "ts": 1797775966000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,96 +451,129 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46479.41,
-    "price_change_percentage_24h": -1.1876678773315115,
+    "current_price": 46504.93,
+    "price_change_percentage_24h": -1.1334139460580686,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1554.02,
-    "price_change_percentage_24h": -0.5951866557216112,
+    "current_price": 1538.91,
+    "price_change_percentage_24h": -1.5617165135304145,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.95,
-    "price_change_percentage_24h": -0.550571610265397,
+    "current_price": 60.34,
+    "price_change_percentage_24h": 0.09638880794972476,
     "total_volume": null
    }
   ],
-  "global": {
-   "market_cap_percentage": {
-    "btc": 54.12870599416711,
-    "eth": 10.996372650115118,
-    "usdt": 9.844259922072178,
-    "usdc": 4.013774524213303,
-    "bnb": 3.42730560877443,
-    "xrp": 2.892522302611241,
-    "sol": 2.0670549795296678,
-    "trx": 1.5469764950937552,
-    "hype": 0.9026119478799876,
-    "steth": 0.8649060405423262
+  "global": null
+ },
+ "sentiment": {
+  "composite": 46,
+  "label": "Neutral",
+  "band": "neutral",
+  "color": "var(--gold)",
+  "coverage": 4,
+  "components": [
+   {
+    "key": "momentum",
+    "label": "Stock Price Momentum",
+    "score": 13,
+    "detail": "S&P 500 -3.2% vs its 125-day average"
+   },
+   {
+    "key": "volatility",
+    "label": "Market Volatility",
+    "score": 89,
+    "detail": "VIX 17.4 vs 21.3 50-day average"
+   },
+   {
+    "key": "safehaven",
+    "label": "Safe Haven Demand",
+    "score": 56,
+    "detail": "S&P +1.7% vs 20-yr Treasuries -0.0% over 20 days"
+   },
+   {
+    "key": "credit",
+    "label": "Credit Risk Appetite",
+    "score": 26,
+    "detail": "High-yield -0.6% vs investment-grade +0.1% over 20 days"
    }
-  }
+  ],
+  "as_of": "2026-12-18",
+  "method": "Momentum (S&P 500 vs its 125-day average), volatility (VIX vs its 50-day average), safe-haven demand (S&P 500 vs 20-year Treasuries over 20 days) and credit risk appetite (high-yield vs investment-grade ETFs over 20 days). Each is the percentile of its own reading against its trailing two years; equal weights; CNN Business bands. The NYSE breadth, advancing-volume and put/call inputs CNN also uses are not available from a free feed, so they are left out rather than approximated."
+ },
+ "tilt": {
+  "factors": [
+   {
+    "key": "growth",
+    "label": "Growth",
+    "pct": 8,
+    "inputs": 2
+   },
+   {
+    "key": "inflation",
+    "label": "Inflation",
+    "pct": 37,
+    "inputs": 2
+   },
+   {
+    "key": "liquidity",
+    "label": "Liquidity",
+    "pct": 25,
+    "inputs": 2
+   },
+   {
+    "key": "stress",
+    "label": "Stress",
+    "pct": 72,
+    "inputs": 2
+   }
+  ],
+  "leading": "stress",
+  "leading_label": "Stress",
+  "leading_pct": 72,
+  "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
   {
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "description": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+   "pubDate": "Sun, 20 Dec 2026 13:00:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html"
   },
   {
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "description": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+   "pubDate": "Sun, 20 Dec 2026 12:45:45 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
   },
   {
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "description": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+   "pubDate": "Sun, 20 Dec 2026 13:26:34 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
   },
   {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "pubDate": "Fri, 18 Dec 2026 19:54:20 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+   "title": "New Berkshire buys push its Delta stake above 10%",
+   "description": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+   "pubDate": "Sun, 20 Dec 2026 12:30:21 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
   },
   {
-   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "description": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-   "pubDate": "Thu, 17 Dec 2026 14:30:01 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
-  },
-  {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "description": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-   "pubDate": "Thu, 17 Dec 2026 19:40:59 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-  },
-  {
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "description": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "pubDate": "Thu, 17 Dec 2026 13:51:23 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
-  },
-  {
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "description": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-   "pubDate": "Thu, 17 Dec 2026 05:07:40 GMT",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "pubDate": "Sun, 20 Dec 2026 09:37:08 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
   }
  ]
 }

@@ -113,7 +113,7 @@
 
   <!-- ── MACRO REGIME ─────────────────────────────────────── -->
   <div class="regime-bar">
-    <div class="regime-lbl">MARKET REGIME</div>
+    <div class="regime-lbl">MACRO TILT</div>
     <div class="regime-items" id="regimeItems">
       <div class="regime-item">Growth</div>
       <div class="regime-item">Inflation</div>
@@ -121,7 +121,7 @@
       <div class="regime-item">Stress</div>
     </div>
     <div class="regime-conf">
-      <span id="regimeConf">Awaiting data...</span>
+      <span id="regimeConf">Loading...</span>
       <div class="conf-track"><div class="conf-fill" id="confFill" style="width:0%"></div></div>
     </div>
   </div>
@@ -164,7 +164,7 @@
   <div class="sec-hdr">
     <span class="sec-tag tag-red">🎯 Sentiment</span>
     <span class="sec-title">Fear &amp; Greed Index</span>
-    <span class="sec-sub">Weighted composite — 6 live signals</span>
+    <span class="sec-sub">4 inputs · each scored against its own 2-year history</span>
   </div>
   <div class="gauge-section">
     <div class="gauge-left">
@@ -177,45 +177,15 @@
       </div>
       <div class="gauge-axis"><span>FEAR</span><span>GREED</span></div>
     </div>
-    <div class="gauge-comps">
-      <div class="gauge-comp">
-        <div class="gc-name">Equity Momentum</div>
-        <div class="gc-val" id="gc-eq" style="color:var(--txt-3)">—</div>
-        <div class="gc-bar"><div class="gc-fill" id="gcb-eq" style="width:0%"></div></div>
-      </div>
-      <div class="gauge-comp">
-        <div class="gc-name">Volatility Regime</div>
-        <div class="gc-val" id="gc-vol" style="color:var(--txt-3)">—</div>
-        <div class="gc-bar"><div class="gc-fill" id="gcb-vol" style="width:0%"></div></div>
-      </div>
-      <div class="gauge-comp">
-        <div class="gc-name">USD Liquidity</div>
-        <div class="gc-val" id="gc-usd" style="color:var(--txt-3)">—</div>
-        <div class="gc-bar"><div class="gc-fill" id="gcb-usd" style="width:0%"></div></div>
-      </div>
-      <div class="gauge-comp">
-        <div class="gc-name">Yield Curve</div>
-        <div class="gc-val" id="gc-crv" style="color:var(--txt-3)">—</div>
-        <div class="gc-bar"><div class="gc-fill" id="gcb-crv" style="width:0%"></div></div>
-      </div>
-      <div class="gauge-comp">
-        <div class="gc-name">Gold Safe Haven</div>
-        <div class="gc-val" id="gc-gld" style="color:var(--txt-3)">—</div>
-        <div class="gc-bar"><div class="gc-fill" id="gcb-gld" style="width:0%"></div></div>
-      </div>
-      <div class="gauge-comp">
-        <div class="gc-name">Crypto Risk</div>
-        <div class="gc-val" id="gc-cry" style="color:var(--txt-3)">—</div>
-        <div class="gc-bar"><div class="gc-fill" id="gcb-cry" style="width:0%"></div></div>
-      </div>
-    </div>
+    <div class="gauge-comps" id="gaugeComps"></div>
   </div>
+  <div class="sentiment-note" id="sentimentNote">Method loads with the data file.</div>
 
   <!-- ── NEWS ──────────────────────────────────────────────── -->
   <div class="sec-hdr">
     <span class="sec-tag tag-red">🔴 Breaking</span>
     <span class="sec-title">Market-Moving News</span>
-    <span class="sec-sub" id="newsTimestamp">Fetching live headlines...</span>
+    <span class="sec-sub" id="newsTimestamp">Loading headlines...</span>
   </div>
   <div class="news-grid" id="newsGrid">
     <div class="news-item" style="grid-column:1/-1;text-align:center;padding:24px;">
@@ -496,7 +466,7 @@
   <div class="footer-strip">
     <div id="lastRefresh">Last refreshed: —</div>
     <div>© 2026 Yuvraj Sureka &nbsp;·&nbsp; <span style="color:var(--red)">Not Financial Advice</span></div>
-    <div id="footerMeta">MacroPulse · Built with AI · Data: Yahoo Finance · CoinGecko · Frankfurter · World Bank</div>
+    <div id="footerMeta">MacroPulse · Built with AI · Data: Yahoo Finance · ICE BofA via FRED · CNBC / WSJ / MarketWatch RSS</div>
   </div>
 </footer>
 
