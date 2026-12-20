@@ -9,8 +9,7 @@
 //      every 10 minutes — a static page cannot call Yahoo directly)
 //   Crypto prices + dominance → CoinGecko direct (CORS enabled, no key)
 //   Crypto backup             → Binance direct   (CORS enabled, no key)
-//   FX rates                  → Frankfurter.dev direct (CORS enabled)
-//   FX backup                 → open.er-api.com  (CORS enabled, no key)
+//   FX rates                  → Yahoo Finance quotes in data.json
 // ================================================================
 
 'use strict';
@@ -125,7 +124,7 @@ let TILT = null;
 // Strategy per data type:
 //   Equities / yields / commodities / news → data.json (same origin)
 //   Crypto → CoinGecko direct, Binance direct fallback, cache
-//   FX     → Frankfurter direct, open.er-api fallback, cache
+//   FX     → Yahoo quotes in data.json
 // ================================================================
 
 async function fetchRaw(url, timeout=CFG.FETCH_TIMEOUT) {
@@ -401,11 +400,8 @@ function populateQS() {
   QS.niftyPrice= p('^NSEI');   QS.niftyPct = pc('^NSEI');
   QS.bniftyPct = pc('^NSEBANK');
 
-  // Supplement FX from Frankfurter live rates (more accurate than Yahoo FX via proxy)
-  if (FX.USDINR) { QS.inrPrice = FX.USDINR; }
-  if (FX.EURUSD && !GD['EURUSD=X']) {
-    GD['EURUSD=X'] = { price: FX.EURUSD, changePct: 0, change: 0 };
-  }
+  // FX comes from the same Yahoo quotes as everything else; no second source
+  // overrides a row, so the same row can never show a different rate.
 
   const btc = (CD.coins||[]).find(c=>c.id==='bitcoin');
   const eth = (CD.coins||[]).find(c=>c.id==='ethereum');
@@ -653,13 +649,16 @@ function renderFX() {
   const el=$('fxTable'); if(!el) return;
   el.innerHTML=pairs.map(f=>{
     const yahooD=GD[f.sym];
-    // Frankfurter live price is primary (updates every minute from ECB)
-    const price = (f.fxKey && FX[f.fxKey]) ? FX[f.fxKey] : yahooD?.price;
+    // One source only: the Yahoo quote in data.json, the same feed as every
+    // other price on the page. No second rate can override a row.
+    const price = yahooD?.price;
     const pct   = yahooD?.changePct || 0;
-    const isLive= !!(f.fxKey && FX[f.fxKey]);
-    const liveTag = isLive
-      ? ' <span style="font-size:9px;color:var(--green)">LIVE</span>'
-      : (yahooD?.stale ? ' <span style="font-size:9px;color:var(--gold)">CACHED</span>' : '');
+    const closeTag = yahooD?.stale && yahooD?.lastTradeTs
+      ? new Date(yahooD.lastTradeTs).toLocaleDateString('en-GB',{day:'2-digit',month:'short'}).toUpperCase() + ' CLOSE'
+      : null;
+    const liveTag = closeTag
+      ? ` <span style="font-size:9px;color:var(--gold)">${closeTag}</span>`
+      : '';
     const gauge=Math.min(100,Math.abs(pct)*30+30);
     return `<div class="rate-row">
       <div><div class="rate-name">${f.label}${liveTag}</div><div class="rate-sub">${f.sub}</div></div>
