@@ -10,6 +10,7 @@
 // ================================================================
 
 import { writeFileSync } from 'node:fs';
+import { buildSentiment, buildTilt } from './sentiment.mjs';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
@@ -144,40 +145,73 @@ function parseRss(xml, source) {
 }
 
 async function buildNews() {
-  // RSS first — these carry real summaries
+  // CNBC's feeds are the only ones found that carry same-day timestamps.
+  // The Dow Jones feeds (WSJ Markets, MarketWatch) still resolve but have
+  // not published since early 2025, so they are not used.
   const feeds = [
-    ['https://www.cnbc.com/id/10000664/device/rss/rss.html', 'CNBC'],
-    ['https://feeds.a.dj.com/rss/RSSMarketsMain.xml', 'WSJ Markets'],
-    ['https://feeds.content.dowjones.io/public/rss/mw_topstories', 'MarketWatch'],
+    ['https://www.cnbc.com/id/100003114/device/rss/rss.html', 'CNBC Markets'],
+    ['https://www.cnbc.com/id/10000664/device/rss/rss.html', 'CNBC Business'],
     ['https://feeds.bbci.co.uk/news/business/rss.xml', 'BBC Business'],
   ];
-  for (const [url, name] of feeds) {
+
+  const items = [];
+  await Promise.all(feeds.map(async ([url, name]) => {
     try {
-      const xml = await get(url);
-      const articles = parseRss(xml, name);
-      if (articles.length) return articles;
-    } catch (e) { /* next feed */ }
+      const xml = await get(url, 15000);
+      for (const a of parseRss(xml, name)) items.push(a);
+    } catch (e) { /* one dead feed must not sink the rest */ }
+  }));
+
+  for (const q of ['stock market', 'federal reserve', 'oil prices']) {
+    try {
+      const json = JSON.parse(await get(`https://query1.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(q)}&newsCount=10&quotesCount=0&enableNavLinks=false`, 15000));
+      for (const n of (json?.news || [])) {
+        if (!n.title || !n.providerPublishTime) continue;
+        items.push({
+          title: n.title,
+          description: stripTags(n.summary || '').slice(0, 220),
+          pubDate: new Date(n.providerPublishTime * 1000).toISOString(),
+          source: n.publisher || 'Yahoo Finance',
+          link: n.link || '#',
+        });
+      }
+    } catch (e) { /* skip */ }
   }
 
-  // Yahoo Finance search news as a fallback
-  for (const q of ['markets', 'stocks economy', 'federal reserve inflation']) {
-    try {
-      const text = await get(`https://query1.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(q)}&newsCount=8&quotesCount=0&enableNavLinks=false`);
-      const news = JSON.parse(text)?.news || [];
-      const articles = news.map(n => ({
-        title: n.title || '',
-        description: stripTags(n.summary || '').slice(0, 220),
-        pubDate: n.providerPublishTime ? new Date(n.providerPublishTime * 1000).toISOString() : new Date().toISOString(),
-        source: n.publisher || 'Yahoo Finance',
-        link: n.link || '#',
-      })).filter(a => a.title.length > 5);
-      if (articles.length) return articles.slice(0, 10);
-    } catch (e) { /* try next */ }
-  }
+  const MAX_AGE_MIN = 360;
+  const now = Date.now();
+  const seen = new Set();
+  const live = items.filter(a => {
+    const t = new Date(a.pubDate).getTime();
+    if (!a.title || a.title.length < 8) return false;
+    if (isNaN(t) || now - t > MAX_AGE_MIN * 60000) return false;
+    const key = a.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 60);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
 
-  return [];
+  const KEY = [
+    [6, ['fed', 'fomc', 'powell', 'rate cut', 'rate hike', 'interest rate', 'inflation', 'cpi', 'pce']],
+    [5, ['tariff', 'recession', 'gdp', 'jobs report', 'payrolls', 'unemployment', 'treasury', 'yield']],
+    [4, ['oil', 'opec', 'crude', 'brent', 'gold', 'dollar', 'yuan', 'yen', 'ecb', 'boj', 'rbi']],
+    [3, ['nvidia', 'apple', 'microsoft', 'alphabet', 'amazon', 'meta', 'tesla', 'semiconductor', 'ai ']],
+    [3, ['stocks', 'wall street', 's&p', 'nasdaq', 'dow', 'bitcoin', 'earnings']],
+  ];
+  const score = a => {
+    const t = (' ' + a.title + ' ' + (a.description || '') + ' ').toLowerCase();
+    let sc = 0;
+    for (const [w, words] of KEY) if (words.some(k => t.includes(k))) sc += w;
+    const ageMin = (now - new Date(a.pubDate).getTime()) / 60000;
+    sc += Math.max(0, 6 - ageMin / 30);
+    return sc;
+  };
+
+  const ranked = live.sort((a, b) => score(b) - score(a)).slice(0, 8);
+  const freshMin = ranked.length ? Math.round((now - new Date(ranked[0].pubDate).getTime()) / 60000) : null;
+  console.error(`news: ${items.length} pulled, ${live.length} under ${MAX_AGE_MIN}min, freshest ${freshMin}min old`);
+  return ranked;
 }
-
 
 // ── CRYPTO ──────────────────────────────────────────────────────────
 // CoinGecko's keyless tier rate-limits hard now, so prices come from Yahoo
@@ -212,10 +246,70 @@ async function buildCrypto(quotes) {
   return { coins, global };
 }
 
+// ── DAILY HISTORY (for the sentiment percentiles) ────────────────────
+async function history(sym, range = '3y') {
+  const url = `https://query2.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=1d&range=${range}`;
+  try {
+    const json = JSON.parse(await get(url, 20000));
+    const r = json?.chart?.result?.[0];
+    const ts = r?.timestamp || [];
+    const close = r?.indicators?.quote?.[0]?.close || [];
+    const out = [];
+    for (let i = 0; i < ts.length; i++) {
+      if (close[i] == null) continue;
+      out.push({ d: new Date(ts[i] * 1000).toISOString().slice(0, 10), c: close[i] });
+    }
+    return out;
+  } catch (e) {
+    console.error('history failed for', sym, e.message);
+    return [];
+  }
+}
+
+// FRED publishes series as CSV with no key. No custom User-Agent: FRED's edge
+// 403s curl-like strings but serves the default Node/undici one.
+async function fredSeries(id, years = 3) {
+  const start = new Date(Date.now() - years * 365 * 864e5).toISOString().slice(0, 10);
+  const url = `https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${start}`;
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 20000);
+    const r = await fetch(url, { signal: ctrl.signal });
+    clearTimeout(timer);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const text = await r.text();
+    const out = [];
+    for (const line of text.split('\n').slice(1)) {
+      const [d, v] = line.trim().split(',');
+      if (!d || !v || v === '.') continue;
+      const n = Number(v);
+      if (!Number.isFinite(n)) continue;
+      out.push({ d, c: n });
+    }
+    return out;
+  } catch (e) {
+    console.error('FRED failed for', id, e.message);
+    return [];
+  }
+}
+
+async function buildSentimentBlock() {
+  const [spx, vix, tlt, hyg, lqd, copper, oil, dxy, tnx] = await Promise.all([
+    history('^GSPC'), history('^VIX'), history('TLT'),
+    history('HYG'), history('LQD'),
+    history('HG=F'), history('CL=F'), history('DX-Y.NYB'), history('^TNX'),
+  ]);
+  console.error(`history rows — spx ${spx.length}, vix ${vix.length}, tlt ${tlt.length}, hyg ${hyg.length}, lqd ${lqd.length}, copper ${copper.length}, oil ${oil.length}, dxy ${dxy.length}, tnx ${tnx.length}`);
+  const sentiment = buildSentiment({ spx, vix, tlt, hyg, lqd });
+  const tilt = buildTilt({ spx, copper, oil, dxy, tnx, vix, hyg });
+  return { sentiment, tilt };
+}
+
 async function main() {
   const started = new Date();
   const [{ quotes, failed }, news] = await Promise.all([buildQuotes(), buildNews()]);
   const crypto = await buildCrypto(quotes);
+  const { sentiment, tilt } = await buildSentimentBlock();
 
   const payload = {
     generated_at: new Date().toISOString(),
@@ -224,11 +318,13 @@ async function main() {
     failed,
     quotes,
     crypto,
+    sentiment,
+    tilt,
     news,
   };
 
   writeFileSync(new URL('../data.json', import.meta.url), JSON.stringify(payload, null, 1) + '\n');
-  console.log(`wrote data.json: ${payload.count} quotes, ${crypto.coins.length} coins, ${news.length} news items in ${Date.now() - started.getTime()}ms`);
+  console.log(`wrote data.json: ${payload.count} quotes, ${crypto.coins.length} coins, ${news.length} news items, sentiment ${sentiment.composite ?? 'n/a'} (${sentiment.coverage}/4 inputs) in ${Date.now() - started.getTime()}ms`);
   if (failed.length) console.log('missing:', failed.join(', '));
   if (payload.count < 10) {
     console.error('Too few quotes — refusing to publish a near-empty data.json');
