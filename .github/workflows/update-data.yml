@@ -2,8 +2,9 @@ name: Update market data
 
 on:
   schedule:
-    # every 10 minutes (GitHub may delay scheduled runs by a few minutes)
-    - cron: '*/10 * * * *'
+    # every 10 minutes, offset off the hour to dodge GitHub's busiest slots
+    # (GitHub delays or drops runs that pile onto :00/:10/:20)
+    - cron: '4,14,24,34,44,54 * * * *'
   workflow_dispatch:
 
 permissions:
