@@ -8,19 +8,19 @@
     style.css   ← all styling
     app.js      ← data engine + render functions
   
-  TO ENABLE LIVE DATA: Upload all 3 files to GitHub Pages or Netlify.
-  Local file:// protocol blocks CORS proxies — data will not load locally.
+  HOW THE DATA ARRIVES:
+    scripts/fetch-data.mjs runs in GitHub Actions every 10 minutes, pulls the
+    numbers server-side and commits them as data.json next to this file.
+    app.js reads data.json from its own origin — no CORS proxy, no API key.
+    Crypto and FX are still fetched live from the browser (CoinGecko, Frankfurter).
   
   DATA SOURCES:
-    Yahoo Finance  → corsproxy.io / allorigins (equities, yields, FX, commodities)
+    Yahoo Finance chart API → data.json (equities, yields, FX, commodities)
+    Yahoo Finance news + BBC / CNBC / MarketWatch RSS → data.json (headlines)
     CoinGecko      → direct (crypto — CORS enabled)
     Binance        → direct fallback (crypto)
     Frankfurter    → direct (FX rates — CORS enabled)
     open.er-api    → direct fallback (FX rates)
-    Reuters RSS    → allorigins proxy (news)
-    BBC Business   → allorigins proxy (news fallback)
-    Econdb         → allorigins proxy (macro calendar)
-    World Bank     → direct (India fundamentals — CORS enabled)
 -->
 <html lang="en">
 <head>
@@ -396,7 +396,7 @@
   <div class="sec-hdr">
     <span class="sec-tag tag-india">🇮🇳 India Focus</span>
     <span class="sec-title">India Macro Snapshot</span>
-    <span class="sec-sub">Live prices — refreshed every 45 seconds</span>
+    <span class="sec-sub">Live prices · data.json refreshed every 10 minutes</span>
   </div>
   <div class="india-panel">
     <div style="font-size:10px;font-family:var(--f-mono);color:var(--txt-3);text-transform:uppercase;letter-spacing:1px;">

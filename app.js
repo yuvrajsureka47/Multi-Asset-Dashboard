@@ -2,17 +2,15 @@
 // MacroPulse — app.js
 // Curated by Yuvraj Sureka | IB Analyst | CFA L2 | Trading
 //
-// DATA SOURCES (all live, current-minute data only):
-//   Equities, yields, FX, commodities → Yahoo Finance via proxy chain
-//   Crypto prices + dominance          → CoinGecko direct (no key needed)
-//   Crypto backup                      → Binance direct   (no key needed)
-//   FX rates                           → Frankfurter.app direct (no key)
-//   FX backup                          → open.er-api.com  (no key needed)
-//   News headlines                     → Reuters RSS / BBC RSS via proxy
-//
-// REMOVED (stale data — not useful for real-time dashboard):
-//   World Bank CPI / lending rate (1-2 year lag — removed)
-//   Econdb macro calendar (proxy fails consistently — removed)
+// DATA SOURCES:
+//   Equities, yields, FX, commodities, news → data.json
+//     (built server-side by scripts/fetch-data.mjs from the Yahoo Finance
+//      chart API + Yahoo Finance news / RSS, refreshed by a GitHub Action
+//      every 10 minutes — a static page cannot call Yahoo directly)
+//   Crypto prices + dominance → CoinGecko direct (CORS enabled, no key)
+//   Crypto backup             → Binance direct   (CORS enabled, no key)
+//   FX rates                  → Frankfurter.dev direct (CORS enabled)
+//   FX backup                 → open.er-api.com  (CORS enabled, no key)
 // ================================================================
 
 'use strict';
@@ -126,9 +124,9 @@ const QS = {
 // ================================================================
 // FETCH LAYER
 // Strategy per data type:
-//   Yahoo Finance → corsproxy.io first, allorigins fallback, then cache
-//   Crypto        → CoinGecko direct, Binance direct fallback, cache
-//   FX            → Frankfurter direct, open.er-api fallback, cache
+//   Equities / yields / commodities / news → data.json (same origin)
+//   Crypto → CoinGecko direct, Binance direct fallback, cache
+//   FX     → Frankfurter direct, open.er-api fallback, cache
 // ================================================================
 
 async function fetchRaw(url, timeout=CFG.FETCH_TIMEOUT) {
@@ -190,78 +188,78 @@ function parseYahoo(json) {
   };
 }
 
-async function fetchYahooSymbol(sym) {
-  // Use interval=2m range=1d → returns intraday bars with live last price
-  // interval=1d range=1d only returns the daily bar which can be yesterday's close
-  // For yields/FX/commodities use 5m interval which updates more frequently
-  const isYield = sym.startsWith('^I') || sym === '^IRX' || sym === '^FVX' || sym === '^TNX' || sym === '^TYX';
-  const interval = isYield ? '5m' : '2m';
+// ── DATA FILE ────────────────────────────────────────────────────────
+// The numbers are fetched server-side by scripts/fetch-data.mjs, which a
+// GitHub Action runs every 10 minutes and commits as data.json next to this
+// page. A browser cannot call Yahoo Finance directly (the endpoint sends no
+// CORS headers), and every public CORS proxy this page used to lean on is now
+// dead or key-gated. Reading a same-origin file always works.
+const SYM_ALL = [
+  ...SYM.us, ...SYM.eu, ...SYM.asia, ...SYM.india,
+  ...SYM.yield, ...SYM.fx, ...SYM.comm,
+  ...SYM.ai_us, ...SYM.ai_tw, ...SYM.ai_jp,
+];
 
-  const endpoints = [
-    `https://query2.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=${interval}&range=1d&includePrePost=true`,
-    `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=${interval}&range=1d&includePrePost=true`,
-    // Fallback: daily interval (less fresh but works when 2m is blocked)
-    `https://query2.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=1d&range=5d`,
-    `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?interval=1d&range=5d`,
-  ];
+let DATA_FILE = { at: 0, payload: null };
+let DATA_TS   = null;   // generated_at of the data currently on screen
 
-  const proxies = shuffle([
-    url => `https://corsproxy.io/?${encodeURIComponent(url)}`,
-    url => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`,
-    url => `https://corsproxy.org/?${encodeURIComponent(url)}`,
-    url => `https://thingproxy.freeboard.io/fetch/${url}`,
-  ]);
-
-  for (const ep of endpoints) {
-    for (const mkProxy of proxies) {
-      const proxied = mkProxy(ep);
-      try {
-        const r = await fetchRaw(proxied, 7000);
-        let json;
-        if (proxied.includes('allorigins')) {
-          const w = await r.json();
-          if (!w?.contents) continue;
-          json = JSON.parse(w.contents);
-        } else {
-          json = await r.json();
-        }
-        const result = parseYahoo(json);
-        if (result && !result.stale) {
-          // Fresh data — save to cache and return
-          CACHE.set('y_'+sym, result);
-          return result;
-        } else if (result && result.stale) {
-          // Got data but it's stale (weekend/holiday) — still valid, save it
-          CACHE.set('y_'+sym, result);
-          return result;
-        }
-      } catch(e) { continue; }
+let DATA_INFLIGHT = null;
+async function loadDataFile() {
+  if (DATA_FILE.payload && Date.now() - DATA_FILE.at < 20000) return DATA_FILE.payload;
+  if (DATA_INFLIGHT) return DATA_INFLIGHT;
+  DATA_INFLIGHT = (async () => {
+    try {
+      const r = await fetchRaw('data.json?t=' + Date.now(), 12000);
+      const payload = await r.json();
+      DATA_FILE = { at: Date.now(), payload };
+      return payload;
+    } finally {
+      DATA_INFLIGHT = null;
     }
-  }
+  })();
+  return DATA_INFLIGHT;
+}
 
-  // All proxies failed — return cache
-  const cached = CACHE.get('y_'+sym, 48*60*60*1000); // accept up to 48h cache
-  return cached ? { ...cached, stale: true } : null;
+function toQuoteMap(payload) {
+  const out = {};
+  const quotes = payload?.quotes || {};
+  const now = Date.now();
+  for (const [sym, q] of Object.entries(quotes)) {
+    if (!q || typeof q.price !== 'number' || !q.prev) continue;
+    out[sym] = {
+      price:        q.price,
+      prev:         q.prev,
+      change:       q.change,
+      changePct:    q.changePct,
+      lastTradeTs:  q.ts || null,
+      stale:        q.ts ? (now - q.ts) > 36 * 60 * 60 * 1000 : false,
+      currency:     q.currency || 'USD',
+      exchangeName: q.exchange || '',
+    };
+  }
+  return out;
 }
 
 async function fetchAllYahoo() {
-  const all = [
-    ...SYM.us, ...SYM.eu, ...SYM.asia, ...SYM.india,
-    ...SYM.yield, ...SYM.fx,  ...SYM.comm,
-    ...SYM.ai_us, ...SYM.ai_tw, ...SYM.ai_jp,
-  ];
-  const results = {};
-  for (let i=0; i<all.length; i+=CFG.CHUNK_SIZE) {
-    const chunk   = all.slice(i, i+CFG.CHUNK_SIZE);
-    const settled = await Promise.allSettled(chunk.map(s=>fetchYahooSymbol(s)));
-    chunk.forEach((sym,idx)=>{
-      if (settled[idx].status==='fulfilled' && settled[idx].value) {
-        results[sym] = settled[idx].value;
-      }
-    });
-    if (i+CFG.CHUNK_SIZE < all.length) await sleep(CFG.CHUNK_DELAY);
+  try {
+    const payload = await loadDataFile();
+    DATA_TS = payload?.generated_at || null;
+    const parsed = toQuoteMap(payload);
+    if (Object.keys(parsed).length) {
+      Object.entries(parsed).forEach(([s, v]) => CACHE.set('y_' + s, v));
+      return parsed;
+    }
+    console.warn('data.json carried no usable quotes');
+  } catch (e) {
+    console.warn('data.json failed to load:', e);
   }
-  return results;
+  // Last resort: whatever this browser cached on an earlier visit
+  const cached = {};
+  for (const sym of SYM_ALL) {
+    const c = CACHE.get('y_' + sym, 72 * 60 * 60 * 1000);
+    if (c) cached[sym] = { ...c, stale: true };
+  }
+  return cached;
 }
 
 // ── CRYPTO: CoinGecko → Binance fallback ────────────────────────────
@@ -293,6 +291,18 @@ async function fetchCrypto() {
     }));
     CACHE.set('crypto_coins', coins);
     return { coins, global: CACHE.get('crypto_global') };
+  } catch(e) {}
+
+  // Fall back to the crypto block in data.json (built server-side, always there)
+  try {
+    const payload = await loadDataFile();
+    const coins  = payload?.crypto?.coins || [];
+    const glob   = payload?.crypto?.global || null;
+    if (coins.length) {
+      CACHE.set('crypto_coins', coins);
+      if (glob) CACHE.set('crypto_global', glob);
+      return { coins, global: glob || CACHE.get('crypto_global') || null };
+    }
   } catch(e) {}
 
   // Return cache
@@ -357,119 +367,17 @@ async function fetchFX() {
   return CACHE.get('fx_live', 6*60*60*1000) || {};
 }
 
-// ── NEWS: Yahoo Finance → Reuters → BBC → CNBC ───────────────────────
-// Rotates proxies on each call to avoid cached responses.
-// newsCallCount increments each refresh to ensure different proxy is used.
+// ── NEWS ─────────────────────────────────────────────────────────────
+// Headlines ride along in data.json (Yahoo Finance news, then RSS feeds,
+// fetched server-side). No proxy needed.
 let newsCallCount = 0;
 async function fetchNews() {
   newsCallCount++;
-  const ts = Date.now();
-
-  // Proxy builders — we rotate which one is FIRST each call
-  // so allorigins doesn't keep serving the same cached response
-  const ALL_PROXIES = [
-    u => `https://corsproxy.io/?${encodeURIComponent(u)}`,
-    u => `https://api.allorigins.win/get?url=${encodeURIComponent(u)}`,
-    u => `https://corsproxy.org/?${encodeURIComponent(u)}`,
-    u => `https://thingproxy.freeboard.io/fetch/${u}`,
-  ];
-
-  // Rotate starting proxy based on call count
-  const proxies = [
-    ...ALL_PROXIES.slice(newsCallCount % ALL_PROXIES.length),
-    ...ALL_PROXIES.slice(0, newsCallCount % ALL_PROXIES.length),
-  ];
-
-  // Helper: parse allorigins wrapped response
-  const parseProxy = async (r, proxiedUrl) => {
-    if (proxiedUrl.includes('allorigins')) {
-      const w = await r.json();
-      return w?.contents ? w.contents : null;
-    }
-    return await r.text();
-  };
-
-  // ── ATTEMPT 1: Yahoo Finance News API ──────────────────────────────
-  const YF_NEWS_QUERIES = ['markets', 'stocks economy', 'federal reserve inflation'];
-  const query = YF_NEWS_QUERIES[newsCallCount % YF_NEWS_QUERIES.length];
-  const yfUrl = `https://query1.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(query)}&newsCount=8&quotesCount=0&enableNavLinks=false`;
-
-  for (const mkProxy of proxies) {
-    const proxied = mkProxy(yfUrl);
-    try {
-      const r    = await fetchRaw(proxied, 7000);
-      const text = await parseProxy(r, proxied);
-      if (!text) continue;
-      const json = JSON.parse(text);
-      const news = json?.news || [];
-      if (news.length > 0) {
-        const articles = news.slice(0, 8).map(n => ({
-          title:   n.title || '',
-          description: n.summary || '',
-          pubDate: n.providerPublishTime
-            ? new Date(n.providerPublishTime * 1000).toISOString()
-            : new Date().toISOString(),
-          source:  n.publisher || 'Yahoo Finance',
-          link:    n.link || '#',
-        })).filter(a => a.title.length > 5);
-        if (articles.length > 0) {
-          CACHE.set('news', articles);
-          return articles;
-        }
-      }
-    } catch(e) { continue; }
-  }
-
-  // ── ATTEMPT 2: Yahoo Finance v2 trending news ───────────────────────
-  const yfV2 = `https://query2.finance.yahoo.com/v1/finance/trending/US?count=10&ts=${ts}`;
-  for (const mkProxy of proxies) {
-    const proxied = mkProxy(yfV2);
-    try {
-      const r    = await fetchRaw(proxied, 7000);
-      const text = await parseProxy(r, proxied);
-      if (!text) continue;
-      const json = JSON.parse(text);
-      const quotes = json?.finance?.result?.[0]?.quotes || [];
-      // trending gives symbols not news, skip to RSS
-      if (quotes.length === 0) continue;
-    } catch(e) { continue; }
-    break;
-  }
-
-  // ── ATTEMPT 3: RSS feeds — try each proxy for each source ──────────
-  const RSS = [
-    { url: 'https://feeds.reuters.com/reuters/businessNews',         name: 'Reuters' },
-    { url: 'https://feeds.bbci.co.uk/news/business/rss.xml',        name: 'BBC Business' },
-    { url: 'https://www.cnbc.com/id/10000664/device/rss/rss.html',  name: 'CNBC' },
-    { url: 'https://feeds.marketwatch.com/marketwatch/topstories/',  name: 'MarketWatch' },
-  ];
-
-  for (const src of RSS) {
-    for (const mkProxy of proxies) {
-      const proxied = mkProxy(src.url);
-      try {
-        const r    = await fetchRaw(proxied, 7000);
-        const text = await parseProxy(r, proxied);
-        if (!text) continue;
-        const doc   = new DOMParser().parseFromString(text, 'text/xml');
-        const items = Array.from(doc.querySelectorAll('item')).slice(0, 10);
-        if (!items.length) continue;
-        const articles = items.map(el => ({
-          title:       el.querySelector('title')?.textContent || '',
-          description: el.querySelector('description')?.textContent?.replace(/<[^>]+>/g, '') || '',
-          pubDate:     el.querySelector('pubDate')?.textContent || new Date().toISOString(),
-          source:      src.name,
-          link:        el.querySelector('link')?.textContent || '#',
-        })).filter(a => a.title.length > 5);
-        if (articles.length > 0) {
-          CACHE.set('news', articles);
-          return articles;
-        }
-      } catch(e) { continue; }
-    }
-  }
-
-  // All sources failed — serve cache
+  try {
+    const payload = await loadDataFile();
+    const articles = Array.isArray(payload?.news) ? payload.news : [];
+    if (articles.length) { CACHE.set('news', articles); return articles; }
+  } catch (e) { console.warn('news load failed:', e); }
   return CACHE.get('news') || [];
 }
 
@@ -887,17 +795,20 @@ function renderCrypto() {
     if(!coin) return;
     const p=$(pid); if(p) p.textContent='$'+fmt(coin.current_price,2);
     const c=$(cid); if(c){c.textContent=fmtPct(coin.price_change_percentage_24h);c.className='c-chg '+clr(coin.price_change_percentage_24h);}
-    const v=$(vid); if(v) v.textContent='Vol: $'+(coin.total_volume/1e9).toFixed(2)+'B';
+    const v=$(vid); if(v) v.textContent = coin.total_volume ? 'Vol: $'+(coin.total_volume/1e9).toFixed(2)+'B' : '';
   };
   set('btc-price','btc-chg','btc-vol',btc);
   set('eth-price','eth-chg','eth-vol',eth);
   set('sol-price','sol-chg','sol-vol',sol);
 
   const dom=g?.market_cap_percentage?.btc;
+  const domEl=$('btc-dom'), sig=$('dom-signal');
   if(dom){
-    const el=$('btc-dom'); if(el) el.textContent=dom.toFixed(1)+'%';
-    const sig=$('dom-signal');
+    if(domEl) domEl.textContent=dom.toFixed(1)+'%';
     if(sig){ sig.textContent=dom>65?'BTC dominance very high — defensive crypto':dom>55?'Balanced':'Altcoin season — max risk appetite'; sig.className='c-chg '+(dom>55?'flat':'up'); }
+  } else {
+    if(domEl) domEl.textContent='n/a';
+    if(sig){ sig.textContent='Dominance feed unavailable'; sig.className='c-chg flat'; }
   }
   const mc=g?.total_market_cap?.usd;
   const el=$('total-mcap'); if(el&&mc) el.textContent='MCap: $'+(mc/1e12).toFixed(2)+'T';
@@ -942,7 +853,7 @@ function renderSummary(got) {
   const fg=QS.fg, r=QS.regime, el=$('summaryText');
   if(!el) return;
   if(!got||fg.composite===null){
-    el.innerHTML=`<strong>MacroPulse</strong> — <strong style="color:var(--red)">No live data loaded.</strong> Proxies may be rate-limited. Auto-retrying every 45s. If this persists, hard-refresh the page (Ctrl+Shift+R). Curated by <strong>Yuvraj Sureka</strong>.`;
+    el.innerHTML=`<strong>MacroPulse</strong> — <strong style="color:var(--red)">Data file not loaded.</strong> The 10-minute data job may not have run yet. Auto-retrying every 45s; if this persists, hard-refresh (Ctrl+Shift+R). Curated by <strong>Yuvraj Sureka</strong>.`;
     return;
   }
   const q=got>30?'Full':got>15?'Partial':'Limited';
@@ -979,7 +890,7 @@ function renderNews(articles) {
     return `<div class="news-item" style="cursor:${link?'pointer':'default'}" ${link?`onclick="window.open('${a.link}','_blank')"`:''}><div class="news-hdr"><span class="news-cat ${cat.cat}">${cat.label}</span><span class="news-time">${ago(a.pubDate)}</span></div><div class="news-hl">${a.title}</div><div class="news-imp ${imp}">→ ${desc||'Click to read full article.'}${desc.length>=130?'...':''}</div><div class="news-src">${a.source}</div></div>`;
   }).join('');
   const ts=$('newsTimestamp');
-  if(ts) ts.textContent='Updated '+new Date().toLocaleTimeString()+' (fetch #'+newsCallCount+')';
+  if(ts) ts.textContent='Updated '+new Date().toLocaleTimeString()+' (load #'+newsCallCount+')';
 }
 
 function renderIndiaPanel() {
@@ -1128,7 +1039,7 @@ function startCountdown(){
 async function refreshAll(){
   const btn=$('refreshBtn'); if(btn) btn.classList.add('loading');
   const sumEl=$('summaryText');
-  if(sumEl) sumEl.innerHTML='<strong>MacroPulse</strong> — Fetching live data... first load takes 20–30 seconds.';
+  if(sumEl) sumEl.innerHTML='<strong>MacroPulse</strong> — Loading market data…';
 
   try {
     // All fetches run in parallel where possible
@@ -1171,8 +1082,12 @@ async function refreshAll(){
     // Status
     const stale = Object.values(GD).filter(d=>d?.stale).length;
     const fresh  = got - stale;
-    const dot    = fresh > 30 ? '🟢' : fresh > 15 ? '🟡' : '🔴';
-    $('lastRefresh').textContent = `${dot} ${fresh} live, ${stale} cached — ${new Date().toLocaleTimeString()}`;
+    const dot    = fresh > 30 ? '🟢' : fresh > 0 ? '🟡' : '⚪';
+    const when   = DATA_TS
+      ? new Date(DATA_TS).toLocaleString('en-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})
+      : 'unknown';
+    const closed = fresh === 0 && got > 0 ? ' · markets closed, last close' : '';
+    $('lastRefresh').textContent = `${dot} ${got} instruments${closed} · data as of ${when}`;
 
     startCountdown();
 
