@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:08:11.661Z",
+ "generated_at": "2026-12-22T03:18:21.859Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -18,7 +18,7 @@
    "prev": 27826.762,
    "change": 71.15400000000227,
    "changePct": 0.25570348429329387,
-   "ts": 1797890885000,
+   "ts": 1797891359000,
    "currency": "USD",
    "exchange": "NIM"
   },
@@ -46,7 +46,7 @@
    "change": 39.67000000000007,
    "changePct": 0.648140130281559,
    "ts": 1797872400000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -68,38 +68,38 @@
    "exchange": "GER"
   },
   "^N225": {
-   "price": 61438.76,
-   "prev": 60482.35,
-   "change": 956.4100000000035,
-   "changePct": 1.5813042978654162,
-   "ts": 1797835503000,
+   "price": 61489.32,
+   "prev": 61438.76,
+   "change": 50.55999999999767,
+   "changePct": 0.0822933275346014,
+   "ts": 1797906903000,
    "currency": "JPY",
    "exchange": "OSA"
   },
   "^HSI": {
-   "price": 22214.8,
-   "prev": 22006.64,
-   "change": 208.15999999999985,
-   "changePct": 0.9458963294714681,
-   "ts": 1797840506000,
+   "price": 22288.46,
+   "prev": 22214.8,
+   "change": 73.65999999999985,
+   "changePct": 0.3315807479698213,
+   "ts": 1797908594000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3624.261,
-   "prev": 3619.74,
-   "change": 4.5210000000001855,
-   "changePct": 0.12489847337102072,
-   "ts": 1797836434000,
+   "price": 3615.2236,
+   "prev": 3624.2612,
+   "change": -9.037600000000111,
+   "changePct": -0.2493639255360544,
+   "ts": 1797908595000,
    "currency": "CNY",
    "exchange": "SHH"
   },
   "^KS11": {
-   "price": 5290.34,
-   "prev": 5150.48,
-   "change": 139.86000000000058,
-   "changePct": 2.7154750625184567,
-   "ts": 1797851140000,
+   "price": 5205.26,
+   "prev": 5290.34,
+   "change": -85.07999999999993,
+   "changePct": -1.608214216855626,
+   "ts": 1797908290000,
    "currency": "KRW",
    "exchange": "KSC"
   },
@@ -176,101 +176,101 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0703,
-   "prev": 1.0671,
-   "change": 0.0032000000000000917,
-   "changePct": 0.2998781744916214,
-   "ts": 1797890888000,
+   "price": 1.0691,
+   "prev": 1.0709,
+   "change": -0.0018000000000000238,
+   "changePct": -0.16808292090765,
+   "ts": 1797909488000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2785,
-   "prev": 1.277,
-   "change": 0.0015000000000000568,
-   "changePct": 0.11746280344558002,
-   "ts": 1797890828000,
+   "price": 1.2757,
+   "prev": 1.2774,
+   "change": -0.0017000000000000348,
+   "changePct": -0.13308282448724243,
+   "ts": 1797909488000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.601,
-   "prev": 161.779,
-   "change": -0.17799999999999727,
-   "changePct": -0.11002664128224138,
-   "ts": 1797890885000,
+   "price": 161.725,
+   "prev": 161.654,
+   "change": 0.07099999999999795,
+   "changePct": 0.043920967003599015,
+   "ts": 1797909497000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.176,
-   "prev": 106.292,
-   "change": -0.11599999999999966,
-   "changePct": -0.10913333082452081,
-   "ts": 1797890287000,
+   "price": 106.281,
+   "prev": 106.156,
+   "change": 0.125,
+   "changePct": 0.11775123403293265,
+   "ts": 1797908897000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
    "price": 92.36,
-   "prev": 92.295,
-   "change": 0.06499999999999773,
-   "changePct": 0.07042635028982905,
+   "prev": 92.36,
+   "change": 0,
+   "changePct": 0,
    "ts": 1797890873000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3635.5,
-   "prev": 3677.9,
-   "change": -42.40000000000009,
-   "changePct": -1.1528317790043257,
-   "ts": 1797890274000,
+   "price": 3630.2,
+   "prev": 3635.9,
+   "change": -5.700000000000273,
+   "changePct": -0.15676998817349963,
+   "ts": 1797908895000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.29,
-   "prev": 43.139,
-   "change": -0.8490000000000038,
-   "changePct": -1.968056746795252,
-   "ts": 1797890281000,
+   "price": 42.045,
+   "prev": 42.306,
+   "change": -0.2609999999999957,
+   "changePct": -0.6169337682598112,
+   "ts": 1797908876000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.498,
-   "prev": 5.45,
-   "change": 0.04800000000000004,
-   "changePct": 0.8807339449541293,
-   "ts": 1797890269000,
+   "price": 5.4915,
+   "prev": 5.4825,
+   "change": 0.009000000000000341,
+   "changePct": 0.16415868673051237,
+   "ts": 1797908839000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 81.79,
-   "prev": 80.69,
-   "change": 1.1000000000000085,
-   "changePct": 1.363242037427201,
-   "ts": 1797890286000,
+   "price": 81.5,
+   "prev": 81.67,
+   "change": -0.1700000000000017,
+   "changePct": -0.20815476919309625,
+   "ts": 1797908895000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 88.72,
-   "prev": 87.8,
-   "change": 0.9200000000000017,
-   "changePct": 1.0478359908883845,
-   "ts": 1797890021000,
+   "price": 88.44,
+   "prev": 88.59,
+   "change": -0.15000000000000568,
+   "changePct": -0.16931933626820825,
+   "ts": 1797908758000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.484,
-   "prev": 3.571,
-   "change": -0.08700000000000019,
-   "changePct": -2.436292355082615,
-   "ts": 1797890276000,
+   "price": 3.525,
+   "prev": 3.499,
+   "change": 0.0259999999999998,
+   "changePct": 0.7430694484138268,
+   "ts": 1797908882000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -347,56 +347,56 @@
    "exchange": "NYQ"
   },
   "2330.TW": {
-   "price": 2195,
-   "prev": 2125,
-   "change": 70,
-   "changePct": 3.294117647058824,
-   "ts": 1797831004000,
+   "price": 2170,
+   "prev": 2195,
+   "change": -25,
+   "changePct": -1.1389521640091116,
+   "ts": 1797908299000,
    "currency": "TWD",
    "exchange": "TAI"
   },
   "005930.KS": {
-   "price": 185600,
-   "prev": 178100,
-   "change": 7500,
-   "changePct": 4.211117349803481,
-   "ts": 1797834629000,
+   "price": 180900,
+   "prev": 185600,
+   "change": -4700,
+   "changePct": -2.5323275862068964,
+   "ts": 1797908299000,
    "currency": "KRW",
    "exchange": "KSC"
   },
   "000660.KS": {
-   "price": 1247000,
-   "prev": 1225000,
-   "change": 22000,
-   "changePct": 1.7959183673469388,
-   "ts": 1797834621000,
+   "price": 1194000,
+   "prev": 1247000,
+   "change": -53000,
+   "changePct": -4.250200481154772,
+   "ts": 1797908299000,
    "currency": "KRW",
    "exchange": "KSC"
   },
   "8035.T": {
-   "price": 8545,
-   "prev": 8606,
-   "change": -61,
-   "changePct": -0.7088078085056937,
-   "ts": 1797834600000,
+   "price": 8350,
+   "prev": 8545,
+   "change": -195,
+   "changePct": -2.2820362785254535,
+   "ts": 1797906600000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "6857.T": {
-   "price": 29975,
-   "prev": 29285,
-   "change": 690,
-   "changePct": 2.3561550281714188,
-   "ts": 1797834600000,
+   "price": 29300,
+   "prev": 29975,
+   "change": -675,
+   "changePct": -2.2518765638031693,
+   "ts": 1797906600000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "9984.T": {
-   "price": 4520,
-   "prev": 4229,
-   "change": 291,
-   "changePct": 6.881059352092693,
-   "ts": 1797834600000,
+   "price": 4649,
+   "prev": 4520,
+   "change": 129,
+   "changePct": 2.853982300884956,
+   "ts": 1797906600000,
    "currency": "JPY",
    "exchange": "JPX"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 44943.93,
-   "prev": 46405.54,
-   "change": -1461.6100000000006,
-   "changePct": -3.149645494912893,
-   "ts": 1797890884000,
+   "price": 45629.51,
+   "prev": 44983.715,
+   "change": 645.7950000000055,
+   "changePct": 1.4356195347583134,
+   "ts": 1797909499000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1477.31,
-   "prev": 1540.2036,
-   "change": -62.893600000000106,
-   "changePct": -4.083460134751022,
-   "ts": 1797890889000,
+   "price": 1508.61,
+   "prev": 1485.6511,
+   "change": 22.958899999999858,
+   "changePct": 1.5453762999939795,
+   "ts": 1797909496000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 57.72,
-   "prev": 59.444466,
-   "change": -1.7244659999999996,
-   "changePct": -2.9009697891810475,
-   "ts": 1797890883000,
+   "price": 58.03,
+   "prev": 58.006542,
+   "change": 0.02345799999999798,
+   "changePct": 0.040440266203074095,
+   "ts": 1797909495000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 44943.93,
-    "price_change_percentage_24h": -3.149645494912893,
+    "current_price": 45629.51,
+    "price_change_percentage_24h": 1.4356195347583134,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1477.31,
-    "price_change_percentage_24h": -4.083460134751022,
+    "current_price": 1508.61,
+    "price_change_percentage_24h": 1.5453762999939795,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 57.72,
-    "price_change_percentage_24h": -2.9009697891810475,
+    "current_price": 58.03,
+    "price_change_percentage_24h": 0.040440266203074095,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.05356232531787,
-    "eth": 10.608171000018869,
-    "usdt": 9.97280505993715,
-    "usdc": 4.053999976601924,
-    "bnb": 3.3938973734227287,
-    "xrp": 2.8144786010405114,
-    "sol": 2.0178525436022445,
-    "figr_heloc": 1.6750199724068877,
-    "trx": 1.5513977336337021,
-    "hype": 0.9043048959189516
+    "btc": 53.257259279264744,
+    "eth": 10.709211895616228,
+    "usdt": 9.84753440114784,
+    "usdc": 4.001951985861595,
+    "bnb": 3.40484311716148,
+    "xrp": 2.7961949542856424,
+    "sol": 2.0090168889373343,
+    "figr_heloc": 1.6556485690998923,
+    "trx": 1.5302812497406022,
+    "hype": 0.8905253891408729
    }
   }
  },
@@ -531,7 +531,7 @@
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 42,
+    "pct": 40,
     "inputs": 2
    },
    {
@@ -554,60 +554,60 @@
  },
  "news": [
   {
-   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-   "description": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-   "pubDate": "Mon, 21 Dec 2026 21:07:17 GMT",
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "description": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "pubDate": "Tue, 22 Dec 2026 02:48:32 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-   "pubDate": "Mon, 21 Dec 2026 22:06:55 GMT",
+   "pubDate": "Mon, 21 Dec 2026 22:08:11 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
   },
   {
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "description": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "pubDate": "Mon, 21 Dec 2026 21:47:30 GMT",
-   "source": "CNBC Business",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
+   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "pubDate": "Tue, 22 Dec 2026 03:10:35 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
   },
   {
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "pubDate": "Mon, 21 Dec 2026 21:43:20 GMT",
+   "pubDate": "Tue, 22 Dec 2026 01:35:15 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "description": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-   "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "pubDate": "Tue, 22 Dec 2026 02:55:57 GMT",
    "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-   "pubDate": "Mon, 21 Dec 2026 20:09:14 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
-  },
-  {
-   "title": "VXUS Vs VTI: Foreign Stocks Led, Then Lagged",
-   "description": "",
-   "pubDate": "2026-12-21T20:00:06.000Z",
-   "source": "Trefis",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/vxus-vs-vti-foreign-stocks-200006006.html"
-  },
-  {
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
    "description": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-   "pubDate": "Mon, 21 Dec 2026 21:13:10 GMT",
+   "pubDate": "Tue, 22 Dec 2026 02:53:49 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+  },
+  {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "description": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "pubDate": "Tue, 22 Dec 2026 02:52:26 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
   }
  ]
 }
