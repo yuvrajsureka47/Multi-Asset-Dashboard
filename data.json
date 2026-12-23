@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:30:55.566Z",
+ "generated_at": "2026-12-23T22:46:09.505Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0677,
+   "price": 1.0678,
    "prev": 1.0705,
-   "change": -0.0027999999999999137,
-   "changePct": -0.2615600186828504,
-   "ts": 1798065012000,
+   "change": -0.0026999999999999247,
+   "changePct": -0.2522185894441779,
+   "ts": 1798065912000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,25 +189,25 @@
    "prev": 1.279,
    "change": -0.0032999999999998586,
    "changePct": -0.25801407349490685,
-   "ts": 1798065012000,
+   "ts": 1798065912000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.764,
+   "price": 161.763,
    "prev": 161.59,
-   "change": 0.1740000000000066,
-   "changePct": 0.10767993068878433,
-   "ts": 1798065048000,
+   "change": 0.17300000000000182,
+   "changePct": 0.10706108051240908,
+   "ts": 1798065965000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.336,
+   "price": 106.339,
    "prev": 106.109,
-   "change": 0.22700000000000387,
-   "changePct": 0.21393095778869264,
-   "ts": 1798064449000,
+   "change": 0.23000000000000398,
+   "changePct": 0.21675823916916,
+   "ts": 1798065363000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47108.4,
+   "price": 47003.3,
    "prev": 47973.51,
-   "change": -865.1100000000006,
-   "changePct": -1.80330770043718,
-   "ts": 1798065048000,
+   "change": -970.2099999999991,
+   "changePct": -2.022386938124809,
+   "ts": 1798065962000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1525.4,
+   "price": 1518.02,
    "prev": 1544.7859,
-   "change": -19.385899999999992,
-   "changePct": -1.254924711573299,
-   "ts": 1798065052000,
+   "change": -26.7659000000001,
+   "changePct": -1.7326608172692475,
+   "ts": 1798065963000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.15,
+   "price": 58.9,
    "prev": 60.40651,
-   "change": -1.2565099999999987,
-   "changePct": -2.080090374365277,
-   "ts": 1798065052000,
+   "change": -1.5065099999999987,
+   "changePct": -2.493953052411071,
+   "ts": 1798065965000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47108.4,
-    "price_change_percentage_24h": -1.80330770043718,
+    "current_price": 47003.3,
+    "price_change_percentage_24h": -2.022386938124809,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1525.4,
-    "price_change_percentage_24h": -1.254924711573299,
+    "current_price": 1518.02,
+    "price_change_percentage_24h": -1.7326608172692475,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.15,
-    "price_change_percentage_24h": -2.080090374365277,
+    "current_price": 58.9,
+    "price_change_percentage_24h": -2.493953052411071,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.73319103481925,
-    "eth": 10.589208420216535,
-    "usdt": 9.621877561790372,
-    "usdc": 3.8853493336710385,
-    "bnb": 3.392336029674064,
-    "xrp": 2.7972228275930817,
-    "sol": 1.9995311542842207,
-    "figr_heloc": 1.6865315547148534,
-    "trx": 1.5316394774639968,
-    "hype": 0.9098785237221034
+    "btc": 53.74012188269711,
+    "eth": 10.561087326323454,
+    "usdt": 9.635408224570227,
+    "usdc": 3.8906839818826837,
+    "bnb": 3.3902240138543545,
+    "xrp": 2.7985192406354455,
+    "sol": 1.9958490189453546,
+    "figr_heloc": 1.6879435331518513,
+    "trx": 1.5344923178462397,
+    "hype": 0.9114598481698374
    }
   }
  },
@@ -570,7 +570,7 @@
   {
    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "description": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-   "pubDate": "Wed, 23 Dec 2026 22:04:35 GMT",
+   "pubDate": "Wed, 23 Dec 2026 22:31:49 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
   },
@@ -594,13 +594,6 @@
    "pubDate": "Wed, 23 Dec 2026 21:55:01 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
-  },
-  {
-   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "description": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-   "pubDate": "Wed, 23 Dec 2026 16:40:33 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
   }
  ]
 }
