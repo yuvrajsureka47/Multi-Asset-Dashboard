@@ -840,7 +840,7 @@ function renderSummary(got) {
   const el=$('summaryText');
   if(!el) return;
   if(!got){
-    el.innerHTML=`<strong>MacroPulse</strong> — <strong style="color:var(--red)">Data file not loaded.</strong> The 10-minute data job may not have run yet. Auto-retrying every 45s; if this persists, hard-refresh (Ctrl+Shift+R). Curated by <strong>Yuvraj Sureka</strong>.`;
+    el.innerHTML=`<strong>MacroPulse</strong> — <strong style="color:var(--red)">Data file not loaded.</strong> It is rebuilt a few times a day, so the newest file may be older than you expect. Auto-retrying every 45s; if this persists, hard-refresh (Ctrl+Shift+R). Curated by <strong>Yuvraj Sureka</strong>.`;
     return;
   }
   const q=got>30?'Full':got>15?'Partial':'Limited';
