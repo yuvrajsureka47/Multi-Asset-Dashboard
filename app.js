@@ -200,22 +200,94 @@ const SYM_ALL = [
 
 let DATA_FILE = { at: 0, payload: null };
 let DATA_TS   = null;   // generated_at of the data currently on screen
+let DATA_FETCH = null;  // { serverMs, localMs } — when data.json was last fetched
+let LAST_FETCH_ERROR = null;
+
+const STALE_AFTER_MS = 45 * 60 * 1000;   // older than this = flag the page as stale
 
 let DATA_INFLIGHT = null;
-async function loadDataFile() {
-  if (DATA_FILE.payload && Date.now() - DATA_FILE.at < 20000) return DATA_FILE.payload;
+async function loadDataFile(force = false) {
+  if (!force && DATA_FILE.payload && Date.now() - DATA_FILE.at < 20000) return DATA_FILE.payload;
   if (DATA_INFLIGHT) return DATA_INFLIGHT;
   DATA_INFLIGHT = (async () => {
     try {
       const r = await fetchRaw('data.json?t=' + Date.now(), 12000);
+      const serverDate = r.headers.get('date');   // server clock, for honest ageing
       const payload = await r.json();
-      DATA_FILE = { at: Date.now(), payload };
+      DATA_FILE  = { at: Date.now(), payload };
+      DATA_FETCH = { serverMs: serverDate ? Date.parse(serverDate) : null, localMs: Date.now() };
       return payload;
     } finally {
       DATA_INFLIGHT = null;
     }
   })();
   return DATA_INFLIGHT;
+}
+
+// ── DATA FRESHNESS ───────────────────────────────────────────────────
+// "now" is estimated from the HTTP Date header of the data.json response when
+// it is available, so a wrong laptop clock cannot make the age (or the stale
+// flag) lie. The timestamp itself always comes from data.json's generated_at.
+function nowEstimate() {
+  if (DATA_FETCH && DATA_FETCH.serverMs) {
+    return DATA_FETCH.serverMs + (Date.now() - DATA_FETCH.localMs);
+  }
+  return Date.now();
+}
+
+function fmtIST(d) {
+  const p = new Intl.DateTimeFormat('en-IN', {
+    timeZone: 'Asia/Kolkata', day: '2-digit', month: 'short', year: 'numeric',
+    hour: '2-digit', minute: '2-digit', hour12: true,
+  }).formatToParts(d).reduce((o, x) => { o[x.type] = x.value; return o; }, {});
+  const hh = String(p.hour).padStart(2, '0');
+  const ap = (p.dayPeriod || 'AM').toUpperCase();
+  return `${p.day} ${p.month} ${p.year}, ${hh}:${p.minute} ${ap} IST`;
+}
+
+function ageText(ms) {
+  if (!isFinite(ms) || ms < 0) ms = 0;
+  const m = Math.floor(ms / 60000);
+  if (m < 1) return 'just now';
+  if (m < 60) return m + 'm';
+  const h = Math.floor(m / 60), rm = m % 60;
+  if (h < 24) return rm ? `${h}h ${rm}m` : `${h}h`;
+  const d = Math.floor(h / 24), rh = h % 24;
+  return rh ? `${d}d ${rh}h` : `${d}d`;
+}
+
+function renderDataStatus() {
+  const el = $('dataStatus');
+  if (!el) return;
+
+  const errEl = $('dsErr');
+  if (errEl) {
+    errEl.textContent = LAST_FETCH_ERROR || '';
+    errEl.style.display = LAST_FETCH_ERROR ? 'block' : 'none';
+  }
+
+  const tEl = $('dsTime'), aEl = $('dsAge'), wEl = $('dsWarn');
+  const gen = DATA_TS ? new Date(DATA_TS) : null;
+
+  if (!gen || isNaN(gen.getTime())) {
+    el.dataset.state = 'unknown';
+    if (tEl) tEl.textContent = 'Data timestamp unavailable';
+    if (aEl) aEl.textContent = '—';
+    if (wEl) wEl.textContent = 'The data file carried no readable generated_at, so the age of these prices cannot be confirmed.';
+    return;
+  }
+
+  const age   = nowEstimate() - gen.getTime();
+  const stale = age > STALE_AFTER_MS;
+  el.dataset.state = stale ? 'stale' : 'fresh';
+
+  if (tEl) tEl.textContent = 'Data generated ' + fmtIST(gen);
+  if (aEl) aEl.textContent = ageText(age) + ' ago';
+  if (wEl) {
+    wEl.textContent = stale
+      ? `STALE DATA — these prices are ${ageText(age)} old and are not live. The data job last published at ${fmtIST(gen)}.`
+      : '';
+  }
 }
 
 function toQuoteMap(payload) {
@@ -238,10 +310,11 @@ function toQuoteMap(payload) {
   return out;
 }
 
-async function fetchAllYahoo() {
+async function fetchAllYahoo(force = false) {
   try {
-    const payload = await loadDataFile();
+    const payload = await loadDataFile(force);
     DATA_TS = payload?.generated_at || null;
+    LAST_FETCH_ERROR = null;
     const parsed = toQuoteMap(payload);
     if (Object.keys(parsed).length) {
       Object.entries(parsed).forEach(([s, v]) => CACHE.set('y_' + s, v));
@@ -249,6 +322,7 @@ async function fetchAllYahoo() {
     }
     console.warn('data.json carried no usable quotes');
   } catch (e) {
+    LAST_FETCH_ERROR = "Couldn't fetch the latest published data (data.json).";
     console.warn('data.json failed to load:', e);
   }
   // Last resort: whatever this browser cached on an earlier visit
@@ -950,23 +1024,16 @@ function drawYieldCurve(labels,vals){
   }
 }
 
-// ── COUNTDOWN TIMER ──────────────────────────────────────────────────
-let countdownInt=null;
-function startCountdown(){
-  let n=45;
-  const el=$('nextRefresh');
-  if(countdownInt) clearInterval(countdownInt);
-  countdownInt=setInterval(()=>{
-    n--;
-    if(el) el.textContent=n+'s';
-    if(n<=0) clearInterval(countdownInt);
-  },1000);
+// ── FRESHNESS TICKER ─────────────────────────────────────────────────
+// The age is recomputed every 30s so it never sits on a stale "2h ago".
+function startFreshnessTicker(){
+  setInterval(renderDataStatus, 30000);
 }
 
 // ================================================================
 // MAIN REFRESH CYCLE
 // ================================================================
-async function refreshAll(){
+async function refreshAll(force=false){
   const btn=$('refreshBtn'); if(btn) btn.classList.add('loading');
   const sumEl=$('summaryText');
   if(sumEl) sumEl.innerHTML='<strong>MacroPulse</strong> — Loading market data…';
@@ -974,7 +1041,7 @@ async function refreshAll(){
   try {
     // All fetches run in parallel where possible
     const [yahooData, cryptoData, fxData] = await Promise.all([
-      fetchAllYahoo(),
+      fetchAllYahoo(force),
       fetchCrypto(),
       fetchFX(),
     ]);
@@ -1015,14 +1082,12 @@ async function refreshAll(){
     const fresh  = got - stale;
     const dot    = fresh > 30 ? '🟢' : fresh > 0 ? '🟡' : '⚪';
     const when   = DATA_TS
-      ? new Date(DATA_TS).toLocaleString('en-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})
+      ? fmtIST(new Date(DATA_TS))
       : 'unknown';
-    const stamp = $('dataStamp');
-    if (stamp) stamp.textContent = DATA_TS ? new Date(DATA_TS).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'}) : '—';
     const closed = fresh === 0 && got > 0 ? ' · markets closed, last close' : '';
     $('lastRefresh').textContent = `${dot} ${got} instruments${closed} · data as of ${when}`;
 
-    startCountdown();
+    renderDataStatus();
 
     // Background: news always fetches fresh (non-blocking)
     fetchNews().then(renderNews).catch(()=>renderNews([]));
@@ -1030,9 +1095,40 @@ async function refreshAll(){
   } catch(e) {
     console.error('Refresh error:',e);
     renderSummary(Object.keys(GD).length);
-    startCountdown();
+    renderDataStatus();
   } finally {
     if(btn) btn.classList.remove('loading');
+  }
+}
+
+// ── REFRESH BUTTON ───────────────────────────────────────────────────
+// Pulls the newest published data.json and re-renders. It does not regenerate
+// the data: that is the GitHub Action's job, and it runs when GitHub runs it.
+async function pullLatest(){
+  const btn=$('refreshBtn');
+  if(!btn || btn.disabled) return;
+  const lbl=$('refreshLabel');
+  btn.disabled=true;
+  btn.setAttribute('aria-busy','true');
+  btn.classList.add('loading');
+  if(lbl) lbl.textContent='Pulling…';
+  LAST_FETCH_ERROR=null;
+  renderDataStatus();
+
+  try {
+    await refreshAll(true);
+    if(LAST_FETCH_ERROR) throw new Error(LAST_FETCH_ERROR);
+    // Keep the timestamp honest straight away (refreshAll already re-rendered it)
+    renderDataStatus();
+  } catch(e) {
+    LAST_FETCH_ERROR = "Couldn't fetch the latest published data. The page is still showing the last data it loaded.";
+    console.warn('pullLatest failed:',e);
+    renderDataStatus();
+  } finally {
+    btn.disabled=false;
+    btn.removeAttribute('aria-busy');
+    btn.classList.remove('loading');
+    if(lbl) lbl.textContent='Pull latest data';
   }
 }
 
@@ -1044,6 +1140,7 @@ function init(){
   setInterval(renderClock, 1000);
   setInterval(detectSession, 30000);
   detectSession();
+  startFreshnessTicker();
   refreshAll();
   setInterval(refreshAll, CFG.REFRESH_MS);
 }

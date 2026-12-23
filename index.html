@@ -9,8 +9,12 @@
     app.js      ← data engine + render functions
   
   HOW THE DATA ARRIVES:
-    scripts/fetch-data.mjs runs in GitHub Actions every 10 minutes, pulls the
-    numbers server-side and commits them as data.json next to this file.
+    scripts/fetch-data.mjs runs in GitHub Actions, pulls the numbers
+    server-side and commits them as data.json next to this file. The workflow
+    asks for every 10 minutes, but GitHub only runs scheduled jobs when it gets
+    to them (in practice a few times a day), so the page always shows the
+    generated_at timestamp of the file it loaded and flags data older than
+    45 minutes as stale.
     app.js reads data.json from its own origin — no CORS proxy, no API key.
     Crypto is still fetched live from the browser (CoinGecko); FX comes from the same file.
   
@@ -52,8 +56,9 @@
         SNAPSHOT
       </div>
       <div class="clock" id="headerTime">--:--:-- UTC</div>
-      <button class="refresh-btn" id="refreshBtn" onclick="refreshAll()">
-        <span class="ri" id="refreshIcon">↻</span> Refresh
+      <button class="refresh-btn" id="refreshBtn" onclick="pullLatest()"
+              title="Re-downloads the latest published data.json. It does not regenerate the data.">
+        <span class="ri" id="refreshIcon">↻</span> <span id="refreshLabel">Pull latest data</span>
       </button>
     </div>
   </div>
@@ -98,15 +103,23 @@
      ================================================================ -->
 <div class="container">
 
+  <!-- DATA FRESHNESS — timestamp comes from data.json's generated_at -->
+  <div class="data-status" id="dataStatus" data-state="unknown" role="status" aria-live="polite">
+    <div class="ds-row">
+      <span class="ds-icon" aria-hidden="true">⏱</span>
+      <span class="ds-time" id="dsTime">Data timestamp loading…</span>
+      <span class="ds-age" id="dsAge">—</span>
+    </div>
+    <div class="ds-warn" id="dsWarn"></div>
+    <div class="ds-err" id="dsErr" style="display:none"></div>
+  </div>
+  <div class="ds-hint">A snapshot, not a live feed: the data file is rebuilt a few times a day. “Pull latest data” fetches the newest published file.</div>
+
   <!-- SUMMARY BANNER -->
   <div class="summary-banner">
     <span style="font-size:20px;">🧭</span>
     <div class="summary-text" id="summaryText">
       <strong>MacroPulse</strong> — Loading market data...
-    </div>
-    <div class="summary-refresh">
-      Data file: <span id="dataStamp">...</span><br>
-      Re-check in <span id="nextRefresh">...</span>
     </div>
   </div>
 
@@ -190,7 +203,7 @@
     <div class="news-item" style="grid-column:1/-1;text-align:center;padding:24px;">
       <div class="skeleton" style="height:14px;width:50%;margin:0 auto 8px;"></div>
       <div class="skeleton" style="height:14px;width:35%;margin:0 auto;"></div>
-      <div style="font-size:11px;color:var(--txt-3);margin-top:12px;font-family:var(--f-mono)">Fetching from Reuters RSS...</div>
+      <div style="font-size:11px;color:var(--txt-3);margin-top:12px;font-family:var(--f-mono)">Loading headlines from the latest data file...</div>
     </div>
   </div>
 
@@ -280,7 +293,7 @@
   <div class="sec-hdr">
     <span class="sec-tag tag-blue">💰 Rates &amp; FX</span>
     <span class="sec-title">Treasury Yields &amp; Currency</span>
-    <span class="sec-sub">Yahoo Finance · same 10-minute file as every other price</span>
+    <span class="sec-sub">Yahoo Finance · same data file as every other price</span>
   </div>
   <div class="rates-grid">
     <div class="rates-card">
