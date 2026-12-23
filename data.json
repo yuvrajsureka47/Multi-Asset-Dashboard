@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:15:51.457Z",
+ "generated_at": "2026-12-23T22:30:55.566Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -18,7 +18,7 @@
    "prev": 27528.256,
    "change": 336.78700000000026,
    "changePct": 1.2234229440470195,
-   "ts": 1798064143000,
+   "ts": 1798064159000,
    "currency": "USD",
    "exchange": "NIM"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0683,
+   "price": 1.0677,
    "prev": 1.0705,
-   "change": -0.0021999999999999797,
-   "changePct": -0.2055114432508155,
-   "ts": 1798064111000,
+   "change": -0.0027999999999999137,
+   "changePct": -0.2615600186828504,
+   "ts": 1798065012000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.275,
+   "price": 1.2757,
    "prev": 1.279,
-   "change": -0.0040000000000000036,
-   "changePct": -0.3127443315089917,
-   "ts": 1798064111000,
+   "change": -0.0032999999999998586,
+   "changePct": -0.25801407349490685,
+   "ts": 1798065012000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.753,
+   "price": 161.764,
    "prev": 161.59,
-   "change": 0.1629999999999825,
-   "changePct": 0.1008725787486741,
-   "ts": 1798064138000,
+   "change": 0.1740000000000066,
+   "changePct": 0.10767993068878433,
+   "ts": 1798065048000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.347,
+   "price": 106.336,
    "prev": 106.109,
-   "change": 0.23799999999999955,
-   "changePct": 0.22429765618373515,
-   "ts": 1798063539000,
+   "change": 0.22700000000000387,
+   "changePct": 0.21393095778869264,
+   "ts": 1798064449000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47197.65,
+   "price": 47108.4,
    "prev": 47973.51,
-   "change": -775.8600000000006,
-   "changePct": -1.6172675295178538,
-   "ts": 1798064145000,
+   "change": -865.1100000000006,
+   "changePct": -1.80330770043718,
+   "ts": 1798065048000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1532.71,
+   "price": 1525.4,
    "prev": 1544.7859,
-   "change": -12.075900000000047,
-   "changePct": -0.7817199781536098,
-   "ts": 1798064144000,
+   "change": -19.385899999999992,
+   "changePct": -1.254924711573299,
+   "ts": 1798065052000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.26,
+   "price": 59.15,
    "prev": 60.40651,
-   "change": -1.1465099999999993,
-   "changePct": -1.8979907960251292,
-   "ts": 1798064145000,
+   "change": -1.2565099999999987,
+   "changePct": -2.080090374365277,
+   "ts": 1798065052000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47197.65,
-    "price_change_percentage_24h": -1.6172675295178538,
+    "current_price": 47108.4,
+    "price_change_percentage_24h": -1.80330770043718,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1532.71,
-    "price_change_percentage_24h": -0.7817199781536098,
+    "current_price": 1525.4,
+    "price_change_percentage_24h": -1.254924711573299,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.26,
-    "price_change_percentage_24h": -1.8979907960251292,
+    "current_price": 59.15,
+    "price_change_percentage_24h": -2.080090374365277,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.73315011928028,
-    "eth": 10.618721898165036,
-    "usdt": 9.60953780163258,
-    "usdc": 3.8796101500142046,
-    "bnb": 3.389497887530156,
-    "xrp": 2.7986175468889747,
-    "sol": 1.9982839290614265,
-    "figr_heloc": 1.6904047502698891,
-    "trx": 1.5304735436413133,
-    "hype": 0.9078912748100403
+    "btc": 53.73319103481925,
+    "eth": 10.589208420216535,
+    "usdt": 9.621877561790372,
+    "usdc": 3.8853493336710385,
+    "bnb": 3.392336029674064,
+    "xrp": 2.7972228275930817,
+    "sol": 1.9995311542842207,
+    "figr_heloc": 1.6865315547148534,
+    "trx": 1.5316394774639968,
+    "hype": 0.9098785237221034
    }
   }
  },
@@ -584,7 +584,7 @@
   {
    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "description": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-   "pubDate": "Wed, 23 Dec 2026 22:07:54 GMT",
+   "pubDate": "Wed, 23 Dec 2026 22:19:53 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
   },
