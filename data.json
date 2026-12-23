@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:31:04.438Z",
+ "generated_at": "2026-12-23T21:45:53.164Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -9,7 +9,7 @@
    "prev": 7318.07,
    "change": 60.36999999999989,
    "changePct": 0.8249442817573471,
-   "ts": 1798060801000,
+   "ts": 1798061484000,
    "currency": "USD",
    "exchange": "SNP"
   },
@@ -18,7 +18,7 @@
    "prev": 27528.256,
    "change": 336.78700000000026,
    "changePct": 1.2234229440470195,
-   "ts": 1798061456000,
+   "ts": 1798062345000,
    "currency": "USD",
    "exchange": "NIM"
   },
@@ -27,7 +27,7 @@
    "prev": 49781.23,
    "change": 325.2299999999959,
    "changePct": 0.6533185298956974,
-   "ts": 1798060801000,
+   "ts": 1798061703000,
    "currency": "USD",
    "exchange": "DJI"
   },
@@ -36,7 +36,7 @@
    "prev": 2676.8665,
    "change": 11.913299999999708,
    "changePct": 0.4450464750483339,
-   "ts": 1798059795000,
+   "ts": 1798061408000,
    "currency": "USD",
    "exchange": "WCB"
   },
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.068,
+   "price": 1.0679,
    "prev": 1.0705,
-   "change": -0.0024999999999999467,
-   "changePct": -0.23353573096683294,
-   "ts": 1798061410000,
+   "change": -0.0025999999999999357,
+   "changePct": -0.24287716020550543,
+   "ts": 1798062311000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,25 +189,25 @@
    "prev": 1.279,
    "change": -0.0036999999999998145,
    "changePct": -0.2892885066458026,
-   "ts": 1798061410000,
+   "ts": 1798062311000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.797,
+   "price": 161.838,
    "prev": 161.59,
-   "change": 0.20699999999999363,
-   "changePct": 0.1281019865090622,
-   "ts": 1798061461000,
+   "change": 0.24799999999999045,
+   "changePct": 0.15347484374032455,
+   "ts": 1798062349000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.338,
+   "price": 106.337,
    "prev": 106.109,
-   "change": 0.2289999999999992,
-   "changePct": 0.21581581204233308,
-   "ts": 1798060858000,
+   "change": 0.22800000000000864,
+   "changePct": 0.21487338491551958,
+   "ts": 1798061744000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -216,61 +216,61 @@
    "prev": 92.78,
    "change": 0.05499999999999261,
    "changePct": 0.05928001724508796,
-   "ts": 1798058969000,
+   "ts": 1798061998000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3637.3,
+   "price": 3638.4,
    "prev": 3607.3,
-   "change": 30,
-   "changePct": 0.8316469381531892,
-   "ts": 1798060860000,
+   "change": 31.09999999999991,
+   "changePct": 0.8621406592188038,
+   "ts": 1798061732000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.18,
+   "price": 42.21,
    "prev": 41.345,
-   "change": 0.8350000000000009,
-   "changePct": 2.0195912444068225,
-   "ts": 1798060858000,
+   "change": 0.865000000000002,
+   "changePct": 2.0921514088765316,
+   "ts": 1798061730000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.493,
+   "price": 5.497,
    "prev": 5.454,
-   "change": 0.03900000000000059,
-   "changePct": 0.715071507150726,
-   "ts": 1798060833000,
+   "change": 0.04300000000000015,
+   "changePct": 0.7884121745507912,
+   "ts": 1798061730000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 81.27,
+   "price": 81.25,
    "prev": 84.34,
-   "change": -3.0700000000000074,
-   "changePct": -3.6400284562485266,
-   "ts": 1798060849000,
+   "change": -3.0900000000000034,
+   "changePct": -3.663741996680108,
+   "ts": 1798061742000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 88.39,
+   "price": 88.31,
    "prev": 91.34,
-   "change": -2.950000000000003,
-   "changePct": -3.229691263411433,
-   "ts": 1798060573000,
+   "change": -3.030000000000001,
+   "changePct": -3.317276111232758,
+   "ts": 1798061713000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.192,
+   "price": 3.193,
    "prev": 3.181,
-   "change": 0.01100000000000012,
-   "changePct": 0.34580320653882807,
-   "ts": 1798060851000,
+   "change": 0.01200000000000001,
+   "changePct": 0.3772398616787177,
+   "ts": 1798061733000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46913.91,
+   "price": 46860.72,
    "prev": 47973.51,
-   "change": -1059.5999999999985,
-   "changePct": -2.208718936763223,
-   "ts": 1798061459000,
+   "change": -1112.7900000000009,
+   "changePct": -2.319592625180023,
+   "ts": 1798062348000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1517.62,
+   "price": 1515.13,
    "prev": 1544.7859,
-   "change": -27.165900000000192,
-   "changePct": -1.758554373133532,
-   "ts": 1798061459000,
+   "change": -29.655899999999974,
+   "changePct": -1.9197417583886527,
+   "ts": 1798062344000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 58.76,
+   "price": 58.72,
    "prev": 60.40651,
-   "change": -1.6465099999999993,
-   "changePct": -2.725716152116716,
-   "ts": 1798061459000,
+   "change": -1.6865099999999984,
+   "changePct": -2.7919341806040414,
+   "ts": 1798062348000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46913.91,
-    "price_change_percentage_24h": -2.208718936763223,
+    "current_price": 46860.72,
+    "price_change_percentage_24h": -2.319592625180023,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1517.62,
-    "price_change_percentage_24h": -1.758554373133532,
+    "current_price": 1515.13,
+    "price_change_percentage_24h": -1.9197417583886527,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 58.76,
-    "price_change_percentage_24h": -2.725716152116716,
+    "current_price": 58.72,
+    "price_change_percentage_24h": -2.7919341806040414,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.73402232436818,
-    "eth": 10.544482298583924,
-    "usdt": 9.662096614395974,
-    "usdc": 3.9012028585823053,
-    "bnb": 3.3895112691396854,
-    "xrp": 2.7904968105007977,
-    "sol": 1.9948060454640624,
-    "figr_heloc": 1.7028491480923775,
-    "trx": 1.5361803970559367,
-    "hype": 0.903325818635202
+    "btc": 53.711072225212284,
+    "eth": 10.554476958504175,
+    "usdt": 9.665489192492018,
+    "usdc": 3.902454367677973,
+    "bnb": 3.3859617316973187,
+    "xrp": 2.790884845147053,
+    "sol": 1.9933739670469592,
+    "figr_heloc": 1.7052794742055788,
+    "trx": 1.5369695599067896,
+    "hype": 0.9061119273320551
    }
   }
  },
@@ -563,9 +563,16 @@
   {
    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "pubDate": "Wed, 23 Dec 2026 21:17:19 GMT",
+   "pubDate": "Wed, 23 Dec 2026 21:37:12 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+  },
+  {
+   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "description": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "pubDate": "Wed, 23 Dec 2026 21:43:19 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
   },
   {
    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -573,13 +580,6 @@
    "pubDate": "Wed, 23 Dec 2026 21:27:38 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-  },
-  {
-   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "description": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-   "pubDate": "Wed, 23 Dec 2026 20:36:29 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
   },
   {
    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
