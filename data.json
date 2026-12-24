@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:37:15.083Z",
+ "generated_at": "2026-12-24T20:45:51.827Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0708,
+   "price": 1.0707,
    "prev": 1.068,
-   "change": 0.0027999999999999137,
-   "changePct": 0.2621722846441867,
-   "ts": 1798144628000,
+   "change": 0.0026999999999999247,
+   "changePct": 0.25280898876403785,
+   "ts": 1798145108000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,16 +189,16 @@
    "prev": 1.2756,
    "change": 0.0032999999999998586,
    "changePct": 0.2587017873941564,
-   "ts": 1798144628000,
+   "ts": 1798145108000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.922,
+   "price": 161.925,
    "prev": 161.767,
-   "change": 0.15500000000000114,
-   "changePct": 0.09581682296142052,
-   "ts": 1798144629000,
+   "change": 0.15800000000001546,
+   "changePct": 0.09767134211552136,
+   "ts": 1798145148000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -207,7 +207,7 @@
    "prev": 106.365,
    "change": -0.30100000000000193,
    "changePct": -0.2829878249424171,
-   "ts": 1798144031000,
+   "ts": 1798144545000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48318.92,
+   "price": 48376.41,
    "prev": 47000.47,
-   "change": 1318.449999999997,
-   "changePct": 2.8051847141102995,
-   "ts": 1798144630000,
+   "change": 1375.9400000000023,
+   "changePct": 2.9275026398672233,
+   "ts": 1798145147000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1537.88,
+   "price": 1541.25,
    "prev": 1524.096,
-   "change": 13.784000000000106,
-   "changePct": 0.9044049718652962,
-   "ts": 1798144631000,
+   "change": 17.153999999999996,
+   "changePct": 1.1255196523053663,
+   "ts": 1798145147000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.92,
+   "price": 60.09,
    "prev": 59.146927,
-   "change": 0.7730730000000037,
-   "changePct": 1.3070383183221062,
-   "ts": 1798144626000,
+   "change": 0.9430730000000054,
+   "changePct": 1.5944581533373754,
+   "ts": 1798145149000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48318.92,
-    "price_change_percentage_24h": 2.8051847141102995,
+    "current_price": 48376.41,
+    "price_change_percentage_24h": 2.9275026398672233,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1537.88,
-    "price_change_percentage_24h": 0.9044049718652962,
+    "current_price": 1541.25,
+    "price_change_percentage_24h": 1.1255196523053663,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.92,
-    "price_change_percentage_24h": 1.3070383183221062,
+    "current_price": 60.09,
+    "price_change_percentage_24h": 1.5944581533373754,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.22554037261899,
-    "eth": 10.488006557226075,
-    "usdt": 9.46547656678867,
-    "usdc": 3.850731512620218,
-    "bnb": 3.3521812008816045,
-    "xrp": 2.824775179785879,
-    "sol": 1.9924826770377906,
-    "figr_heloc": 1.6435425695020107,
-    "trx": 1.5177243358058423,
-    "hype": 0.896905594977087
+    "btc": 54.221178362032106,
+    "eth": 10.489992815061209,
+    "usdt": 9.465882618150495,
+    "usdc": 3.8532625214890848,
+    "bnb": 3.350841915755659,
+    "xrp": 2.823549115092287,
+    "sol": 1.9932861139602343,
+    "figr_heloc": 1.642466313152086,
+    "trx": 1.5179915042047174,
+    "hype": 0.8992476906943639
    }
   }
  },
@@ -561,13 +561,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-   "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
-  },
-  {
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT",
@@ -575,11 +568,11 @@
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Business is booming in the year-round Christmas town",
-   "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-   "pubDate": "Thu, 24 Dec 2026 16:08:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
+   "source": "CNBC Business",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
   },
   {
    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -587,6 +580,13 @@
    "pubDate": "Thu, 24 Dec 2026 15:28:06 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Business is booming in the year-round Christmas town",
+   "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+   "pubDate": "Thu, 24 Dec 2026 16:08:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
   }
  ]
 }
