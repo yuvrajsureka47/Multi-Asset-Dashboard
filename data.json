@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:00:51.085Z",
+ "generated_at": "2026-12-24T22:15:52.753Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -176,20 +176,20 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0704,
+   "price": 1.07,
    "prev": 1.068,
-   "change": 0.0023999999999999577,
-   "changePct": 0.22471910112359153,
-   "ts": 1798149610000,
+   "change": 0.0020000000000000018,
+   "changePct": 0.1872659176029964,
+   "ts": 1798150510000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2792,
+   "price": 1.2798,
    "prev": 1.2756,
-   "change": 0.0035999999999998256,
-   "changePct": 0.2822201317027144,
-   "ts": 1798149610000,
+   "change": 0.0041999999999999815,
+   "changePct": 0.32925682031984804,
+   "ts": 1798150510000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -207,7 +207,7 @@
    "prev": 106.365,
    "change": -0.30100000000000193,
    "changePct": -0.2829878249424171,
-   "ts": 1798149039000,
+   "ts": 1798149602000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48558.38,
+   "price": 48759.89,
    "prev": 47000.47,
-   "change": 1557.9099999999962,
-   "changePct": 3.3146689809697567,
-   "ts": 1798149644000,
+   "change": 1759.4199999999983,
+   "changePct": 3.74340937441689,
+   "ts": 1798150549000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1547.82,
+   "price": 1554.85,
    "prev": 1524.096,
-   "change": 23.723999999999933,
-   "changePct": 1.5565948601662842,
-   "ts": 1798149646000,
+   "change": 30.753999999999905,
+   "changePct": 2.017851893843951,
+   "ts": 1798150541000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.38,
+   "price": 60.69,
    "prev": 59.146927,
-   "change": 1.2330730000000045,
-   "changePct": 2.084762577775181,
-   "ts": 1798149647000,
+   "change": 1.5430729999999997,
+   "changePct": 2.6088811004500703,
+   "ts": 1798150546000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48558.38,
-    "price_change_percentage_24h": 3.3146689809697567,
+    "current_price": 48759.89,
+    "price_change_percentage_24h": 3.74340937441689,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1547.82,
-    "price_change_percentage_24h": 1.5565948601662842,
+    "current_price": 1554.85,
+    "price_change_percentage_24h": 2.017851893843951,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.38,
-    "price_change_percentage_24h": 2.084762577775181,
+    "current_price": 60.69,
+    "price_change_percentage_24h": 2.6088811004500703,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.2382453227838,
-    "eth": 10.511288400798025,
-    "usdt": 9.426200511732258,
-    "usdc": 3.8371343411516343,
-    "bnb": 3.3536285463986175,
-    "xrp": 2.8242895936238743,
-    "sol": 1.9976551098205269,
-    "figr_heloc": 1.6327427727989599,
-    "trx": 1.509304418256124,
-    "hype": 0.9095030016033883
+    "btc": 54.31667661807349,
+    "eth": 10.498573858004722,
+    "usdt": 9.405140459462702,
+    "usdc": 3.828477637471918,
+    "bnb": 3.3516839770409583,
+    "xrp": 2.820240829066284,
+    "sol": 1.9944837773423054,
+    "figr_heloc": 1.6247418387398036,
+    "trx": 1.5056917805256016,
+    "hype": 0.9046778244900003
    }
   }
  },
@@ -580,13 +580,6 @@
    "pubDate": "Thu, 24 Dec 2026 19:16:27 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Business is booming in the year-round Christmas town",
-   "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-   "pubDate": "Thu, 24 Dec 2026 16:08:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
   }
  ]
 }
