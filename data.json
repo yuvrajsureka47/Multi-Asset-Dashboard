@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:45:52.182Z",
+ "generated_at": "2026-12-24T19:00:52.172Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -18,7 +18,7 @@
    "prev": 27865.043,
    "change": 138.46899999999732,
    "changePct": 0.4969272791001877,
-   "ts": 1798137944000,
+   "ts": 1798138846000,
    "currency": "USD",
    "exchange": "NIM"
   },
@@ -27,7 +27,7 @@
    "prev": 50106.46,
    "change": 432.6900000000023,
    "changePct": 0.863541347762349,
-   "ts": 1798136400000,
+   "ts": 1798138251000,
    "currency": "USD",
    "exchange": "DJI"
   },
@@ -144,7 +144,7 @@
    "prev": 4.335,
    "change": -0.004999999999999893,
    "changePct": -0.11534025374855578,
-   "ts": 1798137044000,
+   "ts": 1798137944000,
    "currency": "USD",
    "exchange": "CGI"
   },
@@ -153,7 +153,7 @@
    "prev": 4.869,
    "change": -0.006999999999999673,
    "changePct": -0.14376668720475813,
-   "ts": 1798137044000,
+   "ts": 1798137944000,
    "currency": "USD",
    "exchange": "CGI"
   },
@@ -162,7 +162,7 @@
    "prev": 5.028,
    "change": 0,
    "changePct": 0,
-   "ts": 1798137044000,
+   "ts": 1798137944000,
    "currency": "USD",
    "exchange": "CGI"
   },
@@ -171,34 +171,34 @@
    "prev": 5.4259996,
    "change": 0.006000400000000461,
    "changePct": 0.11058607523672617,
-   "ts": 1798137044000,
+   "ts": 1798137944000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0711,
+   "price": 1.0712,
    "prev": 1.068,
-   "change": 0.0030999999999998806,
-   "changePct": 0.29026217228463297,
-   "ts": 1798137911000,
+   "change": 0.0031999999999998696,
+   "changePct": 0.2996254681647818,
+   "ts": 1798138811000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.28,
+   "price": 1.2798,
    "prev": 1.2756,
-   "change": 0.0043999999999999595,
-   "changePct": 0.34493571652555344,
-   "ts": 1798137911000,
+   "change": 0.0041999999999999815,
+   "changePct": 0.32925682031984804,
+   "ts": 1798138811000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.872,
+   "price": 161.907,
    "prev": 161.767,
-   "change": 0.10500000000001819,
-   "changePct": 0.06490817039323113,
-   "ts": 1798137948000,
+   "change": 0.14000000000001478,
+   "changePct": 0.08654422719096898,
+   "ts": 1798138848000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -207,7 +207,7 @@
    "prev": 106.365,
    "change": -0.30100000000000193,
    "changePct": -0.2829878249424171,
-   "ts": 1798137348000,
+   "ts": 1798138247000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -225,7 +225,7 @@
    "prev": 3618.6,
    "change": 28.09999999999991,
    "changePct": 0.7765434145802219,
-   "ts": 1798137343000,
+   "ts": 1798137897000,
    "currency": "USD",
    "exchange": "CMX"
   },
@@ -234,7 +234,7 @@
    "prev": 41.807,
    "change": 0.945999999999998,
    "changePct": 2.2627789604611617,
-   "ts": 1798137343000,
+   "ts": 1798137899000,
    "currency": "USD",
    "exchange": "CMX"
   },
@@ -243,7 +243,7 @@
    "prev": 5.4715,
    "change": 0.041999999999999815,
    "changePct": 0.7676139998172314,
-   "ts": 1798137319000,
+   "ts": 1798137895000,
    "currency": "USD",
    "exchange": "CMX"
   },
@@ -252,16 +252,16 @@
    "prev": 81.29,
    "change": -0.35999999999999943,
    "changePct": -0.4428589002337303,
-   "ts": 1798137342000,
+   "ts": 1798137899000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 88.07,
+   "price": 88.22,
    "prev": 88.45,
-   "change": -0.38000000000000966,
-   "changePct": -0.42962125494630826,
-   "ts": 1798137298000,
+   "change": -0.23000000000000398,
+   "changePct": -0.26003391746750026,
+   "ts": 1798137817000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -270,7 +270,7 @@
    "prev": 3.181,
    "change": -0.05600000000000005,
    "changePct": -1.7604526878340159,
-   "ts": 1798137346000,
+   "ts": 1798137899000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48645.76,
+   "price": 48626.59,
    "prev": 47000.47,
-   "change": 1645.2900000000009,
-   "changePct": 3.500582015456443,
-   "ts": 1798137948000,
+   "change": 1626.1199999999953,
+   "changePct": 3.4597951892821395,
+   "ts": 1798138846000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1544.78,
+   "price": 1545.3,
    "prev": 1524.096,
-   "change": 20.68399999999997,
-   "changePct": 1.357132359116484,
-   "ts": 1798137948000,
+   "change": 21.20399999999995,
+   "changePct": 1.3912509448223702,
+   "ts": 1798138844000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.18,
+   "price": 60.14,
    "prev": 59.146927,
-   "change": 1.0330730000000017,
-   "changePct": 1.7466215954042748,
-   "ts": 1798137948000,
+   "change": 0.9930730000000025,
+   "changePct": 1.6789933989300958,
+   "ts": 1798138849000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48645.76,
-    "price_change_percentage_24h": 3.500582015456443,
+    "current_price": 48626.59,
+    "price_change_percentage_24h": 3.4597951892821395,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1544.78,
-    "price_change_percentage_24h": 1.357132359116484,
+    "current_price": 1545.3,
+    "price_change_percentage_24h": 1.3912509448223702,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.18,
-    "price_change_percentage_24h": 1.7466215954042748,
+    "current_price": 60.14,
+    "price_change_percentage_24h": 1.6789933989300958,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.270341173492454,
-    "eth": 10.505734834666184,
-    "usdt": 9.417553799327354,
-    "usdc": 3.8302295900286607,
-    "bnb": 3.353575569029438,
-    "xrp": 2.8476985217879087,
-    "sol": 1.9947193262002678,
-    "figr_heloc": 1.6387822292896834,
-    "trx": 1.5120513218530305,
-    "hype": 0.8890590170943944
+    "btc": 54.28039925423946,
+    "eth": 10.485480229233936,
+    "usdt": 9.4291923258586,
+    "usdc": 3.834870567148623,
+    "bnb": 3.3607471777032467,
+    "xrp": 2.836526083252044,
+    "sol": 1.9889706285161406,
+    "figr_heloc": 1.6373742632917132,
+    "trx": 1.514799772640111,
+    "hype": 0.8930549431043399
    }
   }
  },
@@ -564,7 +564,7 @@
    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
    "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
-   "source": "CNBC Markets",
+   "source": "CNBC Business",
    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
   },
   {
