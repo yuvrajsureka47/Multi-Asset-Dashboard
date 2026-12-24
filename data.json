@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:45:53.460Z",
+ "generated_at": "2026-12-24T00:00:53.559Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 68.47000000000025,
    "changePct": 1.10917977071228,
    "ts": 1798045200000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -180,33 +180,33 @@
    "prev": 1.0705,
    "change": -0.0027999999999999137,
    "changePct": -0.2615600186828504,
-   "ts": 1798069508000,
+   "ts": 1798070408000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2751,
+   "price": 1.275,
    "prev": 1.279,
-   "change": -0.0039000000000000146,
-   "changePct": -0.30492572322126776,
-   "ts": 1798069508000,
+   "change": -0.0040000000000000036,
+   "changePct": -0.3127443315089917,
+   "ts": 1798070408000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.809,
+   "price": 161.804,
    "prev": 161.59,
-   "change": 0.2189999999999941,
-   "changePct": 0.1355281886255301,
-   "ts": 1798069549000,
+   "change": 0.21399999999999864,
+   "changePct": 0.1324339377436714,
+   "ts": 1798070450000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
    "price": 106.352,
-   "prev": 106.109,
-   "change": 0.2430000000000092,
-   "changePct": 0.22900979181785636,
+   "prev": 106.365,
+   "change": -0.012999999999991019,
+   "changePct": -0.01222206552906597,
    "ts": 1798067092000,
    "currency": "USD",
    "exchange": "NYB"
@@ -216,43 +216,43 @@
    "prev": 92.78,
    "change": 0.05499999999999261,
    "changePct": 0.05928001724508796,
-   "ts": 1798061998000,
+   "ts": 1798070173000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3641.4,
+   "price": 3634.6,
    "prev": 3618.6,
-   "change": 22.800000000000182,
-   "changePct": 0.6300779306914327,
-   "ts": 1798068941000,
+   "change": 16,
+   "changePct": 0.4421599513624054,
+   "ts": 1798069838000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.28,
+   "price": 42.17,
    "prev": 41.807,
-   "change": 0.472999999999999,
-   "changePct": 1.1313894802305808,
-   "ts": 1798068941000,
+   "change": 0.36299999999999955,
+   "changePct": 0.8682756476188188,
+   "ts": 1798069845000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.5035,
+   "price": 5.4965,
    "prev": 5.4715,
-   "change": 0.03200000000000003,
-   "changePct": 0.5848487617655127,
-   "ts": 1798068901000,
+   "change": 0.025000000000000355,
+   "changePct": 0.45691309512931294,
+   "ts": 1798069844000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 81.23,
+   "price": 81.2,
    "prev": 81.29,
-   "change": -0.060000000000002274,
-   "changePct": -0.07380981670562464,
-   "ts": 1798068923000,
+   "change": -0.09000000000000341,
+   "changePct": -0.11071472505843696,
+   "ts": 1798069738000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -266,11 +266,11 @@
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.19,
+   "price": 3.188,
    "prev": 3.181,
-   "change": 0.008999999999999897,
-   "changePct": 0.28292989625903475,
-   "ts": 1798068871000,
+   "change": 0.007000000000000117,
+   "changePct": 0.2200565859792555,
+   "ts": 1798069804000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46966.95,
+   "price": 47027.96,
    "prev": 47973.51,
-   "change": -1006.560000000005,
-   "changePct": -2.0981579209026084,
-   "ts": 1798069550000,
+   "change": -945.5500000000029,
+   "changePct": -1.970983569890973,
+   "ts": 1798070448000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1520.78,
+   "price": 1524.75,
    "prev": 1544.7859,
-   "change": -24.00590000000011,
-   "changePct": -1.5539952818057252,
-   "ts": 1798069549000,
+   "change": -20.035900000000083,
+   "changePct": -1.2970017398527578,
+   "ts": 1798070446000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.07,
+   "price": 59.18,
    "prev": 60.40651,
-   "change": -1.336509999999997,
-   "changePct": -2.2125264313399287,
-   "ts": 1798069548000,
+   "change": -1.2265099999999975,
+   "changePct": -2.0304268529997804,
+   "ts": 1798070451000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46966.95,
-    "price_change_percentage_24h": -2.0981579209026084,
+    "current_price": 47027.96,
+    "price_change_percentage_24h": -1.970983569890973,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1520.78,
-    "price_change_percentage_24h": -1.5539952818057252,
+    "current_price": 1524.75,
+    "price_change_percentage_24h": -1.2970017398527578,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.07,
-    "price_change_percentage_24h": -2.2125264313399287,
+    "current_price": 59.18,
+    "price_change_percentage_24h": -2.0304268529997804,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.722218873185625,
-    "eth": 10.572966880090897,
-    "usdt": 9.643410115506459,
-    "usdc": 3.893813246892873,
-    "bnb": 3.386222368303682,
-    "xrp": 2.8052387103628655,
-    "sol": 2.001036434934585,
-    "figr_heloc": 1.6793601166428418,
-    "trx": 1.5348723458092333,
-    "hype": 0.9089326133113467
+    "btc": 53.70234158785914,
+    "eth": 10.583212373074577,
+    "usdt": 9.64080515814637,
+    "usdc": 3.8927188985041004,
+    "bnb": 3.387568133467163,
+    "xrp": 2.806155277088755,
+    "sol": 2.0036163675311642,
+    "figr_heloc": 1.6787930744996329,
+    "trx": 1.5342378511302446,
+    "hype": 0.9107888630174169
    }
   }
  },
@@ -580,6 +580,13 @@
    "pubDate": "Wed, 23 Dec 2026 22:12:49 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "title": "US-China trade truce extended by six months, Bessent says",
+   "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "pubDate": "Wed, 23 Dec 2026 23:38:51 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
