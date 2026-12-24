@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:15:56.217Z",
+ "generated_at": "2026-12-24T18:30:52.146Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -9,7 +9,7 @@
    "prev": 7378.44,
    "change": 52.49000000000069,
    "changePct": 0.7113969890654487,
-   "ts": 1798136148000,
+   "ts": 1798136401000,
    "currency": "USD",
    "exchange": "SNP"
   },
@@ -18,7 +18,7 @@
    "prev": 27865.043,
    "change": 138.46899999999732,
    "changePct": 0.4969272791001877,
-   "ts": 1798136148000,
+   "ts": 1798137045000,
    "currency": "USD",
    "exchange": "NIM"
   },
@@ -27,16 +27,16 @@
    "prev": 50106.46,
    "change": 432.6900000000023,
    "changePct": 0.863541347762349,
-   "ts": 1798136151000,
+   "ts": 1798136400000,
    "currency": "USD",
    "exchange": "DJI"
   },
   "^RUT": {
-   "price": 2701.392,
+   "price": 2701.3967,
    "prev": 2688.7798,
-   "change": 12.61220000000003,
-   "changePct": 0.46906779052713915,
-   "ts": 1798135205000,
+   "change": 12.616899999999987,
+   "changePct": 0.4692425910072661,
+   "ts": 1798135360000,
    "currency": "USD",
    "exchange": "WCB"
   },
@@ -144,70 +144,70 @@
    "prev": 4.335,
    "change": -0.004999999999999893,
    "changePct": -0.11534025374855578,
-   "ts": 1798135244000,
+   "ts": 1798136144000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^FVX": {
-   "price": 4.864,
+   "price": 4.86,
    "prev": 4.869,
-   "change": -0.004999999999999893,
-   "changePct": -0.10269049086054413,
-   "ts": 1798135244000,
+   "change": -0.008999999999999453,
+   "changePct": -0.18484288354897213,
+   "ts": 1798136144000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TNX": {
-   "price": 5.03,
+   "price": 5.028,
    "prev": 5.028,
-   "change": 0.002000000000000668,
-   "changePct": 0.039777247414492206,
-   "ts": 1798135244000,
+   "change": 0,
+   "changePct": 0,
+   "ts": 1798136144000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TYX": {
-   "price": 5.434,
+   "price": 5.432,
    "prev": 5.4259996,
-   "change": 0.00800040000000024,
-   "changePct": 0.1474456430111097,
-   "ts": 1798135244000,
+   "change": 0.006000400000000461,
+   "changePct": 0.11058607523672617,
+   "ts": 1798136144000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0715,
+   "price": 1.0714,
    "prev": 1.068,
-   "change": 0.0034999999999998366,
-   "changePct": 0.3277153558052281,
-   "ts": 1798136110000,
+   "change": 0.0033999999999998476,
+   "changePct": 0.31835205992507937,
+   "ts": 1798137011000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2804,
+   "price": 1.2802,
    "prev": 1.2756,
-   "change": 0.0047999999999999154,
-   "changePct": 0.37629350893696417,
-   "ts": 1798136110000,
+   "change": 0.0045999999999999375,
+   "changePct": 0.36061461273125883,
+   "ts": 1798137011000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.837,
+   "price": 161.867,
    "prev": 161.767,
-   "change": 0.06999999999999318,
-   "changePct": 0.0432721135954757,
-   "ts": 1798136150000,
+   "change": 0.09999999999999432,
+   "changePct": 0.06181730513639637,
+   "ts": 1798137045000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.043,
+   "price": 106.042,
    "prev": 106.365,
-   "change": -0.3219999999999885,
-   "changePct": -0.3027311615662939,
-   "ts": 1798135548000,
+   "change": -0.3229999999999933,
+   "changePct": -0.30367132045315026,
+   "ts": 1798136448000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -221,56 +221,56 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3646.7,
+   "price": 3649.1,
    "prev": 3618.6,
-   "change": 28.09999999999991,
-   "changePct": 0.7765434145802219,
-   "ts": 1798135548000,
+   "change": 30.5,
+   "changePct": 0.8428674072845852,
+   "ts": 1798136442000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.695,
+   "price": 42.75,
    "prev": 41.807,
-   "change": 0.8879999999999981,
-   "changePct": 2.124046212356778,
-   "ts": 1798135528000,
+   "change": 0.9429999999999978,
+   "changePct": 2.255603128662659,
+   "ts": 1798136441000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.5105,
+   "price": 5.5115,
    "prev": 5.4715,
-   "change": 0.03900000000000059,
-   "changePct": 0.7127844284017288,
-   "ts": 1798135522000,
+   "change": 0.040000000000000036,
+   "changePct": 0.7310609522068909,
+   "ts": 1798136417000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 80.57,
+   "price": 80.5,
    "prev": 81.29,
-   "change": -0.7200000000000131,
-   "changePct": -0.8857178004674782,
-   "ts": 1798135548000,
+   "change": -0.7900000000000063,
+   "changePct": -0.9718292532906952,
+   "ts": 1798136448000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 87.75,
+   "price": 87.76,
    "prev": 88.45,
-   "change": -0.7000000000000028,
-   "changePct": -0.7914075749010773,
-   "ts": 1798135539000,
+   "change": -0.6899999999999977,
+   "changePct": -0.7801017524024847,
+   "ts": 1798136444000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.123,
+   "price": 3.12,
    "prev": 3.181,
-   "change": -0.05799999999999983,
-   "changePct": -1.8233259981137955,
-   "ts": 1798135554000,
+   "change": -0.06099999999999994,
+   "changePct": -1.917635963533478,
+   "ts": 1798136440000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -405,7 +405,7 @@
    "prev": 85.12,
    "change": 0.1599999999999966,
    "changePct": 0.18796992481202604,
-   "ts": 1798135200000,
+   "ts": 1798135311000,
    "currency": "USD",
    "exchange": "NYQ"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49150.04,
+   "price": 48818.61,
    "prev": 47000.47,
-   "change": 2149.5699999999997,
-   "changePct": 4.573507456414797,
-   "ts": 1798136151000,
+   "change": 1818.1399999999994,
+   "changePct": 3.86834429528045,
+   "ts": 1798137045000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1566.2,
+   "price": 1554.35,
    "prev": 1524.096,
-   "change": 42.10400000000004,
-   "changePct": 2.7625556395397695,
-   "ts": 1798136149000,
+   "change": 30.253999999999905,
+   "changePct": 1.985045561434444,
+   "ts": 1798137044000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.97,
+   "price": 60.53,
    "prev": 59.146927,
-   "change": 1.8230730000000008,
-   "changePct": 3.0822784757693347,
-   "ts": 1798136150000,
+   "change": 1.383073000000003,
+   "changePct": 2.338368314553355,
+   "ts": 1798137048000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49150.04,
-    "price_change_percentage_24h": 4.573507456414797,
+    "current_price": 48818.61,
+    "price_change_percentage_24h": 3.86834429528045,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1566.2,
-    "price_change_percentage_24h": 2.7625556395397695,
+    "current_price": 1554.35,
+    "price_change_percentage_24h": 1.985045561434444,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.97,
-    "price_change_percentage_24h": 3.0822784757693347,
+    "current_price": 60.53,
+    "price_change_percentage_24h": 2.338368314553355,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.45526470385897,
-    "eth": 10.513400014233627,
-    "usdt": 9.316005035163316,
-    "usdc": 3.7895884726713596,
-    "bnb": 3.354365799842395,
-    "xrp": 2.851080854647593,
-    "sol": 1.9915331773629734,
-    "figr_heloc": 1.6193769243871878,
-    "trx": 1.4961452285125176,
-    "hype": 0.8913809937653819
+    "btc": 54.323395102972135,
+    "eth": 10.509378504298535,
+    "usdt": 9.386948277890825,
+    "usdc": 3.8177237636463817,
+    "bnb": 3.3556409319739653,
+    "xrp": 2.843735619463434,
+    "sol": 1.9984736019521034,
+    "figr_heloc": 1.6277931169261164,
+    "trx": 1.5072727229434122,
+    "hype": 0.8882232274687899
    }
   }
  },
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 46,
+    "pct": 47,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 46,
+  "leading_pct": 47,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -564,7 +564,7 @@
    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
    "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
   },
   {
@@ -582,13 +582,6 @@
    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
   },
   {
-   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-   "pubDate": "Thu, 24 Dec 2026 15:28:06 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "description": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
    "pubDate": "Thu, 24 Dec 2026 14:18:35 GMT",
@@ -601,6 +594,13 @@
    "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
+  },
+  {
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "pubDate": "Thu, 24 Dec 2026 15:28:06 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "US and China agree to extend trade truce by six months",
