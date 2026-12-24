@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:00:53.559Z",
+ "generated_at": "2026-12-24T00:15:53.576Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -68,11 +68,11 @@
    "exchange": "GER"
   },
   "^N225": {
-   "price": 60196.63,
-   "prev": 61013.6,
-   "change": -816.9700000000012,
-   "changePct": -1.3389965515885,
-   "ts": 1798008303000,
+   "price": 60741.15,
+   "prev": 60196.63,
+   "change": 544.5200000000041,
+   "changePct": 0.9045689102529562,
+   "ts": 1798070445000,
    "currency": "JPY",
    "exchange": "OSA"
   },
@@ -176,29 +176,29 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0677,
-   "prev": 1.0705,
-   "change": -0.0027999999999999137,
-   "changePct": -0.2615600186828504,
-   "ts": 1798070408000,
+   "price": 1.0678,
+   "prev": 1.068,
+   "change": -0.00019999999999997797,
+   "changePct": -0.018726591760297562,
+   "ts": 1798071309000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
    "price": 1.275,
-   "prev": 1.279,
-   "change": -0.0040000000000000036,
-   "changePct": -0.3127443315089917,
-   "ts": 1798070408000,
+   "prev": 1.2756,
+   "change": -0.000600000000000156,
+   "changePct": -0.04703668861713358,
+   "ts": 1798071309000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.804,
-   "prev": 161.59,
-   "change": 0.21399999999999864,
-   "changePct": 0.1324339377436714,
-   "ts": 1798070450000,
+   "price": 161.778,
+   "prev": 161.767,
+   "change": 0.01099999999999568,
+   "changePct": 0.006799903565001317,
+   "ts": 1798071349000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -221,56 +221,56 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3634.6,
+   "price": 3633.8,
    "prev": 3618.6,
-   "change": 16,
-   "changePct": 0.4421599513624054,
-   "ts": 1798069838000,
+   "change": 15.200000000000273,
+   "changePct": 0.4200519537942926,
+   "ts": 1798070736000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.17,
+   "price": 42.205,
    "prev": 41.807,
-   "change": 0.36299999999999955,
-   "changePct": 0.8682756476188188,
-   "ts": 1798069845000,
+   "change": 0.39799999999999613,
+   "changePct": 0.9519936852680081,
+   "ts": 1798070658000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.4965,
+   "price": 5.4935,
    "prev": 5.4715,
-   "change": 0.025000000000000355,
-   "changePct": 0.45691309512931294,
-   "ts": 1798069844000,
+   "change": 0.02200000000000024,
+   "changePct": 0.4020835237137941,
+   "ts": 1798070723000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 81.2,
+   "price": 81.27,
    "prev": 81.29,
-   "change": -0.09000000000000341,
-   "changePct": -0.11071472505843696,
-   "ts": 1798069738000,
+   "change": -0.020000000000010232,
+   "changePct": -0.024603272235219867,
+   "ts": 1798070748000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 88.38,
+   "price": 88.41,
    "prev": 88.45,
-   "change": -0.07000000000000739,
-   "changePct": -0.07914075749011576,
-   "ts": 1798068673000,
+   "change": -0.04000000000000625,
+   "changePct": -0.045223289994354154,
+   "ts": 1798070723000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.188,
+   "price": 3.191,
    "prev": 3.181,
-   "change": 0.007000000000000117,
-   "changePct": 0.2200565859792555,
-   "ts": 1798069804000,
+   "change": 0.009999999999999787,
+   "changePct": 0.31436655139892444,
+   "ts": 1798070746000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47027.96,
-   "prev": 47973.51,
-   "change": -945.5500000000029,
-   "changePct": -1.970983569890973,
-   "ts": 1798070448000,
+   "price": 46995.92,
+   "prev": 47000.47,
+   "change": -4.55000000000291,
+   "changePct": -0.009680754256293417,
+   "ts": 1798071346000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1524.75,
-   "prev": 1544.7859,
-   "change": -20.035900000000083,
-   "changePct": -1.2970017398527578,
-   "ts": 1798070446000,
+   "price": 1526.74,
+   "prev": 1524.096,
+   "change": 2.6440000000000055,
+   "changePct": 0.17347988578147344,
+   "ts": 1798071347000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.18,
-   "prev": 60.40651,
-   "change": -1.2265099999999975,
-   "changePct": -2.0304268529997804,
-   "ts": 1798070451000,
+   "price": 59.12,
+   "prev": 59.146927,
+   "change": -0.02692700000000059,
+   "changePct": -0.04552561116150733,
+   "ts": 1798071348000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47027.96,
-    "price_change_percentage_24h": -1.970983569890973,
+    "current_price": 46995.92,
+    "price_change_percentage_24h": -0.009680754256293417,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1524.75,
-    "price_change_percentage_24h": -1.2970017398527578,
+    "current_price": 1526.74,
+    "price_change_percentage_24h": 0.17347988578147344,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.18,
-    "price_change_percentage_24h": -2.0304268529997804,
+    "current_price": 59.12,
+    "price_change_percentage_24h": -0.04552561116150733,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.70234158785914,
-    "eth": 10.583212373074577,
-    "usdt": 9.64080515814637,
-    "usdc": 3.8927188985041004,
-    "bnb": 3.387568133467163,
-    "xrp": 2.806155277088755,
-    "sol": 2.0036163675311642,
-    "figr_heloc": 1.6787930744996329,
-    "trx": 1.5342378511302446,
-    "hype": 0.9107888630174169
+    "btc": 53.684878724663655,
+    "eth": 10.598926960081911,
+    "usdt": 9.645385341523808,
+    "usdc": 3.8944855665745375,
+    "bnb": 3.3881411987406054,
+    "xrp": 2.802478805271892,
+    "sol": 2.0017250126811086,
+    "figr_heloc": 1.6826308853757732,
+    "trx": 1.5368514858331885,
+    "hype": 0.9094492266504219
    }
   }
  },
@@ -559,6 +559,13 @@
    "pubDate": "Wed, 23 Dec 2026 21:02:02 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
+  },
+  {
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "description": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+   "pubDate": "Wed, 23 Dec 2026 23:58:09 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
   },
   {
    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
