@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-24T15:00:59.648Z",
+ "generated_at": "2026-12-24T15:09:34.231Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
  "quotes": {
   "^GSPC": {
-   "price": 7419.57,
+   "price": 7424.66,
    "prev": 7378.44,
-   "change": 41.13000000000011,
-   "changePct": 0.557434904939257,
-   "ts": 1798124454000,
+   "change": 46.220000000000255,
+   "changePct": 0.6264196767880508,
+   "ts": 1798124969000,
    "currency": "USD",
    "exchange": "SNP"
   },
   "^NDX": {
-   "price": 28057.223,
+   "price": 28074.553,
    "prev": 27865.043,
-   "change": 192.1800000000003,
-   "changePct": 0.6896813329877161,
-   "ts": 1798124450000,
+   "change": 209.5099999999984,
+   "changePct": 0.7518739518901815,
+   "ts": 1798124965000,
    "currency": "USD",
    "exchange": "NIM"
   },
   "^DJI": {
-   "price": 50373.54,
+   "price": 50435.87,
    "prev": 50106.46,
-   "change": 267.08000000000175,
-   "changePct": 0.5330250829932942,
-   "ts": 1798124455000,
+   "change": 329.4100000000035,
+   "changePct": 0.6574202208657396,
+   "ts": 1798124969000,
    "currency": "USD",
    "exchange": "DJI"
   },
   "^RUT": {
-   "price": 2701.8752,
+   "price": 2701.041,
    "prev": 2688.7798,
-   "change": 13.095400000000154,
-   "changePct": 0.48703876754802145,
-   "ts": 1798123555000,
+   "change": 12.261200000000372,
+   "changePct": 0.4560135419047842,
+   "ts": 1798124065000,
    "currency": "USD",
    "exchange": "WCB"
   },
@@ -45,7 +45,7 @@
    "prev": 6173.03,
    "change": 68.47000000000025,
    "changePct": 1.10917977071228,
-   "ts": 1798123545000,
+   "ts": 1798124070000,
    "currency": "EUR",
    "exchange": "ZRH"
   },
@@ -144,52 +144,52 @@
    "prev": 4.33,
    "change": 0.0019999999999997797,
    "changePct": 0.04618937644341293,
-   "ts": 1798123554000,
+   "ts": 1798124064000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^FVX": {
-   "price": 4.868,
+   "price": 4.87,
    "prev": 4.8529997,
-   "change": 0.015000300000000522,
-   "changePct": 0.309093363430468,
-   "ts": 1798123554000,
+   "change": 0.0170003000000003,
+   "changePct": 0.35030498765537327,
+   "ts": 1798124064000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TNX": {
-   "price": 5.028,
+   "price": 5.03,
    "prev": 5.011,
-   "change": 0.01699999999999946,
-   "changePct": 0.3392536419876164,
-   "ts": 1798123554000,
+   "change": 0.019000000000000128,
+   "changePct": 0.37916583516264474,
+   "ts": 1798124064000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TYX": {
-   "price": 5.429,
+   "price": 5.43,
    "prev": 5.41,
-   "change": 0.019000000000000128,
-   "changePct": 0.3512014787430707,
-   "ts": 1798123554000,
+   "change": 0.019999999999999574,
+   "changePct": 0.3696857670979588,
+   "ts": 1798124064000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0716,
+   "price": 1.0718,
    "prev": 1.068,
-   "change": 0.0036000000000000476,
-   "changePct": 0.3370786516853977,
-   "ts": 1798124411000,
+   "change": 0.0038000000000000256,
+   "changePct": 0.35580524344569525,
+   "ts": 1798124952000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.281,
+   "price": 1.2813,
    "prev": 1.2756,
-   "change": 0.005399999999999849,
-   "changePct": 0.42333019755408036,
-   "ts": 1798124411000,
+   "change": 0.005700000000000038,
+   "changePct": 0.4468485418626558,
+   "ts": 1798124952000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -198,16 +198,16 @@
    "prev": 161.767,
    "change": 0.12000000000000455,
    "changePct": 0.07418076616368267,
-   "ts": 1798124455000,
+   "ts": 1798124970000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.091,
+   "price": 106.025,
    "prev": 106.365,
-   "change": -0.2740000000000009,
-   "changePct": -0.2576035349974154,
-   "ts": 1798123856000,
+   "change": -0.3399999999999892,
+   "changePct": -0.31965402152962835,
+   "ts": 1798124370000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -221,29 +221,29 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3651.3,
+   "price": 3656.2,
    "prev": 3618.6,
-   "change": 32.70000000000027,
-   "changePct": 0.9036644005969235,
-   "ts": 1798123846000,
+   "change": 37.59999999999991,
+   "changePct": 1.0390758857016502,
+   "ts": 1798124370000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.71,
+   "price": 42.83,
    "prev": 41.807,
-   "change": 0.9029999999999987,
-   "changePct": 2.1599253713492925,
-   "ts": 1798123848000,
+   "change": 1.0229999999999961,
+   "changePct": 2.446958643289392,
+   "ts": 1798124368000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.529,
+   "price": 5.5325,
    "prev": 5.4715,
-   "change": 0.05750000000000011,
-   "changePct": 1.0509001187974067,
-   "ts": 1798123855000,
+   "change": 0.06099999999999994,
+   "changePct": 1.1148679521155067,
+   "ts": 1798124367000,
    "currency": "USD",
    "exchange": "CMX"
   },
@@ -252,97 +252,97 @@
    "prev": 81.29,
    "change": -0.710000000000008,
    "changePct": -0.8734161643498682,
-   "ts": 1798123852000,
+   "ts": 1798124356000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 87.75,
+   "price": 87.8,
    "prev": 88.45,
-   "change": -0.7000000000000028,
-   "changePct": -0.7914075749010773,
-   "ts": 1798123844000,
+   "change": -0.6500000000000057,
+   "changePct": -0.7348784624081466,
+   "ts": 1798124348000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.058,
+   "price": 3.062,
    "prev": 3.181,
-   "change": -0.12300000000000022,
-   "changePct": -3.8667085822068596,
-   "ts": 1798123857000,
+   "change": -0.11900000000000022,
+   "changePct": -3.7409619616472876,
+   "ts": 1798124368000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NVDA": {
-   "price": 142.79,
+   "price": 142.471,
    "prev": 140.81,
-   "change": 1.9799999999999898,
-   "changePct": 1.4061501313827072,
-   "ts": 1798124455000,
+   "change": 1.6610000000000014,
+   "changePct": 1.1796037213266113,
+   "ts": 1798124971000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "MSFT": {
-   "price": 462.6,
+   "price": 463.25,
    "prev": 460.21,
-   "change": 2.390000000000043,
-   "changePct": 0.5193281328089444,
-   "ts": 1798124457000,
+   "change": 3.0400000000000205,
+   "changePct": 0.6605680015645077,
+   "ts": 1798124969000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "AMZN": {
-   "price": 273.92,
+   "price": 273.59,
    "prev": 273.24,
-   "change": 0.6800000000000068,
-   "changePct": 0.2488654662567731,
-   "ts": 1798124457000,
+   "change": 0.3499999999999659,
+   "changePct": 0.12809251939685473,
+   "ts": 1798124971000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "GOOGL": {
-   "price": 291.9,
+   "price": 292.12,
    "prev": 289.42,
-   "change": 2.4799999999999613,
-   "changePct": 0.8568861861654209,
-   "ts": 1798124457000,
+   "change": 2.6999999999999886,
+   "changePct": 0.9329002833252673,
+   "ts": 1798124971000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "META": {
-   "price": 739.36,
+   "price": 739.645,
    "prev": 730.22,
-   "change": 9.139999999999986,
-   "changePct": 1.2516775766207424,
-   "ts": 1798124455000,
+   "change": 9.424999999999955,
+   "changePct": 1.290706910246221,
+   "ts": 1798124970000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "AMD": {
-   "price": 489.61,
+   "price": 489.91,
    "prev": 487.62,
-   "change": 1.990000000000009,
-   "changePct": 0.408104671670565,
-   "ts": 1798124457000,
+   "change": 2.2900000000000205,
+   "changePct": 0.4696279890078382,
+   "ts": 1798124971000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "AVGO": {
-   "price": 399.47,
+   "price": 399.255,
    "prev": 399.65,
-   "change": -0.17999999999994998,
-   "changePct": -0.04503940948328537,
-   "ts": 1798124456000,
+   "change": -0.3949999999999818,
+   "changePct": -0.09883648192167693,
+   "ts": 1798124970000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "TSM": {
-   "price": 352.222,
+   "price": 352.34,
    "prev": 349.85,
-   "change": 2.3719999999999573,
-   "changePct": 0.67800485922537,
-   "ts": 1798124455000,
+   "change": 2.4899999999999523,
+   "changePct": 0.711733600114321,
+   "ts": 1798124971000,
    "currency": "USD",
    "exchange": "NYQ"
   },
@@ -401,47 +401,47 @@
    "exchange": "JPX"
   },
   "BABA": {
-   "price": 85.85,
+   "price": 85.54,
    "prev": 85.12,
-   "change": 0.7299999999999898,
-   "changePct": 0.8576127819548751,
-   "ts": 1798124454000,
+   "change": 0.4200000000000017,
+   "changePct": 0.4934210526315809,
+   "ts": 1798124970000,
    "currency": "USD",
    "exchange": "NYQ"
   },
   "TCEHY": {
-   "price": 45.93,
+   "price": 45.95,
    "prev": 45.77,
-   "change": 0.1599999999999966,
-   "changePct": 0.34957395674021535,
-   "ts": 1798123533000,
+   "change": 0.17999999999999972,
+   "changePct": 0.39327070133275005,
+   "ts": 1798124033000,
    "currency": "USD",
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49118.36,
+   "price": 49390.45,
    "prev": 47000.47,
-   "change": 2117.8899999999994,
-   "changePct": 4.50610387513146,
-   "ts": 1798124455000,
+   "change": 2389.979999999996,
+   "changePct": 5.085012979657429,
+   "ts": 1798124967000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1577.63,
+   "price": 1583.9,
    "prev": 1524.096,
-   "change": 53.534000000000106,
-   "changePct": 3.512508398421104,
-   "ts": 1798124446000,
+   "change": 59.80400000000009,
+   "changePct": 3.923899806836321,
+   "ts": 1798124968000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.15,
+   "price": 61.51,
    "prev": 59.146927,
-   "change": 2.0030730000000005,
-   "changePct": 3.386605359903145,
-   "ts": 1798124453000,
+   "change": 2.363073,
+   "changePct": 3.9952591281707672,
+   "ts": 1798124969000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,42 +451,42 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49118.36,
-    "price_change_percentage_24h": 4.50610387513146,
+    "current_price": 49390.45,
+    "price_change_percentage_24h": 5.085012979657429,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1577.63,
-    "price_change_percentage_24h": 3.512508398421104,
+    "current_price": 1583.9,
+    "price_change_percentage_24h": 3.923899806836321,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.15,
-    "price_change_percentage_24h": 3.386605359903145,
+    "current_price": 61.51,
+    "price_change_percentage_24h": 3.9952591281707672,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.253454111324984,
-    "eth": 10.605935087924845,
-    "usdt": 9.35857462641415,
-    "usdc": 3.78619113235294,
-    "bnb": 3.3694367250365618,
-    "xrp": 2.8566777906838268,
-    "sol": 2.0070366827298787,
-    "figr_heloc": 1.6227466304169633,
-    "trx": 1.4973031871809457,
-    "hype": 0.8972108710823429
+    "btc": 54.37178053728545,
+    "eth": 10.605889285964153,
+    "usdt": 9.319246780426733,
+    "usdc": 3.7700666745461566,
+    "bnb": 3.3661307266825258,
+    "xrp": 2.8373783568505355,
+    "sol": 2.0054325258678443,
+    "figr_heloc": 1.6128929723722212,
+    "trx": 1.4905789231096775,
+    "hype": 0.8962681416243061
    }
   }
  },
  "sentiment": {
-  "composite": 70,
+  "composite": 71,
   "label": "Greed",
   "band": "greed",
   "color": "#a8d8a8",
@@ -496,25 +496,25 @@
     "key": "momentum",
     "label": "Stock Price Momentum",
     "score": 18,
-    "detail": "S&P 500 -1.7% vs its 125-day average"
+    "detail": "S&P 500 -1.6% vs its 125-day average"
    },
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 97,
+    "score": 98,
     "detail": "VIX 15.3 vs 21.4 50-day average"
    },
    {
     "key": "safehaven",
     "label": "Safe Haven Demand",
     "score": 87,
-    "detail": "S&P +3.3% vs 20-yr Treasuries -3.0% over 20 days"
+    "detail": "S&P +3.4% vs 20-yr Treasuries -3.0% over 20 days"
    },
    {
     "key": "credit",
     "label": "Credit Risk Appetite",
-    "score": 79,
-    "detail": "High-yield -0.4% vs investment-grade -1.2% over 20 days"
+    "score": 80,
+    "detail": "High-yield -0.3% vs investment-grade -1.2% over 20 days"
    }
   ],
   "as_of": "2026-12-24",
@@ -531,7 +531,7 @@
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 37,
+    "pct": 38,
     "inputs": 2
    },
    {
