@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:00:49.842Z",
+ "generated_at": "2026-12-24T13:15:51.467Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,7 +45,7 @@
    "prev": 6173.03,
    "change": 68.47000000000025,
    "changePct": 1.10917977071228,
-   "ts": 1798116345000,
+   "ts": 1798117245000,
    "currency": "USD",
    "exchange": "ZRH"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0696,
+   "price": 1.0699,
    "prev": 1.068,
-   "change": 0.0016000000000000458,
-   "changePct": 0.14981273408240128,
-   "ts": 1798117209000,
+   "change": 0.0019000000000000128,
+   "changePct": 0.17790262172284763,
+   "ts": 1798118109000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2775,
+   "price": 1.2777,
    "prev": 1.2756,
-   "change": 0.0019000000000000128,
-   "changePct": 0.14894951395421863,
-   "ts": 1798117209000,
+   "change": 0.0020999999999999908,
+   "changePct": 0.16462841015992402,
+   "ts": 1798118109000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.954,
+   "price": 161.96,
    "prev": 161.767,
-   "change": 0.18700000000001182,
-   "changePct": 0.1155983606050751,
-   "ts": 1798117245000,
+   "change": 0.19300000000001205,
+   "changePct": 0.11930739891325923,
+   "ts": 1798118147000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.228,
+   "price": 106.212,
    "prev": 106.365,
-   "change": -0.13700000000000045,
-   "changePct": -0.1288017674987077,
-   "ts": 1798116645000,
+   "change": -0.1529999999999916,
+   "changePct": -0.14384430968832942,
+   "ts": 1798117547000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -216,61 +216,61 @@
    "prev": 92.835,
    "change": 0.08500000000000796,
    "changePct": 0.09156029514731294,
-   "ts": 1798106569000,
+   "ts": 1798117294000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3652.6,
+   "price": 3656.1,
    "prev": 3618.6,
-   "change": 34,
-   "changePct": 0.9395898966451113,
-   "ts": 1798116639000,
+   "change": 37.5,
+   "changePct": 1.0363123860056376,
+   "ts": 1798117544000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.61,
+   "price": 42.65,
    "prev": 41.807,
-   "change": 0.8029999999999973,
-   "changePct": 1.9207309780658675,
-   "ts": 1798116635000,
+   "change": 0.8429999999999964,
+   "changePct": 2.016408735379234,
+   "ts": 1798117542000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.5045,
+   "price": 5.5115,
    "prev": 5.4715,
-   "change": 0.03300000000000036,
-   "changePct": 0.6031252855706911,
-   "ts": 1798116640000,
+   "change": 0.040000000000000036,
+   "changePct": 0.7310609522068909,
+   "ts": 1798117536000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 80.72,
+   "price": 80.66,
    "prev": 81.29,
-   "change": -0.5700000000000074,
-   "changePct": -0.7011932587034166,
-   "ts": 1798116633000,
+   "change": -0.6300000000000097,
+   "changePct": -0.7750030754090412,
+   "ts": 1798117546000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 87.96,
+   "price": 87.84,
    "prev": 88.45,
-   "change": -0.4900000000000091,
-   "changePct": -0.553985302430762,
-   "ts": 1798116635000,
+   "change": -0.6099999999999994,
+   "changePct": -0.6896551724137924,
+   "ts": 1798117546000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.111,
+   "price": 3.11,
    "prev": 3.181,
-   "change": -0.06999999999999984,
-   "changePct": -2.200565859792513,
-   "ts": 1798116642000,
+   "change": -0.07100000000000017,
+   "changePct": -2.2320025149324167,
+   "ts": 1798117536000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48449.89,
+   "price": 48554.85,
    "prev": 47000.47,
-   "change": 1449.4199999999983,
-   "changePct": 3.0838415020105083,
-   "ts": 1798117180000,
+   "change": 1554.3799999999974,
+   "changePct": 3.3071584177775186,
+   "ts": 1798118148000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1567.8,
+   "price": 1568.28,
    "prev": 1524.096,
-   "change": 43.70399999999995,
-   "changePct": 2.8675359032501855,
-   "ts": 1798117173000,
+   "change": 44.18399999999997,
+   "changePct": 2.899029982363314,
+   "ts": 1798118143000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.6,
+   "price": 60.52,
    "prev": 59.146927,
-   "change": 1.4530730000000034,
-   "changePct": 2.456717658383171,
-   "ts": 1798117181000,
+   "change": 1.373073000000005,
+   "changePct": 2.321461265434813,
+   "ts": 1798118146000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48449.89,
-    "price_change_percentage_24h": 3.0838415020105083,
+    "current_price": 48554.85,
+    "price_change_percentage_24h": 3.3071584177775186,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1567.8,
-    "price_change_percentage_24h": 2.8675359032501855,
+    "current_price": 1568.28,
+    "price_change_percentage_24h": 2.899029982363314,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.6,
-    "price_change_percentage_24h": 2.456717658383171,
+    "current_price": 60.52,
+    "price_change_percentage_24h": 2.321461265434813,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.13036064038289,
-    "eth": 10.640246350931868,
-    "usdt": 9.428375905464966,
-    "usdc": 3.816114083426974,
-    "bnb": 3.3822948149004968,
-    "xrp": 2.7854574085048176,
-    "sol": 2.007054157874334,
-    "figr_heloc": 1.6351670756805265,
-    "trx": 1.509915051897831,
-    "hype": 0.9020472039513681
+    "btc": 54.20871407271128,
+    "eth": 10.641592602905108,
+    "usdt": 9.393133497747387,
+    "usdc": 3.8020803749969163,
+    "bnb": 3.37730561884907,
+    "xrp": 2.789823887777479,
+    "sol": 2.0034130275516358,
+    "figr_heloc": 1.6290795182147717,
+    "trx": 1.5033182928234996,
+    "hype": 0.9018763420998407
    }
   }
  },
@@ -561,18 +561,25 @@
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
   },
   {
+   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "description": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+   "pubDate": "Thu, 24 Dec 2026 13:03:24 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
+  },
+  {
+   "title": "Business is booming in the year-round Christmas town",
+   "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+   "pubDate": "Thu, 24 Dec 2026 13:00:02 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
+  },
+  {
    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
    "pubDate": "Thu, 24 Dec 2026 11:59:46 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "description": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-   "pubDate": "Thu, 24 Dec 2026 11:30:34 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
   }
  ]
 }
