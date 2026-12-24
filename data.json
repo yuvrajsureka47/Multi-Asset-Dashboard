@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:00:52.172Z",
+ "generated_at": "2026-12-24T19:15:49.708Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -18,7 +18,7 @@
    "prev": 27865.043,
    "change": 138.46899999999732,
    "changePct": 0.4969272791001877,
-   "ts": 1798138846000,
+   "ts": 1798139740000,
    "currency": "USD",
    "exchange": "NIM"
   },
@@ -140,38 +140,38 @@
    "exchange": "NSI"
   },
   "^IRX": {
-   "price": 4.33,
+   "price": 4.335,
    "prev": 4.335,
-   "change": -0.004999999999999893,
-   "changePct": -0.11534025374855578,
-   "ts": 1798137944000,
+   "change": 0,
+   "changePct": 0,
+   "ts": 1798138844000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^FVX": {
-   "price": 4.862,
+   "price": 4.864,
    "prev": 4.869,
-   "change": -0.006999999999999673,
-   "changePct": -0.14376668720475813,
-   "ts": 1798137944000,
+   "change": -0.004999999999999893,
+   "changePct": -0.10269049086054413,
+   "ts": 1798138844000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TNX": {
-   "price": 5.028,
+   "price": 5.03,
    "prev": 5.028,
-   "change": 0,
-   "changePct": 0,
-   "ts": 1798137944000,
+   "change": 0.002000000000000668,
+   "changePct": 0.039777247414492206,
+   "ts": 1798138844000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TYX": {
-   "price": 5.432,
+   "price": 5.434,
    "prev": 5.4259996,
-   "change": 0.006000400000000461,
-   "changePct": 0.11058607523672617,
-   "ts": 1798137944000,
+   "change": 0.00800040000000024,
+   "changePct": 0.1474456430111097,
+   "ts": 1798138844000,
    "currency": "USD",
    "exchange": "CGI"
   },
@@ -180,25 +180,25 @@
    "prev": 1.068,
    "change": 0.0031999999999998696,
    "changePct": 0.2996254681647818,
-   "ts": 1798138811000,
+   "ts": 1798139712000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2798,
+   "price": 1.2797,
    "prev": 1.2756,
-   "change": 0.0041999999999999815,
-   "changePct": 0.32925682031984804,
-   "ts": 1798138811000,
+   "change": 0.0040999999999999925,
+   "changePct": 0.3214173722169953,
+   "ts": 1798139712000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.907,
+   "price": 161.894,
    "prev": 161.767,
-   "change": 0.14000000000001478,
-   "changePct": 0.08654422719096898,
-   "ts": 1798138848000,
+   "change": 0.12700000000000955,
+   "changePct": 0.07850797752323375,
+   "ts": 1798139744000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -207,7 +207,7 @@
    "prev": 106.365,
    "change": -0.30100000000000193,
    "changePct": -0.2829878249424171,
-   "ts": 1798138247000,
+   "ts": 1798139145000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48626.59,
+   "price": 48407.35,
    "prev": 47000.47,
-   "change": 1626.1199999999953,
-   "changePct": 3.4597951892821395,
-   "ts": 1798138846000,
+   "change": 1406.8799999999974,
+   "changePct": 2.993331768809966,
+   "ts": 1798139744000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1545.3,
+   "price": 1537.5,
    "prev": 1524.096,
-   "change": 21.20399999999995,
-   "changePct": 1.3912509448223702,
-   "ts": 1798138844000,
+   "change": 13.403999999999996,
+   "changePct": 0.8794721592340636,
+   "ts": 1798139746000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.14,
+   "price": 59.93,
    "prev": 59.146927,
-   "change": 0.9930730000000025,
-   "changePct": 1.6789933989300958,
-   "ts": 1798138849000,
+   "change": 0.7830730000000017,
+   "changePct": 1.3239453674406478,
+   "ts": 1798139747000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48626.59,
-    "price_change_percentage_24h": 3.4597951892821395,
+    "current_price": 48407.35,
+    "price_change_percentage_24h": 2.993331768809966,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1545.3,
-    "price_change_percentage_24h": 1.3912509448223702,
+    "current_price": 1537.5,
+    "price_change_percentage_24h": 0.8794721592340636,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.14,
-    "price_change_percentage_24h": 1.6789933989300958,
+    "current_price": 59.93,
+    "price_change_percentage_24h": 1.3239453674406478,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.28039925423946,
-    "eth": 10.485480229233936,
-    "usdt": 9.4291923258586,
-    "usdc": 3.834870567148623,
-    "bnb": 3.3607471777032467,
-    "xrp": 2.836526083252044,
-    "sol": 1.9889706285161406,
-    "figr_heloc": 1.6373742632917132,
-    "trx": 1.514799772640111,
-    "hype": 0.8930549431043399
+    "btc": 54.25691981818454,
+    "eth": 10.479114179101035,
+    "usdt": 9.44049907396393,
+    "usdc": 3.8396535645299754,
+    "bnb": 3.359842773431576,
+    "xrp": 2.8402366935068595,
+    "sol": 1.9898134280709603,
+    "figr_heloc": 1.641733389538942,
+    "trx": 1.5162434617786755,
+    "hype": 0.894994761470506
    }
   }
  },
@@ -531,7 +531,7 @@
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 38,
+    "pct": 39,
     "inputs": 2
    },
    {
@@ -564,7 +564,7 @@
    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
    "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
   },
   {
@@ -589,13 +589,6 @@
    "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
   },
   {
-   "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-   "description": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-   "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
-  },
-  {
    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
    "pubDate": "Thu, 24 Dec 2026 15:28:06 GMT",
@@ -608,6 +601,13 @@
    "pubDate": "Thu, 24 Dec 2026 14:25:11 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Giant airship company goes into administration",
+   "description": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "pubDate": "Thu, 24 Dec 2026 13:34:28 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
