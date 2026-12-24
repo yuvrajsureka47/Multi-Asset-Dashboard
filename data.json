@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:00:49.751Z",
+ "generated_at": "2026-12-24T21:16:00.349Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0707,
+   "price": 1.0708,
    "prev": 1.068,
-   "change": 0.0026999999999999247,
-   "changePct": 0.25280898876403785,
-   "ts": 1798146009000,
+   "change": 0.0027999999999999137,
+   "changePct": 0.2621722846441867,
+   "ts": 1798146909000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,16 +189,16 @@
    "prev": 1.2756,
    "change": 0.0034999999999998366,
    "changePct": 0.27438068359986173,
-   "ts": 1798146009000,
+   "ts": 1798146909000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.914,
+   "price": 161.92,
    "prev": 161.767,
-   "change": 0.14699999999999136,
-   "changePct": 0.09087143855050249,
-   "ts": 1798146045000,
+   "change": 0.1529999999999916,
+   "changePct": 0.09458047685868662,
+   "ts": 1798146956000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -207,7 +207,7 @@
    "prev": 106.365,
    "change": -0.30100000000000193,
    "changePct": -0.2829878249424171,
-   "ts": 1798145445000,
+   "ts": 1798146356000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48549.39,
+   "price": 48505.03,
    "prev": 47000.47,
-   "change": 1548.9199999999983,
-   "changePct": 3.295541512669976,
-   "ts": 1798146045000,
+   "change": 1504.5599999999977,
+   "changePct": 3.20115947776692,
+   "ts": 1798146954000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1544.78,
+   "price": 1546.47,
    "prev": 1524.096,
-   "change": 20.68399999999997,
-   "changePct": 1.357132359116484,
-   "ts": 1798146044000,
+   "change": 22.374000000000024,
+   "changePct": 1.4680177626606215,
+   "ts": 1798146954000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.28,
+   "price": 60.18,
    "prev": 59.146927,
-   "change": 1.133073000000003,
-   "changePct": 1.9156920865897278,
-   "ts": 1798146044000,
+   "change": 1.0330730000000017,
+   "changePct": 1.7466215954042748,
+   "ts": 1798146958000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48549.39,
-    "price_change_percentage_24h": 3.295541512669976,
+    "current_price": 48505.03,
+    "price_change_percentage_24h": 3.20115947776692,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1544.78,
-    "price_change_percentage_24h": 1.357132359116484,
+    "current_price": 1546.47,
+    "price_change_percentage_24h": 1.4680177626606215,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.28,
-    "price_change_percentage_24h": 1.9156920865897278,
+    "current_price": 60.18,
+    "price_change_percentage_24h": 1.7466215954042748,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.26726892931261,
-    "eth": 10.494263480570222,
-    "usdt": 9.437168402371787,
-    "usdc": 3.841239294632325,
-    "bnb": 3.350262760060584,
-    "xrp": 2.8288413191324606,
-    "sol": 1.9949021333791246,
-    "figr_heloc": 1.6305015771083022,
-    "trx": 1.5128429700951882,
-    "hype": 0.9000824241340855
+    "btc": 54.25401422698054,
+    "eth": 10.494551780606713,
+    "usdt": 9.43852306461304,
+    "usdc": 3.842777732387352,
+    "bnb": 3.3514854385437594,
+    "xrp": 2.824951144920635,
+    "sol": 1.994793865136223,
+    "figr_heloc": 1.6374509762668676,
+    "trx": 1.5116867090256583,
+    "hype": 0.9016579887729695
    }
   }
  },
