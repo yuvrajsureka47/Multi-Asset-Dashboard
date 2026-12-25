@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:16:02.834Z",
+ "generated_at": "2026-12-25T06:30:51.933Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -68,11 +68,11 @@
    "exchange": "GER"
   },
   "^N225": {
-   "price": 60258.6,
+   "price": 60264.33,
    "prev": 60615.39,
-   "change": -356.7900000000009,
-   "changePct": -0.5886128918744907,
-   "ts": 1798178455000,
+   "change": -351.0599999999977,
+   "changePct": -0.5791598470289437,
+   "ts": 1798179345000,
    "currency": "JPY",
    "exchange": "OSA"
   },
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3564.128,
+   "price": 3560.317,
    "prev": 3578.63,
-   "change": -14.501999999999953,
-   "changePct": -0.4052388763297673,
-   "ts": 1798178455000,
+   "change": -18.313000000000102,
+   "changePct": -0.5117321433062402,
+   "ts": 1798179345000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -194,11 +194,11 @@
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.931,
+   "price": 161.938,
    "prev": 161.954,
-   "change": -0.022999999999996135,
-   "changePct": -0.014201563406890928,
-   "ts": 1798179356000,
+   "change": -0.016000000000019554,
+   "changePct": -0.009879348456981336,
+   "ts": 1798180243000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -374,29 +374,29 @@
    "exchange": "KSC"
   },
   "8035.T": {
-   "price": 8030,
+   "price": 8028,
    "prev": 8165,
-   "change": -135,
-   "changePct": -1.653398652786283,
-   "ts": 1798178459000,
+   "change": -137,
+   "changePct": -1.6778934476423761,
+   "ts": 1798179349000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "6857.T": {
-   "price": 26670,
+   "price": 26645,
    "prev": 27225,
-   "change": -555,
-   "changePct": -2.0385674931129474,
-   "ts": 1798178460000,
+   "change": -580,
+   "changePct": -2.130394857667585,
+   "ts": 1798179349000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "9984.T": {
-   "price": 4420,
+   "price": 4438,
    "prev": 4517,
-   "change": -97,
-   "changePct": -2.147442993137038,
-   "ts": 1798178460000,
+   "change": -79,
+   "changePct": -1.7489484170909897,
+   "ts": 1798179349000,
    "currency": "JPY",
    "exchange": "JPX"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49733.99,
+   "price": 49730.14,
    "prev": 49192.812,
-   "change": 541.1779999999999,
-   "changePct": 1.100116008818524,
-   "ts": 1798179356000,
+   "change": 537.3280000000013,
+   "changePct": 1.0922896621563356,
+   "ts": 1798180248000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1572.55,
+   "price": 1573.61,
    "prev": 1560.1012,
-   "change": 12.448799999999892,
-   "changePct": 0.7979482356657306,
-   "ts": 1798179353000,
+   "change": 13.508799999999837,
+   "changePct": 0.8658925459450859,
+   "ts": 1798180243000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.67,
+   "price": 61.76,
    "prev": 61.258152,
-   "change": 0.4118479999999991,
-   "changePct": 0.6723154168934105,
-   "ts": 1798179355000,
+   "change": 0.5018479999999954,
+   "changePct": 0.8192346383547374,
+   "ts": 1798180246000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49733.99,
-    "price_change_percentage_24h": 1.100116008818524,
+    "current_price": 49730.14,
+    "price_change_percentage_24h": 1.0922896621563356,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1572.55,
-    "price_change_percentage_24h": 0.7979482356657306,
+    "current_price": 1573.61,
+    "price_change_percentage_24h": 0.8658925459450859,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.67,
-    "price_change_percentage_24h": 0.6723154168934105,
+    "current_price": 61.76,
+    "price_change_percentage_24h": 0.8192346383547374,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.54137837143104,
-    "eth": 10.505061039443154,
-    "usdt": 9.248871469538164,
-    "usdc": 3.7689020955409847,
-    "bnb": 3.3500912214103007,
-    "xrp": 2.83723755037688,
-    "sol": 2.007535027025754,
-    "figr_heloc": 1.6297563827816817,
-    "trx": 1.480575483657596,
-    "hype": 0.9049684484031268
+    "btc": 54.54336088860059,
+    "eth": 10.494627198141119,
+    "usdt": 9.25452434608829,
+    "usdc": 3.7709328906903448,
+    "bnb": 3.3531818546179886,
+    "xrp": 2.8445175832537783,
+    "sol": 2.008417962057848,
+    "figr_heloc": 1.629634505687069,
+    "trx": 1.4812496689425902,
+    "hype": 0.9066578705877192
    }
   }
  },
@@ -553,13 +553,6 @@
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
-  {
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-   "pubDate": "Fri, 25 Dec 2026 00:22:25 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-  },
   {
    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
    "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
