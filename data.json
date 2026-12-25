@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:15:53.179Z",
+ "generated_at": "2026-12-25T01:31:02.745Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -68,11 +68,11 @@
    "exchange": "GER"
   },
   "^N225": {
-   "price": 60544,
+   "price": 60438.15,
    "prev": 60615.39,
-   "change": -71.38999999999942,
-   "changePct": -0.11777537024837985,
-   "ts": 1798160445000,
+   "change": -177.23999999999796,
+   "changePct": -0.2924009892537159,
+   "ts": 1798161355000,
    "currency": "JPY",
    "exchange": "OSA"
   },
@@ -176,29 +176,29 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0702,
+   "price": 1.0703,
    "prev": 1.07,
-   "change": 0.00019999999999997797,
-   "changePct": 0.018691588785044667,
-   "ts": 1798161308000,
+   "change": 0.00029999999999996696,
+   "changePct": 0.028037383177567002,
+   "ts": 1798162208000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2779,
+   "price": 1.2786,
    "prev": 1.28,
-   "change": -0.0020999999999999908,
-   "changePct": -0.16406249999999928,
-   "ts": 1798161308000,
+   "change": -0.0014000000000000679,
+   "changePct": -0.1093750000000053,
+   "ts": 1798162208000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.913,
+   "price": 161.911,
    "prev": 161.954,
-   "change": -0.04099999999999682,
-   "changePct": -0.025315830420981768,
-   "ts": 1798161347000,
+   "change": -0.043000000000006366,
+   "changePct": -0.026550748978108826,
+   "ts": 1798162243000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -374,29 +374,29 @@
    "exchange": "KSC"
   },
   "8035.T": {
-   "price": 8070,
+   "price": 8046,
    "prev": 8165,
-   "change": -95,
-   "changePct": -1.1635027556644213,
-   "ts": 1798160451000,
+   "change": -119,
+   "changePct": -1.4574402939375384,
+   "ts": 1798161360000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "6857.T": {
-   "price": 27045,
+   "price": 26830,
    "prev": 27225,
-   "change": -180,
-   "changePct": -0.6611570247933884,
-   "ts": 1798160451000,
+   "change": -395,
+   "changePct": -1.450872359963269,
+   "ts": 1798161359000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "9984.T": {
-   "price": 4536,
+   "price": 4504,
    "prev": 4517,
-   "change": 19,
-   "changePct": 0.42063316360416203,
-   "ts": 1798160451000,
+   "change": -13,
+   "changePct": -0.28780163825547933,
+   "ts": 1798161361000,
    "currency": "JPY",
    "exchange": "JPX"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49434.62,
+   "price": 49299.92,
    "prev": 49192.812,
-   "change": 241.80800000000454,
-   "changePct": 0.4915514892704336,
-   "ts": 1798161346000,
+   "change": 107.10800000000017,
+   "changePct": 0.21773099695947484,
+   "ts": 1798162260000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1564.2,
+   "price": 1561.37,
    "prev": 1560.1012,
-   "change": 4.098799999999983,
-   "changePct": 0.26272654620097613,
-   "ts": 1798161351000,
+   "change": 1.2687999999998283,
+   "changePct": 0.081328057436263,
+   "ts": 1798162257000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.45,
+   "price": 61.19,
    "prev": 61.258152,
-   "change": 0.19184800000000024,
-   "changePct": 0.31317954221015387,
-   "ts": 1798161345000,
+   "change": -0.06815200000000488,
+   "changePct": -0.11125376423370538,
+   "ts": 1798162257000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49434.62,
-    "price_change_percentage_24h": 0.4915514892704336,
+    "current_price": 49299.92,
+    "price_change_percentage_24h": 0.21773099695947484,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1564.2,
-    "price_change_percentage_24h": 0.26272654620097613,
+    "current_price": 1561.37,
+    "price_change_percentage_24h": 0.081328057436263,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.45,
-    "price_change_percentage_24h": 0.31317954221015387,
+    "current_price": 61.19,
+    "price_change_percentage_24h": -0.11125376423370538,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.45516448854346,
-    "eth": 10.481789536413482,
-    "usdt": 9.314903716515232,
-    "usdc": 3.797945835102233,
-    "bnb": 3.3417357576002384,
-    "xrp": 2.837031444427955,
-    "sol": 2.0061822330581722,
-    "figr_heloc": 1.6322710373876108,
-    "trx": 1.4917357289257385,
-    "hype": 0.9040295784534342
+    "btc": 54.4752069304149,
+    "eth": 10.485967941307814,
+    "usdt": 9.308645034753624,
+    "usdc": 3.7948856312814048,
+    "bnb": 3.3405736416214484,
+    "xrp": 2.8383997334525204,
+    "sol": 2.0060695422835275,
+    "figr_heloc": 1.6299309872146017,
+    "trx": 1.4902822895174594,
+    "hype": 0.9025129004769169
    }
   }
  },
@@ -566,13 +566,6 @@
    "pubDate": "Thu, 24 Dec 2026 22:35:24 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
-  },
-  {
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "pubDate": "Thu, 24 Dec 2026 19:16:27 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
