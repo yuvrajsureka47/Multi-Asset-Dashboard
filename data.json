@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:15:50.716Z",
+ "generated_at": "2026-12-25T05:30:59.833Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -68,11 +68,11 @@
    "exchange": "GER"
   },
   "^N225": {
-   "price": 60288.47,
+   "price": 60284.58,
    "prev": 60615.39,
-   "change": -326.91999999999825,
-   "changePct": -0.5393349774702403,
-   "ts": 1798174845000,
+   "change": -330.8099999999977,
+   "changePct": -0.545752489590511,
+   "ts": 1798175755000,
    "currency": "JPY",
    "exchange": "OSA"
   },
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3566.98,
+   "price": 3568.95,
    "prev": 3578.63,
-   "change": -11.650000000000091,
-   "changePct": -0.32554357393751493,
-   "ts": 1798174845000,
+   "change": -9.680000000000291,
+   "changePct": -0.2704945747395034,
+   "ts": 1798175745000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -180,25 +180,25 @@
    "prev": 1.07,
    "change": 0.0004999999999999449,
    "changePct": 0.04672897196261167,
-   "ts": 1798175707000,
+   "ts": 1798176608000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2786,
+   "price": 1.2785,
    "prev": 1.28,
-   "change": -0.0014000000000000679,
-   "changePct": -0.1093750000000053,
-   "ts": 1798175707000,
+   "change": -0.0015000000000000568,
+   "changePct": -0.11718750000000444,
+   "ts": 1798176608000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.869,
+   "price": 161.933,
    "prev": 161.954,
-   "change": -0.08500000000000796,
-   "changePct": -0.05248403867765412,
-   "ts": 1798175740000,
+   "change": -0.021000000000015007,
+   "changePct": -0.012966644849781423,
+   "ts": 1798176655000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -374,29 +374,29 @@
    "exchange": "KSC"
   },
   "8035.T": {
-   "price": 8031,
+   "price": 8033,
    "prev": 8165,
-   "change": -134,
-   "changePct": -1.6411512553582364,
-   "ts": 1798174849000,
+   "change": -132,
+   "changePct": -1.6166564605021434,
+   "ts": 1798175750000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "6857.T": {
-   "price": 26720,
+   "price": 26705,
    "prev": 27225,
-   "change": -505,
-   "changePct": -1.854912764003673,
-   "ts": 1798174849000,
+   "change": -520,
+   "changePct": -1.9100091827364556,
+   "ts": 1798175756000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "9984.T": {
-   "price": 4412,
+   "price": 4418,
    "prev": 4517,
-   "change": -105,
-   "changePct": -2.3245516936019484,
-   "ts": 1798174849000,
+   "change": -99,
+   "changePct": -2.1917201682532657,
+   "ts": 1798175758000,
    "currency": "JPY",
    "exchange": "JPX"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49539.6,
+   "price": 49719.12,
    "prev": 49192.812,
-   "change": 346.78800000000047,
-   "changePct": 0.7049566509838887,
-   "ts": 1798175745000,
+   "change": 526.3080000000045,
+   "changePct": 1.0698880153466417,
+   "ts": 1798176654000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1568.44,
+   "price": 1573.4,
    "prev": 1560.1012,
-   "change": 8.338799999999992,
-   "changePct": 0.534503787318412,
-   "ts": 1798175744000,
+   "change": 13.298800000000028,
+   "changePct": 0.8524318807010742,
+   "ts": 1798176656000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.52,
+   "price": 61.67,
    "prev": 61.258152,
-   "change": 0.2618480000000005,
-   "changePct": 0.4274500477911911,
-   "ts": 1798175744000,
+   "change": 0.4118479999999991,
+   "changePct": 0.6723154168934105,
+   "ts": 1798176655000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49539.6,
-    "price_change_percentage_24h": 0.7049566509838887,
+    "current_price": 49719.12,
+    "price_change_percentage_24h": 1.0698880153466417,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1568.44,
-    "price_change_percentage_24h": 0.534503787318412,
+    "current_price": 1573.4,
+    "price_change_percentage_24h": 0.8524318807010742,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.52,
-    "price_change_percentage_24h": 0.4274500477911911,
+    "current_price": 61.67,
+    "price_change_percentage_24h": 0.6723154168934105,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.476953350660295,
-    "eth": 10.48748351317438,
-    "usdt": 9.291346483709908,
-    "usdc": 3.7860266033007015,
-    "bnb": 3.3470762522744364,
-    "xrp": 2.836790804395082,
-    "sol": 2.0053258465817256,
-    "figr_heloc": 1.6357335649568674,
-    "trx": 1.4871312384317188,
-    "hype": 0.9046978314363954
+    "btc": 54.52500839549377,
+    "eth": 10.485391818752252,
+    "usdt": 9.273429500771908,
+    "usdc": 3.779185413343611,
+    "bnb": 3.3476316272815074,
+    "xrp": 2.8372210518960492,
+    "sol": 2.0046547353765147,
+    "figr_heloc": 1.6346924900143986,
+    "trx": 1.4835463108484028,
+    "hype": 0.9005187034296359
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
-   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-   "pubDate": "Fri, 25 Dec 2026 02:26:05 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-  },
-  {
    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
    "pubDate": "Fri, 25 Dec 2026 00:22:25 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+  },
+  {
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+   "pubDate": "Fri, 25 Dec 2026 02:26:05 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
   }
  ]
 }
