@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:15:52.730Z",
+ "generated_at": "2026-12-25T08:30:51.057Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -108,7 +108,7 @@
    "prev": 25526,
    "change": -245.59999999999854,
    "changePct": -0.9621562328606069,
-   "ts": 1798106400000,
+   "ts": 1798107068000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -117,7 +117,7 @@
    "prev": 62990.5,
    "change": -13.400000000001455,
    "changePct": -0.021273049110582476,
-   "ts": 1798106400000,
+   "ts": 1798107068000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -194,20 +194,20 @@
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.75,
+   "price": 161.8,
    "prev": 161.954,
-   "change": -0.20400000000000773,
-   "changePct": -0.12596169282636285,
-   "ts": 1798185652000,
+   "change": -0.15399999999999636,
+   "changePct": -0.09508872889832691,
+   "ts": 1798186782000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.06,
-   "prev": 106.37,
-   "change": -0.3100000000000023,
-   "changePct": -0.29143555513772895,
-   "ts": 1798088340000,
+   "price": 106.064,
+   "prev": 106.064,
+   "change": 0,
+   "changePct": 0,
+   "ts": 1798153474000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49770.45,
+   "price": 49844.29,
    "prev": 49192.812,
-   "change": 577.637999999999,
-   "changePct": 1.1742325281181303,
-   "ts": 1798186549000,
+   "change": 651.4780000000028,
+   "changePct": 1.324335758647021,
+   "ts": 1798187447000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1578.81,
+   "price": 1582.64,
    "prev": 1560.1012,
-   "change": 18.708799999999883,
-   "changePct": 1.1992042567494905,
-   "ts": 1798186547000,
+   "change": 22.538800000000037,
+   "changePct": 1.444701151438127,
+   "ts": 1798187444000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.71,
+   "price": 61.85,
    "prev": 61.258152,
-   "change": 0.45184799999999825,
-   "changePct": 0.7376128486540016,
-   "ts": 1798186546000,
+   "change": 0.5918479999999988,
+   "changePct": 0.9661538598160762,
+   "ts": 1798187445000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49770.45,
-    "price_change_percentage_24h": 1.1742325281181303,
+    "current_price": 49844.29,
+    "price_change_percentage_24h": 1.324335758647021,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1578.81,
-    "price_change_percentage_24h": 1.1992042567494905,
+    "current_price": 1582.64,
+    "price_change_percentage_24h": 1.444701151438127,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.71,
-    "price_change_percentage_24h": 0.7376128486540016,
+    "current_price": 61.85,
+    "price_change_percentage_24h": 0.9661538598160762,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.59773457409815,
-    "eth": 10.49869967099742,
-    "usdt": 9.22759310401952,
-    "usdc": 3.7599913981513704,
-    "bnb": 3.3520178256492525,
-    "xrp": 2.8395399458985686,
-    "sol": 2.0051004912659214,
-    "figr_heloc": 1.62630217348188,
-    "trx": 1.4766184970064908,
-    "hype": 0.8992055611600868
+    "btc": 54.51433251916282,
+    "eth": 10.526905138100252,
+    "usdt": 9.251926792716276,
+    "usdc": 3.7693982795717313,
+    "bnb": 3.3571212734614004,
+    "xrp": 2.8367611688853347,
+    "sol": 2.0064328870006234,
+    "figr_heloc": 1.6281235716009979,
+    "trx": 1.4808897477019352,
+    "hype": 0.8976235592756238
    }
   }
  },
@@ -552,13 +552,5 @@
   "leading_pct": 47,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
- "news": [
-  {
-   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-   "pubDate": "Fri, 25 Dec 2026 02:26:05 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-  }
- ]
+ "news": []
 }
