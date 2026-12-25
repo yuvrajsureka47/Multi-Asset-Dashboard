@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:42:34.281Z",
+ "generated_at": "2026-12-25T00:45:51.819Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -68,11 +68,11 @@
    "exchange": "GER"
   },
   "^N225": {
-   "price": 60436.86,
+   "price": 60347.67,
    "prev": 60615.39,
-   "change": -178.52999999999884,
-   "changePct": -0.29452916165349896,
-   "ts": 1798158445000,
+   "change": -267.72000000000116,
+   "changePct": -0.44167001152677754,
+   "ts": 1798158645000,
    "currency": "JPY",
    "exchange": "OSA"
   },
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0708,
+   "price": 1.0707,
    "prev": 1.07,
-   "change": 0.0007999999999999119,
-   "changePct": 0.07476635514017867,
-   "ts": 1798159328000,
+   "change": 0.0006999999999999229,
+   "changePct": 0.06542056074765634,
+   "ts": 1798159508000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,7 +189,7 @@
    "prev": 1.28,
    "change": -0.0016000000000000458,
    "changePct": -0.12500000000000358,
-   "ts": 1798159328000,
+   "ts": 1798159508000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -198,7 +198,7 @@
    "prev": 161.954,
    "change": -0.034000000000020236,
    "changePct": -0.020993615471072178,
-   "ts": 1798159344000,
+   "ts": 1798159545000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -374,29 +374,29 @@
    "exchange": "KSC"
   },
   "8035.T": {
-   "price": 8004,
+   "price": 7989,
    "prev": 8165,
-   "change": -161,
-   "changePct": -1.971830985915493,
-   "ts": 1798158452000,
+   "change": -176,
+   "changePct": -2.155541947336191,
+   "ts": 1798158649000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "6857.T": {
-   "price": 26710,
+   "price": 26700,
    "prev": 27225,
-   "change": -515,
-   "changePct": -1.891643709825528,
-   "ts": 1798158453000,
+   "change": -525,
+   "changePct": -1.9283746556473829,
+   "ts": 1798158650000,
    "currency": "JPY",
    "exchange": "JPX"
   },
   "9984.T": {
-   "price": 4544,
+   "price": 4526,
    "prev": 4517,
-   "change": 27,
-   "changePct": 0.5977418640690724,
-   "ts": 1798158452000,
+   "change": 9,
+   "changePct": 0.19924728802302416,
+   "ts": 1798158649000,
    "currency": "JPY",
    "exchange": "JPX"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49275.17,
+   "price": 49283.07,
    "prev": 49192.812,
-   "change": 82.35800000000017,
-   "changePct": 0.16741876841681702,
-   "ts": 1798159351000,
+   "change": 90.25800000000163,
+   "changePct": 0.1834780252041734,
+   "ts": 1798159547000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1560.37,
+   "price": 1559.13,
    "prev": 1560.1012,
-   "change": 0.2687999999998283,
-   "changePct": 0.0172296515123396,
-   "ts": 1798159347000,
+   "change": -0.9711999999999534,
+   "changePct": -0.06225237183331142,
+   "ts": 1798159547000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.28,
+   "price": 61.29,
    "prev": 61.258152,
-   "change": 0.021847999999998535,
-   "changePct": 0.0356654572276332,
-   "ts": 1798159345000,
+   "change": 0.031847999999996546,
+   "changePct": 0.051989815167778064,
+   "ts": 1798159547000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,22 +451,22 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49275.17,
-    "price_change_percentage_24h": 0.16741876841681702,
+    "current_price": 49283.07,
+    "price_change_percentage_24h": 0.1834780252041734,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1560.37,
-    "price_change_percentage_24h": 0.0172296515123396,
+    "current_price": 1559.13,
+    "price_change_percentage_24h": -0.06225237183331142,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.28,
-    "price_change_percentage_24h": 0.0356654572276332,
+    "current_price": 61.29,
+    "price_change_percentage_24h": 0.051989815167778064,
     "total_volume": null
    }
   ],
