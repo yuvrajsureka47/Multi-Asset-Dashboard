@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:30:51.943Z",
+ "generated_at": "2026-12-25T14:32:00.694Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49617.79,
+   "price": 49663.01,
    "prev": 49192.812,
-   "change": 424.9780000000028,
-   "changePct": 0.8639026368323951,
-   "ts": 1798209045000,
+   "change": 470.19800000000396,
+   "changePct": 0.9558266358101342,
+   "ts": 1798209115000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1585.72,
+   "price": 1587.14,
    "prev": 1560.1012,
-   "change": 25.618799999999965,
-   "changePct": 1.6421242416838062,
-   "ts": 1798209042000,
+   "change": 27.038800000000037,
+   "changePct": 1.7331439780957822,
+   "ts": 1798209115000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.58,
+   "price": 61.62,
    "prev": 61.258152,
-   "change": 0.3218479999999957,
-   "changePct": 0.5253961954320719,
-   "ts": 1798209045000,
+   "change": 0.36184799999999484,
+   "changePct": 0.5906936271926629,
+   "ts": 1798209117000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,22 +451,22 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49617.79,
-    "price_change_percentage_24h": 0.8639026368323951,
+    "current_price": 49663.01,
+    "price_change_percentage_24h": 0.9558266358101342,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1585.72,
-    "price_change_percentage_24h": 1.6421242416838062,
+    "current_price": 1587.14,
+    "price_change_percentage_24h": 1.7331439780957822,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.58,
-    "price_change_percentage_24h": 0.5253961954320719,
+    "current_price": 61.62,
+    "price_change_percentage_24h": 0.5906936271926629,
     "total_volume": null
    }
   ],
