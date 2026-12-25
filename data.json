@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:00:50.981Z",
+ "generated_at": "2026-12-25T13:15:52.809Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50205.14,
+   "price": 49520.52,
    "prev": 49192.812,
-   "change": 1012.3280000000013,
-   "changePct": 2.0578778867123946,
-   "ts": 1798203648000,
+   "change": 327.7079999999987,
+   "changePct": 0.6661704966164543,
+   "ts": 1798204546000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1606,
+   "price": 1585.46,
    "prev": 1560.1012,
-   "change": 45.89879999999994,
-   "changePct": 2.942039913820971,
-   "ts": 1798203647000,
+   "change": 25.358799999999974,
+   "changePct": 1.6254586561435869,
+   "ts": 1798204548000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 62.16,
+   "price": 61.46,
    "prev": 61.258152,
-   "change": 0.901847999999994,
-   "changePct": 1.4722089559606597,
-   "ts": 1798203644000,
+   "change": 0.20184799999999825,
+   "changePct": 0.32950390015029873,
+   "ts": 1798204548000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50205.14,
-    "price_change_percentage_24h": 2.0578778867123946,
+    "current_price": 49520.52,
+    "price_change_percentage_24h": 0.6661704966164543,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1606,
-    "price_change_percentage_24h": 2.942039913820971,
+    "current_price": 1585.46,
+    "price_change_percentage_24h": 1.6254586561435869,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 62.16,
-    "price_change_percentage_24h": 1.4722089559606597,
+    "current_price": 61.46,
+    "price_change_percentage_24h": 0.32950390015029873,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.612568327484844,
-    "eth": 10.622911466920451,
-    "usdt": 9.171193787661945,
-    "usdc": 3.7434682604330543,
-    "bnb": 3.3500645965517655,
-    "xrp": 2.851341950216619,
-    "sol": 2.0054269861032643,
-    "figr_heloc": 1.6172340220158652,
-    "trx": 1.4688796172628724,
-    "hype": 0.8865811960027555
+    "btc": 54.490725136553465,
+    "eth": 10.601702157474284,
+    "usdt": 9.239013946295655,
+    "usdc": 3.7717175645568988,
+    "bnb": 3.3511759275233333,
+    "xrp": 2.8489430045259136,
+    "sol": 2.0054629899807903,
+    "figr_heloc": 1.6338113852567167,
+    "trx": 1.4797396445193634,
+    "hype": 0.8857883109101624
    }
   }
  },
@@ -552,5 +552,13 @@
   "leading_pct": 47,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
- "news": []
+ "news": [
+  {
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+  }
+ ]
 }
