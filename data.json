@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:45:53.528Z",
+ "generated_at": "2026-12-26T07:00:49.279Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48916.24,
+   "price": 48965.77,
    "prev": 49857.883,
-   "change": -941.6430000000037,
-   "changePct": -1.8886541973713638,
-   "ts": 1798267546000,
+   "change": -892.1130000000048,
+   "changePct": -1.7893118325942654,
+   "ts": 1798268445000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1556.92,
+   "price": 1558.5,
    "prev": 1587.8922,
-   "change": -30.97219999999993,
-   "changePct": -1.950522837759385,
-   "ts": 1798267544000,
+   "change": -29.392200000000003,
+   "changePct": -1.8510198614238422,
+   "ts": 1798268442000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 61.36146,
    "change": -1.5414600000000007,
    "changePct": -2.5120979846307447,
-   "ts": 1798267550000,
+   "ts": 1798268442000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48916.24,
-    "price_change_percentage_24h": -1.8886541973713638,
+    "current_price": 48965.77,
+    "price_change_percentage_24h": -1.7893118325942654,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1556.92,
-    "price_change_percentage_24h": -1.950522837759385,
+    "current_price": 1558.5,
+    "price_change_percentage_24h": -1.8510198614238422,
     "total_volume": null
    },
    {
@@ -472,16 +472,16 @@
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.24561167589865,
-    "eth": 10.685938346525159,
-    "usdt": 9.52196075514078,
-    "usdc": 3.8883604916679944,
-    "bnb": 3.4086775280187456,
-    "xrp": 2.8718000386849902,
-    "sol": 2.0026067798452214,
-    "trx": 1.5258424015853966,
-    "hype": 0.9096655220087503,
-    "steth": 0.8392203991579799
+    "btc": 55.22963335629062,
+    "eth": 10.689488082126816,
+    "usdt": 9.52811771212499,
+    "usdc": 3.890863360594269,
+    "bnb": 3.4090466983151506,
+    "xrp": 2.8707330910786,
+    "sol": 2.0010063009713535,
+    "trx": 1.526921855167419,
+    "hype": 0.9106731826266687,
+    "steth": 0.8394494557268539
    }
   }
  },
