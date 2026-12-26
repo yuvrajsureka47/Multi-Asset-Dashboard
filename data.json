@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:15:52.178Z",
+ "generated_at": "2026-12-26T17:30:59.047Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49384.89,
+   "price": 49388.27,
    "prev": 49857.883,
-   "change": -472.9930000000022,
-   "changePct": -0.9486824781549633,
-   "ts": 1798305349000,
+   "change": -469.61300000000483,
+   "changePct": -0.941903209167555,
+   "ts": 1798306254000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1577.06,
+   "price": 1578,
    "prev": 1587.8922,
-   "change": -10.832200000000057,
-   "changePct": -0.682174772317671,
-   "ts": 1798305349000,
+   "change": -9.892200000000003,
+   "changePct": -0.6229767990547471,
+   "ts": 1798306254000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.08,
+   "price": 60.17,
    "prev": 61.36146,
-   "change": -1.2814600000000027,
-   "changePct": -2.0883792530360306,
-   "ts": 1798305348000,
+   "change": -1.1914599999999993,
+   "changePct": -1.9417073844070845,
+   "ts": 1798306255000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49384.89,
-    "price_change_percentage_24h": -0.9486824781549633,
+    "current_price": 49388.27,
+    "price_change_percentage_24h": -0.941903209167555,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1577.06,
-    "price_change_percentage_24h": -0.682174772317671,
+    "current_price": 1578,
+    "price_change_percentage_24h": -0.6229767990547471,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.08,
-    "price_change_percentage_24h": -2.0883792530360306,
+    "current_price": 60.17,
+    "price_change_percentage_24h": -1.9417073844070845,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.353278557138076,
-    "eth": 10.749091450876625,
-    "usdt": 9.460194259677282,
-    "usdc": 3.8619026036560546,
-    "bnb": 3.4159761057791727,
-    "xrp": 2.85226908192623,
-    "sol": 1.9971771559473328,
-    "trx": 1.5148687770735607,
-    "hype": 0.9169411156324359,
-    "steth": 0.8437999021481689
+    "btc": 55.351425453639955,
+    "eth": 10.749700778971496,
+    "usdt": 9.457239280729732,
+    "usdc": 3.860703172517815,
+    "bnb": 3.4140087525163767,
+    "xrp": 2.8542747060108917,
+    "sol": 1.998552678330402,
+    "trx": 1.5148861405793765,
+    "hype": 0.9166154309685401,
+    "steth": 0.8444689779657762
    }
   }
  },
@@ -556,7 +556,7 @@
   {
    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "description": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-   "pubDate": "Sat, 26 Dec 2026 17:02:36 GMT",
+   "pubDate": "Sat, 26 Dec 2026 17:15:53 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
   },
