@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:29:06.982Z",
+ "generated_at": "2026-12-26T10:30:55.340Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48895.75,
+   "price": 48899.1,
    "prev": 49857.883,
-   "change": -962.1330000000016,
-   "changePct": -1.9297510084814502,
-   "ts": 1798280943000,
+   "change": -958.7830000000031,
+   "changePct": -1.923031910520555,
+   "ts": 1798281049000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1563.07,
+   "price": 1562.87,
    "prev": 1587.8922,
-   "change": -24.822200000000066,
-   "changePct": -1.5632169488583714,
-   "ts": 1798280938000,
+   "change": -25.02220000000011,
+   "changePct": -1.57581226231857,
+   "ts": 1798281049000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.71,
+   "price": 59.74,
    "prev": 61.36146,
-   "change": -1.6514600000000002,
-   "changePct": -2.691363601843894,
-   "ts": 1798280945000,
+   "change": -1.621459999999999,
+   "changePct": -2.6424729789675783,
+   "ts": 1798281049000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,22 +451,22 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48895.75,
-    "price_change_percentage_24h": -1.9297510084814502,
+    "current_price": 48899.1,
+    "price_change_percentage_24h": -1.923031910520555,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1563.07,
-    "price_change_percentage_24h": -1.5632169488583714,
+    "current_price": 1562.87,
+    "price_change_percentage_24h": -1.57581226231857,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.71,
-    "price_change_percentage_24h": -2.691363601843894,
+    "current_price": 59.74,
+    "price_change_percentage_24h": -2.6424729789675783,
     "total_volume": null
    }
   ],
