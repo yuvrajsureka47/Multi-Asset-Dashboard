@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:15:50.362Z",
+ "generated_at": "2026-12-26T20:25:26.349Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49328.15,
+   "price": 49355.69,
    "prev": 49857.883,
-   "change": -529.7330000000002,
-   "changePct": -1.0624859463046197,
-   "ts": 1798316146000,
+   "change": -502.1929999999993,
+   "changePct": -1.0072489439633836,
+   "ts": 1798316724000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1574.35,
+   "price": 1575.78,
    "prev": 1587.8922,
-   "change": -13.542200000000093,
-   "changePct": -0.8528412697033271,
-   "ts": 1798316144000,
+   "change": -12.11220000000003,
+   "changePct": -0.7627847784629227,
+   "ts": 1798316722000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.1,
+   "price": 60.11,
    "prev": 61.36146,
-   "change": -1.2614599999999996,
-   "changePct": -2.0557855044518165,
-   "ts": 1798316146000,
+   "change": -1.2514600000000016,
+   "changePct": -2.039488630159715,
+   "ts": 1798316722000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,22 +451,22 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49328.15,
-    "price_change_percentage_24h": -1.0624859463046197,
+    "current_price": 49355.69,
+    "price_change_percentage_24h": -1.0072489439633836,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1574.35,
-    "price_change_percentage_24h": -0.8528412697033271,
+    "current_price": 1575.78,
+    "price_change_percentage_24h": -0.7627847784629227,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.1,
-    "price_change_percentage_24h": -2.0557855044518165,
+    "current_price": 60.11,
+    "price_change_percentage_24h": -2.039488630159715,
     "total_volume": null
    }
   ],
