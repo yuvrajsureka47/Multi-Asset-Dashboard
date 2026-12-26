@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:00:53.278Z",
+ "generated_at": "2026-12-26T08:15:50.138Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3557.737,
+   "price": 3557.74,
    "prev": 3583.72,
-   "change": -25.98299999999972,
-   "changePct": -0.7250287410846752,
-   "ts": 1798182019000,
+   "change": -25.980000000000018,
+   "changePct": -0.7249450291875487,
+   "ts": 1798182000000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49207.53,
+   "price": 49181.69,
    "prev": 49857.883,
-   "change": -650.3530000000028,
-   "changePct": -1.3044135869146365,
-   "ts": 1798272050000,
+   "change": -676.1929999999993,
+   "changePct": -1.3562408977533187,
+   "ts": 1798272946000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1566.9,
+   "price": 1567.42,
    "prev": 1587.8922,
-   "change": -20.99219999999991,
-   "changePct": -1.322016696095611,
-   "ts": 1798272049000,
+   "change": -20.47219999999993,
+   "changePct": -1.2892688810991029,
+   "ts": 1798272948000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 61.36146,
    "change": -1.4814599999999984,
    "changePct": -2.4143167388781137,
-   "ts": 1798272050000,
+   "ts": 1798272944000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49207.53,
-    "price_change_percentage_24h": -1.3044135869146365,
+    "current_price": 49181.69,
+    "price_change_percentage_24h": -1.3562408977533187,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1566.9,
-    "price_change_percentage_24h": -1.322016696095611,
+    "current_price": 1567.42,
+    "price_change_percentage_24h": -1.2892688810991029,
     "total_volume": null
    },
    {
@@ -472,16 +472,16 @@
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.31191439019621,
-    "eth": 10.697909322753773,
-    "usdt": 9.495100361211394,
-    "usdc": 3.87747375484521,
-    "bnb": 3.4143992452198324,
-    "xrp": 2.870126949074434,
-    "sol": 1.9967866910799166,
-    "trx": 1.520046816079761,
-    "hype": 0.9077672474735242,
-    "steth": 0.8396963468703287
+    "btc": 55.315465647774396,
+    "eth": 10.718299701765469,
+    "usdt": 9.483919665836348,
+    "usdc": 3.8731539334113196,
+    "bnb": 3.4142189170686112,
+    "xrp": 2.8665243600777437,
+    "sol": 1.9967634564349037,
+    "trx": 1.518557885953096,
+    "hype": 0.9065765076735162,
+    "steth": 0.8418238120297178
    }
   }
  },
