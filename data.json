@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:15:50.883Z",
+ "generated_at": "2026-12-26T22:30:52.266Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49248.19,
+   "price": 49044.75,
    "prev": 49857.883,
-   "change": -609.6929999999993,
-   "changePct": -1.2228617889772804,
-   "ts": 1798323345000,
+   "change": -813.1330000000016,
+   "changePct": -1.6309015767877701,
+   "ts": 1798324246000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1574.5,
+   "price": 1568.41,
    "prev": 1587.8922,
-   "change": -13.392200000000003,
-   "changePct": -0.8433947846081745,
-   "ts": 1798323345000,
+   "change": -19.48219999999992,
+   "changePct": -1.2269220794711329,
+   "ts": 1798324243000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.98,
+   "price": 59.76,
    "prev": 61.36146,
-   "change": -1.3814600000000041,
-   "changePct": -2.251347995957078,
-   "ts": 1798323345000,
+   "change": -1.601460000000003,
+   "changePct": -2.6098792303833758,
+   "ts": 1798324243000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49248.19,
-    "price_change_percentage_24h": -1.2228617889772804,
+    "current_price": 49044.75,
+    "price_change_percentage_24h": -1.6309015767877701,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1574.5,
-    "price_change_percentage_24h": -0.8433947846081745,
+    "current_price": 1568.41,
+    "price_change_percentage_24h": -1.2269220794711329,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.98,
-    "price_change_percentage_24h": -2.251347995957078,
+    "current_price": 59.76,
+    "price_change_percentage_24h": -2.6098792303833758,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.302637981431936,
-    "eth": 10.751166866262835,
-    "usdt": 9.475876890723784,
-    "usdc": 3.868729100824212,
-    "bnb": 3.4162408018942476,
-    "xrp": 2.8590012939377063,
-    "sol": 1.9968960481916938,
-    "trx": 1.5175113303430683,
-    "hype": 0.9100398230146547,
-    "steth": 0.8453378139281648
+    "btc": 55.288605747119426,
+    "eth": 10.747573095876218,
+    "usdt": 9.490260385929634,
+    "usdc": 3.8745023821503013,
+    "bnb": 3.4173826799420763,
+    "xrp": 2.8579095204673894,
+    "sol": 1.9959969783267404,
+    "trx": 1.519509518699241,
+    "hype": 0.9089049338839712,
+    "steth": 0.8434926753777096
    }
   }
  },
