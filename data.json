@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:45:53.046Z",
+ "generated_at": "2026-12-26T08:00:53.278Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49013.44,
+   "price": 49207.53,
    "prev": 49857.883,
-   "change": -844.4429999999993,
-   "changePct": -1.6937000714611152,
-   "ts": 1798271149000,
+   "change": -650.3530000000028,
+   "changePct": -1.3044135869146365,
+   "ts": 1798272050000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1560.2,
+   "price": 1566.9,
    "prev": 1587.8922,
-   "change": -27.692199999999957,
-   "changePct": -1.743959697012175,
-   "ts": 1798271149000,
+   "change": -20.99219999999991,
+   "changePct": -1.322016696095611,
+   "ts": 1798272049000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.74,
+   "price": 59.88,
    "prev": 61.36146,
-   "change": -1.621459999999999,
-   "changePct": -2.6424729789675783,
-   "ts": 1798271150000,
+   "change": -1.4814599999999984,
+   "changePct": -2.4143167388781137,
+   "ts": 1798272050000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49013.44,
-    "price_change_percentage_24h": -1.6937000714611152,
+    "current_price": 49207.53,
+    "price_change_percentage_24h": -1.3044135869146365,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1560.2,
-    "price_change_percentage_24h": -1.743959697012175,
+    "current_price": 1566.9,
+    "price_change_percentage_24h": -1.322016696095611,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.74,
-    "price_change_percentage_24h": -2.6424729789675783,
+    "current_price": 59.88,
+    "price_change_percentage_24h": -2.4143167388781137,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.26880443936248,
-    "eth": 10.697555282729132,
-    "usdt": 9.51482362462424,
-    "usdc": 3.8855777678945636,
-    "bnb": 3.414608505701824,
-    "xrp": 2.870953832583532,
-    "sol": 1.99824192086611,
-    "trx": 1.523152696597525,
-    "hype": 0.9064005679948315,
-    "steth": 0.8402773543847293
+    "btc": 55.31191439019621,
+    "eth": 10.697909322753773,
+    "usdt": 9.495100361211394,
+    "usdc": 3.87747375484521,
+    "bnb": 3.4143992452198324,
+    "xrp": 2.870126949074434,
+    "sol": 1.9967866910799166,
+    "trx": 1.520046816079761,
+    "hype": 0.9077672474735242,
+    "steth": 0.8396963468703287
    }
   }
  },
