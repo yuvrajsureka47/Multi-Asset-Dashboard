@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:45:50.925Z",
+ "generated_at": "2026-12-26T17:00:51.107Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49276.34,
+   "price": 49326.81,
    "prev": 49857.883,
-   "change": -581.5430000000051,
-   "changePct": -1.1664013090969088,
-   "ts": 1798303546000,
+   "change": -531.073000000004,
+   "changePct": -1.0651735854889866,
+   "ts": 1798304445000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1574.59,
+   "price": 1576.34,
    "prev": 1587.8922,
-   "change": -13.302200000000084,
-   "changePct": -0.8377268935510915,
-   "ts": 1798303544000,
+   "change": -11.552200000000084,
+   "changePct": -0.7275179007743777,
+   "ts": 1798304447000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.08,
+   "price": 60.12,
    "prev": 61.36146,
-   "change": -1.2814600000000027,
-   "changePct": -2.0883792530360306,
-   "ts": 1798303545000,
+   "change": -1.2414600000000036,
+   "changePct": -2.023191755867614,
+   "ts": 1798304448000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49276.34,
-    "price_change_percentage_24h": -1.1664013090969088,
+    "current_price": 49326.81,
+    "price_change_percentage_24h": -1.0651735854889866,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1574.59,
-    "price_change_percentage_24h": -0.8377268935510915,
+    "current_price": 1576.34,
+    "price_change_percentage_24h": -0.7275179007743777,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.08,
-    "price_change_percentage_24h": -2.0883792530360306,
+    "current_price": 60.12,
+    "price_change_percentage_24h": -2.023191755867614,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.329173521254745,
-    "eth": 10.747084696960767,
-    "usdt": 9.466968895672148,
-    "usdc": 3.864251828608732,
-    "bnb": 3.4152547740264794,
-    "xrp": 2.8585084125376383,
-    "sol": 1.9990139687923112,
-    "trx": 1.5174308868519697,
-    "hype": 0.917460617803494,
-    "steth": 0.8433745556674848
+    "btc": 55.32920008267881,
+    "eth": 10.747761339651378,
+    "usdt": 9.470810365089042,
+    "usdc": 3.866426179712791,
+    "bnb": 3.413104162118614,
+    "xrp": 2.856217829629247,
+    "sol": 1.9991597957422897,
+    "trx": 1.518009262069733,
+    "hype": 0.9176398137732343,
+    "steth": 0.8436652865572639
    }
   }
  },
@@ -554,18 +554,25 @@
  },
  "news": [
   {
+   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "description": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+   "pubDate": "Sat, 26 Dec 2026 16:55:20 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+  },
+  {
+   "title": "Boxing Day sales off to steady start, early data suggests",
+   "description": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+   "pubDate": "Sat, 26 Dec 2026 16:51:44 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Buffett's children remain in control at Berkshire... for now",
    "description": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
    "pubDate": "Sat, 26 Dec 2026 13:52:10 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
-  },
-  {
-   "title": "Boxing Day sales off to steady start, early data suggests",
-   "description": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-   "pubDate": "Sat, 26 Dec 2026 13:45:48 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
