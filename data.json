@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:45:48.296Z",
+ "generated_at": "2026-12-26T12:00:53.719Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49219.06,
+   "price": 49226.71,
    "prev": 49857.883,
-   "change": -638.823000000004,
-   "changePct": -1.281287855723846,
-   "ts": 1798285542000,
+   "change": -631.1730000000025,
+   "changePct": -1.2659442439623891,
+   "ts": 1798286450000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1571.28,
+   "price": 1572.06,
    "prev": 1587.8922,
-   "change": -16.61220000000003,
-   "changePct": -1.0461793313173293,
-   "ts": 1798285541000,
+   "change": -15.832200000000057,
+   "changePct": -0.9970576088225671,
+   "ts": 1798286449000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.91,
+   "price": 59.95,
    "prev": 61.36146,
-   "change": -1.4514600000000044,
-   "changePct": -2.36542611600181,
-   "ts": 1798285541000,
+   "change": -1.4114599999999982,
+   "changePct": -2.300238618833382,
+   "ts": 1798286443000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49219.06,
-    "price_change_percentage_24h": -1.281287855723846,
+    "current_price": 49226.71,
+    "price_change_percentage_24h": -1.2659442439623891,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1571.28,
-    "price_change_percentage_24h": -1.0461793313173293,
+    "current_price": 1572.06,
+    "price_change_percentage_24h": -0.9970576088225671,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.91,
-    "price_change_percentage_24h": -2.36542611600181,
+    "current_price": 59.95,
+    "price_change_percentage_24h": -2.300238618833382,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.30509107281356,
-    "eth": 10.735724043133898,
-    "usdt": 9.481280045038643,
-    "usdc": 3.871856044536061,
-    "bnb": 3.4173941253919544,
-    "xrp": 2.8614027233298756,
-    "sol": 1.996683862003982,
-    "trx": 1.5182376167429394,
-    "hype": 0.9089635525923302,
-    "steth": 0.8433545869630015
+    "btc": 55.316835068166434,
+    "eth": 10.7361613065445,
+    "usdt": 9.475937701125357,
+    "usdc": 3.869675301948894,
+    "bnb": 3.4164654777409877,
+    "xrp": 2.8597523469483352,
+    "sol": 1.9976114563627367,
+    "trx": 1.517188354293954,
+    "hype": 0.9084552080464744,
+    "steth": 0.8435806459056502
    }
   }
  },
@@ -552,13 +552,5 @@
   "leading_pct": 47,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
- "news": [
-  {
-   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "description": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-   "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
-  }
- ]
+ "news": []
 }
