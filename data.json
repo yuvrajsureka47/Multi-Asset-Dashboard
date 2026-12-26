@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:45:51.911Z",
+ "generated_at": "2026-12-26T16:00:51.734Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49301.96,
+   "price": 49332.65,
    "prev": 49857.883,
-   "change": -555.9230000000025,
-   "changePct": -1.1150152524526613,
-   "ts": 1798299945000,
+   "change": -525.2330000000002,
+   "changePct": -1.053460292327294,
+   "ts": 1798300848000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1572.45,
+   "price": 1573.9,
    "prev": 1587.8922,
-   "change": -15.442199999999957,
-   "changePct": -0.972496747575179,
-   "ts": 1798299948000,
+   "change": -13.992199999999912,
+   "changePct": -0.8811807249887563,
+   "ts": 1798300843000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.95,
+   "price": 60,
    "prev": 61.36146,
-   "change": -1.4114599999999982,
-   "changePct": -2.300238618833382,
-   "ts": 1798299947000,
+   "change": -1.361460000000001,
+   "changePct": -2.218754247372864,
+   "ts": 1798300845000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49301.96,
-    "price_change_percentage_24h": -1.1150152524526613,
+    "current_price": 49332.65,
+    "price_change_percentage_24h": -1.053460292327294,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1572.45,
-    "price_change_percentage_24h": -0.972496747575179,
+    "current_price": 1573.9,
+    "price_change_percentage_24h": -0.8811807249887563,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.95,
-    "price_change_percentage_24h": -2.300238618833382,
+    "current_price": 60,
+    "price_change_percentage_24h": -2.218754247372864,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.35444558223037,
-    "eth": 10.73189272263139,
-    "usdt": 9.467005902926926,
-    "usdc": 3.865047432700106,
-    "bnb": 3.4168960557970243,
-    "xrp": 2.8603233833823727,
-    "sol": 1.9949374588904099,
-    "trx": 1.51688552428558,
-    "hype": 0.9153893381282419,
-    "steth": 0.8429770442289369
+    "btc": 55.343840076640596,
+    "eth": 10.735366065462047,
+    "usdt": 9.465867721290383,
+    "usdc": 3.86451866714023,
+    "bnb": 3.417315234530975,
+    "xrp": 2.861839611012278,
+    "sol": 1.9965501694521997,
+    "trx": 1.5167170419641076,
+    "hype": 0.9158508537724852,
+    "steth": 0.8430696333603525
    }
   }
  },
@@ -566,13 +566,6 @@
    "pubDate": "Sat, 26 Dec 2026 13:45:48 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "pubDate": "Sat, 26 Dec 2026 09:50:53 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
