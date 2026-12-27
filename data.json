@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:41:42.619Z",
+ "generated_at": "2026-12-27T16:45:52.442Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49837.78,
+   "price": 49882.86,
    "prev": 49297.465,
-   "change": 540.3150000000023,
-   "changePct": 1.0960299885602685,
-   "ts": 1798389697000,
+   "change": 585.3950000000041,
+   "changePct": 1.1874748529158734,
+   "ts": 1798389946000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1594.03,
+   "price": 1594.58,
    "prev": 1578.0779,
-   "change": 15.952099999999973,
-   "changePct": 1.0108563081708433,
-   "ts": 1798389696000,
+   "change": 16.502099999999928,
+   "changePct": 1.0457088335119533,
+   "ts": 1798389950000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.53,
+   "price": 60.58,
    "prev": 59.9265,
-   "change": 0.6035000000000039,
-   "changePct": 1.0070669903965757,
-   "ts": 1798389694000,
+   "change": 0.6535000000000011,
+   "changePct": 1.0905025322686976,
+   "ts": 1798389948000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,22 +451,22 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49837.78,
-    "price_change_percentage_24h": 1.0960299885602685,
+    "current_price": 49882.86,
+    "price_change_percentage_24h": 1.1874748529158734,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1594.03,
-    "price_change_percentage_24h": 1.0108563081708433,
+    "current_price": 1594.58,
+    "price_change_percentage_24h": 1.0457088335119533,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.53,
-    "price_change_percentage_24h": 1.0070669903965757,
+    "current_price": 60.58,
+    "price_change_percentage_24h": 1.0905025322686976,
     "total_volume": null
    }
   ],
@@ -531,7 +531,7 @@
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 38,
+    "pct": 37,
     "inputs": 2
    },
    {
