@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:00:14.544Z",
+ "generated_at": "2026-12-27T21:00:51.310Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49722,
+   "price": 49755.78,
    "prev": 49297.465,
-   "change": 424.5350000000035,
-   "changePct": 0.8611700419078416,
-   "ts": 1798405203000,
+   "change": 458.3150000000023,
+   "changePct": 0.929692835118403,
+   "ts": 1798405244000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1588.42,
+   "price": 1590.17,
    "prev": 1578.0779,
-   "change": 10.342100000000073,
-   "changePct": 0.6553605496914996,
-   "ts": 1798405203000,
+   "change": 12.092100000000073,
+   "changePct": 0.7662549485041311,
+   "ts": 1798405247000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.4,
+   "price": 60.46,
    "prev": 59.9265,
-   "change": 0.47350000000000136,
-   "changePct": 0.790134581529042,
-   "ts": 1798405202000,
+   "change": 0.5335000000000036,
+   "changePct": 0.8902572317755979,
+   "ts": 1798405247000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,22 +451,22 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49722,
-    "price_change_percentage_24h": 0.8611700419078416,
+    "current_price": 49755.78,
+    "price_change_percentage_24h": 0.929692835118403,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1588.42,
-    "price_change_percentage_24h": 0.6553605496914996,
+    "current_price": 1590.17,
+    "price_change_percentage_24h": 0.7662549485041311,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.4,
-    "price_change_percentage_24h": 0.790134581529042,
+    "current_price": 60.46,
+    "price_change_percentage_24h": 0.8902572317755979,
     "total_volume": null
    }
   ],
