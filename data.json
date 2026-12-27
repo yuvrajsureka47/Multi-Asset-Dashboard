@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:00:52.087Z",
+ "generated_at": "2026-12-27T19:15:53.251Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50158.44,
+   "price": 50122.16,
    "prev": 49297.465,
-   "change": 860.9750000000058,
-   "changePct": 1.7464893985928198,
-   "ts": 1798398045000,
+   "change": 824.695000000007,
+   "changePct": 1.6728953507041529,
+   "ts": 1798398949000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1606.48,
+   "price": 1607.11,
    "prev": 1578.0779,
-   "change": 28.40210000000002,
-   "changePct": 1.7997907454378532,
-   "ts": 1798398047000,
+   "change": 29.0320999999999,
+   "changePct": 1.839712729010393,
+   "ts": 1798398949000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.07,
+   "price": 61.08,
    "prev": 59.9265,
-   "change": 1.143500000000003,
-   "changePct": 1.9081708426155426,
-   "ts": 1798398047000,
+   "change": 1.153500000000001,
+   "changePct": 1.9248579509899646,
+   "ts": 1798398946000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50158.44,
-    "price_change_percentage_24h": 1.7464893985928198,
+    "current_price": 50122.16,
+    "price_change_percentage_24h": 1.6728953507041529,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1606.48,
-    "price_change_percentage_24h": 1.7997907454378532,
+    "current_price": 1607.11,
+    "price_change_percentage_24h": 1.839712729010393,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.07,
-    "price_change_percentage_24h": 1.9081708426155426,
+    "current_price": 61.08,
+    "price_change_percentage_24h": 1.9248579509899646,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.537453705973064,
-    "eth": 10.81634974547728,
-    "usdt": 9.343502054601858,
-    "usdc": 3.8140274358783555,
-    "bnb": 3.411897931919261,
-    "xrp": 2.825268204256627,
-    "sol": 2.0045530338653075,
-    "trx": 1.4992865616076185,
-    "hype": 0.9069547157398916,
-    "steth": 0.8497026722015726
+    "btc": 55.527793181285205,
+    "eth": 10.82600019518984,
+    "usdt": 9.33986013595771,
+    "usdc": 3.812493013930555,
+    "bnb": 3.409893167866255,
+    "xrp": 2.826173212692722,
+    "sol": 2.007270824776133,
+    "trx": 1.4990410546522348,
+    "hype": 0.9077314233151884,
+    "steth": 0.8504875895694122
    }
   }
  },
@@ -554,11 +554,11 @@
  },
  "news": [
   {
-   "title": "Historic Paris BHV department store closes after 170 years",
-   "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-   "pubDate": "Sun, 27 Dec 2026 16:09:39 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+   "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+   "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
   },
   {
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -568,11 +568,11 @@
    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-   "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-   "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "pubDate": "Sun, 27 Dec 2026 16:09:39 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
