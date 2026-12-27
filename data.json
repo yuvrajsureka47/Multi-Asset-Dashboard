@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:15:50.494Z",
+ "generated_at": "2026-12-27T18:31:06.837Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -203,10 +203,10 @@
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.064,
+   "price": 106.124,
    "prev": 106.064,
-   "change": 0,
-   "changePct": 0,
+   "change": 0.060000000000002274,
+   "changePct": 0.05656961834364373,
    "ts": 1798153474000,
    "currency": "USD",
    "exchange": "NYB"
@@ -257,19 +257,19 @@
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 87.94,
+   "price": 88.22,
    "prev": 88.22,
-   "change": -0.28000000000000114,
-   "changePct": -0.31738834731353566,
+   "change": 0,
+   "changePct": 0,
    "ts": 1798137817000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 3.126,
+   "price": 3.125,
    "prev": 3.125,
-   "change": 0.0009999999999998899,
-   "changePct": 0.031999999999996476,
+   "change": 0,
+   "changePct": 0,
    "ts": 1798137899000,
    "currency": "USD",
    "exchange": "NYM"
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50197.52,
+   "price": 50074.1,
    "prev": 49297.465,
-   "change": 900.0550000000003,
-   "changePct": 1.8257632517209563,
-   "ts": 1798395344000,
+   "change": 776.635000000002,
+   "changePct": 1.5754055507722398,
+   "ts": 1798396263000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1608.22,
+   "price": 1603.89,
    "prev": 1578.0779,
-   "change": 30.142100000000028,
-   "changePct": 1.9100514619715558,
-   "ts": 1798395347000,
+   "change": 25.8121000000001,
+   "changePct": 1.6356670351951639,
+   "ts": 1798396258000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.14,
+   "price": 60.97,
    "prev": 59.9265,
-   "change": 1.2135000000000034,
-   "changePct": 2.0249806012365204,
-   "ts": 1798395347000,
+   "change": 1.0435000000000016,
+   "changePct": 1.7412997588712869,
+   "ts": 1798396259000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50197.52,
-    "price_change_percentage_24h": 1.8257632517209563,
+    "current_price": 50074.1,
+    "price_change_percentage_24h": 1.5754055507722398,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1608.22,
-    "price_change_percentage_24h": 1.9100514619715558,
+    "current_price": 1603.89,
+    "price_change_percentage_24h": 1.6356670351951639,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.14,
-    "price_change_percentage_24h": 2.0249806012365204,
+    "current_price": 60.97,
+    "price_change_percentage_24h": 1.7412997588712869,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.518017964566525,
-    "eth": 10.818061019049779,
-    "usdt": 9.348070426848578,
-    "usdc": 3.8168982308084276,
-    "bnb": 3.4093461231322384,
-    "xrp": 2.8303775894241694,
-    "sol": 2.0026647306703893,
-    "trx": 1.5010300863547508,
-    "hype": 0.906993774661448,
-    "steth": 0.8498008468092986
+    "btc": 55.53977899491167,
+    "eth": 10.81038370799031,
+    "usdt": 9.338998456024921,
+    "usdc": 3.8132819224159245,
+    "bnb": 3.4109295031251254,
+    "xrp": 2.8276702132687452,
+    "sol": 2.004368410890677,
+    "trx": 1.4989438523088232,
+    "hype": 0.9046291290229618,
+    "steth": 0.849825717561287
    }
   }
  },
@@ -561,18 +561,18 @@
    "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-   "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-   "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
-  },
-  {
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
    "pubDate": "Sun, 27 Dec 2026 14:00:47 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+   "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+   "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
   }
  ]
 }
