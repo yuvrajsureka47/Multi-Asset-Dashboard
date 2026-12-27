@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:30:55.507Z",
+ "generated_at": "2026-12-27T08:46:03.584Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49679.97,
+   "price": 49724.92,
    "prev": 49297.465,
-   "change": 382.50500000000466,
-   "changePct": 0.7759121082595316,
-   "ts": 1798360248000,
+   "change": 427.45500000000175,
+   "changePct": 0.8670932673718654,
+   "ts": 1798361158000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1595.33,
+   "price": 1595.35,
    "prev": 1578.0779,
-   "change": 17.252099999999928,
-   "changePct": 1.0932350044316526,
-   "ts": 1798360248000,
+   "change": 17.27209999999991,
+   "changePct": 1.09450236898951,
+   "ts": 1798361157000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 59.9265,
    "change": 0.5235000000000056,
    "changePct": 0.8735701234011758,
-   "ts": 1798360251000,
+   "ts": 1798361158000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49679.97,
-    "price_change_percentage_24h": 0.7759121082595316,
+    "current_price": 49724.92,
+    "price_change_percentage_24h": 0.8670932673718654,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1595.33,
-    "price_change_percentage_24h": 1.0932350044316526,
+    "current_price": 1595.35,
+    "price_change_percentage_24h": 1.09450236898951,
     "total_volume": null
    },
    {
@@ -472,16 +472,16 @@
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.4035359653526,
-    "eth": 10.8076589951086,
-    "usdt": 9.400507740006702,
-    "usdc": 3.837939440047227,
-    "bnb": 3.4262508732862496,
-    "xrp": 2.8509903352337695,
-    "sol": 1.9976217589651328,
-    "trx": 1.5082524216815318,
-    "hype": 0.9014978805980005,
-    "steth": 0.8494979182991749
+    "btc": 55.38948742985386,
+    "eth": 10.81178820079289,
+    "usdt": 9.404938165594531,
+    "usdc": 3.83988211066408,
+    "bnb": 3.423436776151969,
+    "xrp": 2.850146105353011,
+    "sol": 1.9976246655787104,
+    "trx": 1.5092394233991266,
+    "hype": 0.9004188093103068,
+    "steth": 0.8495576631894992
    }
   }
  },
