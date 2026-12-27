@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:45:52.442Z",
+ "generated_at": "2026-12-27T17:00:51.653Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -15,9 +15,9 @@
   },
   "^NDX": {
    "price": 28003.512,
-   "prev": 27865.043,
-   "change": 138.46899999999732,
-   "changePct": 0.4969272791001877,
+   "prev": 27865,
+   "change": 138.5119999999988,
+   "changePct": 0.49708236138524603,
    "ts": 1798139759000,
    "currency": "USD",
    "exchange": "NIM"
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49882.86,
+   "price": 49860.16,
    "prev": 49297.465,
-   "change": 585.3950000000041,
-   "changePct": 1.1874748529158734,
-   "ts": 1798389946000,
+   "change": 562.695000000007,
+   "changePct": 1.1414278604386798,
+   "ts": 1798390847000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1594.58,
+   "price": 1593.82,
    "prev": 1578.0779,
-   "change": 16.502099999999928,
-   "changePct": 1.0457088335119533,
-   "ts": 1798389950000,
+   "change": 15.742099999999937,
+   "changePct": 0.9975489803133253,
+   "ts": 1798390848000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.58,
+   "price": 60.59,
    "prev": 59.9265,
-   "change": 0.6535000000000011,
-   "changePct": 1.0905025322686976,
-   "ts": 1798389948000,
+   "change": 0.6635000000000062,
+   "changePct": 1.1071896406431314,
+   "ts": 1798390849000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49882.86,
-    "price_change_percentage_24h": 1.1874748529158734,
+    "current_price": 49860.16,
+    "price_change_percentage_24h": 1.1414278604386798,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1594.58,
-    "price_change_percentage_24h": 1.0457088335119533,
+    "current_price": 1593.82,
+    "price_change_percentage_24h": 0.9975489803133253,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.58,
-    "price_change_percentage_24h": 1.0905025322686976,
+    "current_price": 60.59,
+    "price_change_percentage_24h": 1.1071896406431314,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.50062068924967,
-    "eth": 10.788359345066338,
-    "usdt": 9.392462511660431,
-    "usdc": 3.8355607644183625,
-    "bnb": 3.413852680462056,
-    "xrp": 2.826879877589282,
-    "sol": 1.998277309927915,
-    "trx": 1.509239954062647,
-    "hype": 0.902085412929374,
-    "steth": 0.8466357200384415
+    "btc": 55.5120229841506,
+    "eth": 10.785687429284028,
+    "usdt": 9.388235962357316,
+    "usdc": 3.833608484633654,
+    "bnb": 3.41632025672739,
+    "xrp": 2.8273307605689855,
+    "sol": 1.9981671602273858,
+    "trx": 1.5089338137908395,
+    "hype": 0.9031403086765852,
+    "steth": 0.8464146902991517
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "pubDate": "Sun, 27 Dec 2026 14:00:47 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
    "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+  },
+  {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "pubDate": "Sun, 27 Dec 2026 14:00:47 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
