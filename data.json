@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:45:53.878Z",
+ "generated_at": "2026-12-27T23:00:49.612Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -176,29 +176,29 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0696,
+   "price": 1.0701,
    "prev": 1.07,
-   "change": -0.00039999999999995595,
-   "changePct": -0.03738317757008933,
-   "ts": 1798411541000,
+   "change": 0.00009999999999998899,
+   "changePct": 0.009345794392522333,
+   "ts": 1798412442000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2805,
+   "price": 1.2794,
    "prev": 1.28,
-   "change": 0.0004999999999999449,
-   "changePct": 0.0390624999999957,
-   "ts": 1798411541000,
+   "change": -0.0005999999999999339,
+   "changePct": -0.04687499999999484,
+   "ts": 1798412442000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 161.837,
+   "price": 161.883,
    "prev": 161.954,
-   "change": -0.11700000000001864,
-   "changePct": -0.07224273559159924,
-   "ts": 1798411547000,
+   "change": -0.07099999999999795,
+   "changePct": -0.04383960877779984,
+   "ts": 1798412440000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49385.49,
+   "price": 49555.1,
    "prev": 49297.465,
-   "change": 88.02500000000146,
-   "changePct": 0.17855887721610322,
-   "ts": 1798411549000,
+   "change": 257.63500000000204,
+   "changePct": 0.5226130795975048,
+   "ts": 1798412443000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1578.34,
+   "price": 1585.81,
    "prev": 1578.0779,
-   "change": 0.2620999999999185,
-   "changePct": 0.016608812530732386,
-   "ts": 1798411548000,
+   "change": 7.732099999999946,
+   "changePct": 0.4899694748909383,
+   "ts": 1798412445000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.84,
+   "price": 60.15,
    "prev": 59.9265,
-   "change": -0.0864999999999938,
-   "changePct": -0.14434348743876882,
-   "ts": 1798411548000,
+   "change": 0.22350000000000136,
+   "changePct": 0.37295687216840856,
+   "ts": 1798412441000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49385.49,
-    "price_change_percentage_24h": 0.17855887721610322,
+    "current_price": 49555.1,
+    "price_change_percentage_24h": 0.5226130795975048,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1578.34,
-    "price_change_percentage_24h": 0.016608812530732386,
+    "current_price": 1585.81,
+    "price_change_percentage_24h": 0.4899694748909383,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.84,
-    "price_change_percentage_24h": -0.14434348743876882,
+    "current_price": 60.15,
+    "price_change_percentage_24h": 0.37295687216840856,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.422280761181995,
-    "eth": 10.766665797081123,
-    "usdt": 9.455293045736076,
-    "usdc": 3.8612382405604695,
-    "bnb": 3.408593063299147,
-    "xrp": 2.822418767975257,
-    "sol": 1.9933643711790103,
-    "trx": 1.5158696966651188,
-    "hype": 0.9087055298158054,
-    "steth": 0.8467841969447363
+    "btc": 55.42063545695154,
+    "eth": 10.786364464632427,
+    "usdt": 9.445966887952032,
+    "usdc": 3.8572495233250557,
+    "bnb": 3.4086861920913454,
+    "xrp": 2.8235851247170163,
+    "sol": 1.9928668200235806,
+    "trx": 1.5147419988076618,
+    "hype": 0.9086245073723128,
+    "steth": 0.8464908037993655
    }
   }
  },
@@ -554,16 +554,23 @@
  },
  "news": [
   {
+   "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "description": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+   "pubDate": "Sun, 27 Dec 2026 22:45:36 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+  },
+  {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-   "pubDate": "Sun, 27 Dec 2026 22:34:25 GMT",
+   "pubDate": "Sun, 27 Dec 2026 22:57:46 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Trump says he will let export-control bill become law without his signature",
    "description": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-   "pubDate": "Sun, 27 Dec 2026 22:40:57 GMT",
+   "pubDate": "Sun, 27 Dec 2026 22:58:31 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
   },
