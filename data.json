@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:15:52.808Z",
+ "generated_at": "2026-12-27T21:30:53.284Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49831.57,
+   "price": 49653.93,
    "prev": 49297.465,
-   "change": 534.1050000000032,
-   "changePct": 1.0834329919398558,
-   "ts": 1798406148000,
+   "change": 356.4650000000038,
+   "changePct": 0.7230899195323812,
+   "ts": 1798407046000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1591.59,
+   "price": 1587.63,
    "prev": 1578.0779,
-   "change": 13.512099999999919,
-   "changePct": 0.8562378321120852,
-   "ts": 1798406147000,
+   "change": 9.55210000000011,
+   "changePct": 0.6052996496560854,
+   "ts": 1798407049000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.52,
+   "price": 60.44,
    "prev": 59.9265,
-   "change": 0.5935000000000059,
-   "changePct": 0.9903798820221537,
-   "ts": 1798406149000,
+   "change": 0.5135000000000005,
+   "changePct": 0.8568830150267419,
+   "ts": 1798407049000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49831.57,
-    "price_change_percentage_24h": 1.0834329919398558,
+    "current_price": 49653.93,
+    "price_change_percentage_24h": 0.7230899195323812,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1591.59,
-    "price_change_percentage_24h": 0.8562378321120852,
+    "current_price": 1587.63,
+    "price_change_percentage_24h": 0.6052996496560854,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.52,
-    "price_change_percentage_24h": 0.9903798820221537,
+    "current_price": 60.44,
+    "price_change_percentage_24h": 0.8568830150267419,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.477372436251684,
-    "eth": 10.770634397343208,
-    "usdt": 9.415053750211525,
-    "usdc": 3.8430234415525137,
-    "bnb": 3.4074346283507944,
-    "xrp": 2.8238530092912018,
-    "sol": 1.9976096302654351,
-    "trx": 1.5103842215492982,
-    "hype": 0.9111906025159214,
-    "steth": 0.8470309265214968
+    "btc": 55.42666088851502,
+    "eth": 10.772679483345502,
+    "usdt": 9.435882777994191,
+    "usdc": 3.8513991193282853,
+    "bnb": 3.412942069451403,
+    "xrp": 2.825355628548307,
+    "sol": 1.9976673103565414,
+    "trx": 1.514352295518495,
+    "hype": 0.9114163271988466,
+    "steth": 0.8465762169847268
    }
   }
  },
