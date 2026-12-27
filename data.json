@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:15:53.251Z",
+ "generated_at": "2026-12-27T19:30:51.358Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50122.16,
+   "price": 50160.47,
    "prev": 49297.465,
-   "change": 824.695000000007,
-   "changePct": 1.6728953507041529,
-   "ts": 1798398949000,
+   "change": 863.0050000000047,
+   "changePct": 1.7506072573914393,
+   "ts": 1798399848000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1607.11,
+   "price": 1608,
    "prev": 1578.0779,
-   "change": 29.0320999999999,
-   "changePct": 1.839712729010393,
-   "ts": 1798398949000,
+   "change": 29.9221,
+   "changePct": 1.896110451835109,
+   "ts": 1798399846000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.08,
+   "price": 61.18,
    "prev": 59.9265,
-   "change": 1.153500000000001,
-   "changePct": 1.9248579509899646,
-   "ts": 1798398946000,
+   "change": 1.2535000000000025,
+   "changePct": 2.0917290347342203,
+   "ts": 1798399843000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50122.16,
-    "price_change_percentage_24h": 1.6728953507041529,
+    "current_price": 50160.47,
+    "price_change_percentage_24h": 1.7506072573914393,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1607.11,
-    "price_change_percentage_24h": 1.839712729010393,
+    "current_price": 1608,
+    "price_change_percentage_24h": 1.896110451835109,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.08,
-    "price_change_percentage_24h": 1.9248579509899646,
+    "current_price": 61.18,
+    "price_change_percentage_24h": 2.0917290347342203,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.527793181285205,
-    "eth": 10.82600019518984,
-    "usdt": 9.33986013595771,
-    "usdc": 3.812493013930555,
-    "bnb": 3.409893167866255,
-    "xrp": 2.826173212692722,
-    "sol": 2.007270824776133,
-    "trx": 1.4990410546522348,
-    "hype": 0.9077314233151884,
-    "steth": 0.8504875895694122
+    "btc": 55.54550543084993,
+    "eth": 10.820990194208678,
+    "usdt": 9.333656600090084,
+    "usdc": 3.8097710427561173,
+    "bnb": 3.4105892146663686,
+    "xrp": 2.828021479132918,
+    "sol": 2.0082564469038595,
+    "trx": 1.497301958642949,
+    "hype": 0.9118911969839903,
+    "steth": 0.8498871275745324
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "pubDate": "Sun, 27 Dec 2026 19:16:26 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "description": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
    "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
-  },
-  {
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "pubDate": "Sun, 27 Dec 2026 14:00:47 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Historic Paris BHV department store closes after 170 years",
