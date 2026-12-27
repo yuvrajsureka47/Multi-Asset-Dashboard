@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:45:51.869Z",
+ "generated_at": "2026-12-27T12:00:49.600Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 84.15999999999985,
    "changePct": 1.36334992702125,
    "ts": 1798131600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49815.85,
+   "price": 49982.1,
    "prev": 49297.465,
-   "change": 518.385000000002,
-   "changePct": 1.0515449425239252,
-   "ts": 1798371946000,
+   "change": 684.635000000002,
+   "changePct": 1.3887833786179515,
+   "ts": 1798372844000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1592.32,
+   "price": 1597.06,
    "prev": 1578.0779,
-   "change": 14.242099999999937,
-   "changePct": 0.9024966384739269,
-   "ts": 1798371938000,
+   "change": 18.982099999999946,
+   "changePct": 1.2028620386864264,
+   "ts": 1798372842000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.33,
+   "price": 60.54,
    "prev": 59.9265,
-   "change": 0.4035000000000011,
-   "changePct": 0.6733248229080643,
-   "ts": 1798371939000,
+   "change": 0.6135000000000019,
+   "changePct": 1.0237540987709979,
+   "ts": 1798372843000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49815.85,
-    "price_change_percentage_24h": 1.0515449425239252,
+    "current_price": 49982.1,
+    "price_change_percentage_24h": 1.3887833786179515,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1592.32,
-    "price_change_percentage_24h": 0.9024966384739269,
+    "current_price": 1597.06,
+    "price_change_percentage_24h": 1.2028620386864264,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.33,
-    "price_change_percentage_24h": 0.6733248229080643,
+    "current_price": 60.54,
+    "price_change_percentage_24h": 1.0237540987709979,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.45850399625534,
-    "eth": 10.778005022925838,
-    "usdt": 9.409991125808332,
-    "usdc": 3.8415073059290976,
-    "bnb": 3.4148459845000403,
-    "xrp": 2.841247237315483,
-    "sol": 1.9904940151713284,
-    "trx": 1.5139106823831743,
-    "hype": 0.8985023975435569,
-    "steth": 0.8470596056281946
+    "btc": 55.54044066466318,
+    "eth": 10.784429992012267,
+    "usdt": 9.366275857022755,
+    "usdc": 3.823410887280781,
+    "bnb": 3.4132099270276854,
+    "xrp": 2.8435524333778655,
+    "sol": 1.9940761568644303,
+    "trx": 1.506408456922646,
+    "hype": 0.898099272144704,
+    "steth": 0.8468324235624936
    }
   }
  },
@@ -552,13 +552,5 @@
   "leading_pct": 47,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
- "news": [
-  {
-   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-   "description": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-   "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
-  }
- ]
+ "news": []
 }
