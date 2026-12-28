@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:45:52.955Z",
+ "generated_at": "2026-12-28T13:00:51.375Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -41,12 +41,12 @@
    "exchange": "WCB"
   },
   "^STOXX50E": {
-   "price": 6256.41,
+   "price": 6255.15,
    "prev": 6257.19,
-   "change": -0.7799999999997453,
-   "changePct": -0.012465659505301029,
-   "ts": 1798461045000,
-   "currency": "EUR",
+   "change": -2.0399999999999636,
+   "changePct": -0.032602494090797365,
+   "ts": 1798461945000,
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -59,11 +59,11 @@
    "exchange": "FGI"
   },
   "^GDAXI": {
-   "price": 26354.28,
+   "price": 26348,
    "prev": 26305.62,
-   "change": 48.659999999999854,
-   "changePct": 0.1849794834715922,
-   "ts": 1798461049000,
+   "change": 42.38000000000102,
+   "changePct": 0.16110625790230765,
+   "ts": 1798461946000,
    "currency": "EUR",
    "exchange": "GER"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0675,
+   "price": 1.068,
    "prev": 1.0704,
-   "change": -0.0029000000000001247,
-   "changePct": -0.27092675635277697,
-   "ts": 1798461944000,
+   "change": -0.0023999999999999577,
+   "changePct": -0.22421524663676734,
+   "ts": 1798462844000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2772,
+   "price": 1.2778,
    "prev": 1.2796,
-   "change": -0.0024000000000001798,
-   "changePct": -0.18755861206628474,
-   "ts": 1798461944000,
+   "change": -0.0018000000000000238,
+   "changePct": -0.1406689590497049,
+   "ts": 1798462844000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.711,
+   "price": 162.62,
    "prev": 161.8,
-   "change": 0.9110000000000014,
-   "changePct": 0.5630407911001245,
-   "ts": 1798461950000,
+   "change": 0.8199999999999932,
+   "changePct": 0.506798516687264,
+   "ts": 1798462847000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.424,
+   "price": 106.388,
    "prev": 106.064,
-   "change": 0.36000000000001364,
-   "changePct": 0.33941771006186233,
-   "ts": 1798461347000,
+   "change": 0.3240000000000123,
+   "changePct": 0.3054759390556761,
+   "ts": 1798462246000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -221,56 +221,56 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3607.1,
+   "price": 3605.6,
    "prev": 3646.7,
-   "change": -39.59999999999991,
-   "changePct": -1.085913291468997,
-   "ts": 1798461347000,
+   "change": -41.09999999999991,
+   "changePct": -1.1270463706913074,
+   "ts": 1798462242000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 41.82,
+   "price": 41.865,
    "prev": 42.753,
-   "change": -0.9329999999999998,
-   "changePct": -2.1823029962809626,
-   "ts": 1798461338000,
+   "change": -0.8879999999999981,
+   "changePct": -2.077047224756153,
+   "ts": 1798462243000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.469,
+   "price": 5.475,
    "prev": 5.5135,
-   "change": -0.04449999999999932,
-   "changePct": -0.807109821347589,
-   "ts": 1798461338000,
+   "change": -0.03849999999999998,
+   "changePct": -0.6982860252108458,
+   "ts": 1798462242000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 80.88,
+   "price": 80.98,
    "prev": 80.93,
-   "change": -0.05000000000001137,
-   "changePct": -0.061781786729286255,
-   "ts": 1798461343000,
+   "change": 0.04999999999999716,
+   "changePct": 0.061781786729268685,
+   "ts": 1798462244000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 88.32,
+   "price": 88.43,
    "prev": 88.22,
-   "change": 0.09999999999999432,
-   "changePct": 0.11335298118339869,
-   "ts": 1798461256000,
+   "change": 0.21000000000000796,
+   "changePct": 0.23804126048515978,
+   "ts": 1798462236000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.906,
+   "price": 2.9,
    "prev": 3.125,
-   "change": -0.21899999999999986,
-   "changePct": -7.0079999999999965,
-   "ts": 1798461347000,
+   "change": -0.2250000000000001,
+   "changePct": -7.200000000000002,
+   "ts": 1798462246000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48286.78,
+   "price": 48277.57,
    "prev": 49241.266,
-   "change": -954.4860000000044,
-   "changePct": -1.938386393233684,
-   "ts": 1798461951000,
+   "change": -963.6960000000036,
+   "changePct": -1.9570902177860405,
+   "ts": 1798462844000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1533.17,
+   "price": 1533.74,
    "prev": 1577.6466,
-   "change": -44.47659999999996,
-   "changePct": -2.8191738251139364,
-   "ts": 1798461946000,
+   "change": -43.906600000000026,
+   "changePct": -2.783044060691414,
+   "ts": 1798462849000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 59.747044,
    "change": -0.9770439999999994,
    "changePct": -1.6353009866061312,
-   "ts": 1798461950000,
+   "ts": 1798462847000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48286.78,
-    "price_change_percentage_24h": -1.938386393233684,
+    "current_price": 48277.57,
+    "price_change_percentage_24h": -1.9570902177860405,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1533.17,
-    "price_change_percentage_24h": -2.8191738251139364,
+    "current_price": 1533.74,
+    "price_change_percentage_24h": -2.783044060691414,
     "total_volume": null
    },
    {
@@ -472,16 +472,16 @@
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.2545251629134,
-    "eth": 10.673043784562408,
-    "usdt": 9.652022618146598,
-    "usdc": 3.9366264672727214,
-    "bnb": 3.408282810389159,
-    "xrp": 2.773984915962083,
-    "sol": 1.9934222991471808,
-    "trx": 1.5336349262927227,
-    "hype": 0.9130557889762692,
-    "steth": 0.8380363586013666
+    "btc": 55.2500376931332,
+    "eth": 10.67067038950746,
+    "usdt": 9.655778698606413,
+    "usdc": 3.9379909065914043,
+    "bnb": 3.409641809548633,
+    "xrp": 2.774248134593462,
+    "sol": 1.9937054879484697,
+    "trx": 1.5331862008946917,
+    "hype": 0.9146977231303745,
+    "steth": 0.8377468770070781
    }
   }
  },
@@ -501,8 +501,8 @@
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 89,
-    "detail": "VIX 17.2 vs 21.3 50-day average"
+    "score": 88,
+    "detail": "VIX 17.3 vs 21.3 50-day average"
    },
    {
     "key": "safehaven",
@@ -554,18 +554,18 @@
  },
  "news": [
   {
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+   "pubDate": "Mon, 28 Dec 2026 12:48:41 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+  },
+  {
    "title": "U.S. closes Cuba airspace to commercial flights after attack",
    "description": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
    "pubDate": "Mon, 28 Dec 2026 12:25:14 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
-  },
-  {
-   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-   "pubDate": "Mon, 28 Dec 2026 12:01:42 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
   },
   {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
