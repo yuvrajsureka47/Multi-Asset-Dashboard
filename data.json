@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:00:52.159Z",
+ "generated_at": "2026-12-28T22:15:51.523Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -18,7 +18,7 @@
    "prev": 28003.512,
    "change": -78.87700000000041,
    "changePct": -0.281668242183339,
-   "ts": 1798495244000,
+   "ts": 1798496146000,
    "currency": "USD",
    "exchange": "NIM"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.067,
+   "price": 1.0676,
    "prev": 1.0704,
-   "change": -0.0034000000000000696,
-   "changePct": -0.31763826606876583,
-   "ts": 1798495246000,
+   "change": -0.0027999999999999137,
+   "changePct": -0.26158445440955846,
+   "ts": 1798496141000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2772,
+   "price": 1.2773,
    "prev": 1.2796,
-   "change": -0.0024000000000001798,
-   "changePct": -0.18755861206628474,
-   "ts": 1798495246000,
+   "change": -0.0022999999999999687,
+   "changePct": -0.1797436698968403,
+   "ts": 1798496141000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.661,
+   "price": 162.671,
    "prev": 161.8,
-   "change": 0.86099999999999,
-   "changePct": 0.5321384425216253,
-   "ts": 1798495246000,
+   "change": 0.8709999999999809,
+   "changePct": 0.5383189122373182,
+   "ts": 1798496145000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.434,
+   "price": 106.426,
    "prev": 106.064,
-   "change": 0.37000000000000455,
-   "changePct": 0.348845979785794,
-   "ts": 1798494645000,
+   "change": 0.362000000000009,
+   "changePct": 0.341303364006646,
+   "ts": 1798495544000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -225,43 +225,43 @@
    "prev": 3646.7,
    "change": -39.69999999999982,
    "changePct": -1.0886554967504818,
-   "ts": 1798494648000,
+   "ts": 1798495197000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.08,
+   "price": 42.1,
    "prev": 42.753,
-   "change": -0.6730000000000018,
-   "changePct": -1.574158538582092,
-   "ts": 1798494628000,
+   "change": -0.6529999999999987,
+   "changePct": -1.5273781956821713,
+   "ts": 1798495197000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.478,
+   "price": 5.477,
    "prev": 5.5135,
-   "change": -0.035499999999999865,
-   "changePct": -0.6438741271424661,
-   "ts": 1798494621000,
+   "change": -0.03649999999999931,
+   "changePct": -0.6620114264985819,
+   "ts": 1798495182000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 80.07,
+   "price": 80.12,
    "prev": 80.93,
-   "change": -0.8600000000000136,
-   "changePct": -1.0626467317434989,
-   "ts": 1798494621000,
+   "change": -0.8100000000000023,
+   "changePct": -1.0008649450142124,
+   "ts": 1798495199000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 88,
+   "price": 88.07,
    "prev": 88.22,
-   "change": -0.21999999999999886,
-   "changePct": -0.24937655860349,
-   "ts": 1798494611000,
+   "change": -0.15000000000000568,
+   "changePct": -0.17002947177511413,
+   "ts": 1798495170000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -270,7 +270,7 @@
    "prev": 3.125,
    "change": -0.375,
    "changePct": -12,
-   "ts": 1798494642000,
+   "ts": 1798495197000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48583.32,
+   "price": 48587.32,
    "prev": 49241.266,
-   "change": -657.9460000000036,
-   "changePct": -1.3361679206217068,
-   "ts": 1798495248000,
+   "change": -653.9460000000036,
+   "changePct": -1.3280446526293688,
+   "ts": 1798496147000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1553.7,
+   "price": 1556.39,
    "prev": 1577.6466,
-   "change": -23.94659999999999,
-   "changePct": -1.517868450386797,
-   "ts": 1798495244000,
+   "change": -21.256599999999935,
+   "changePct": -1.3473613165331155,
+   "ts": 1798496146000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.17,
+   "price": 59.25,
    "prev": 59.747044,
-   "change": -0.5770440000000008,
-   "changePct": -0.9658117981535634,
-   "ts": 1798495246000,
+   "change": -0.4970440000000025,
+   "changePct": -0.8319139604630522,
+   "ts": 1798496147000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48583.32,
-    "price_change_percentage_24h": -1.3361679206217068,
+    "current_price": 48587.32,
+    "price_change_percentage_24h": -1.3280446526293688,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1553.7,
-    "price_change_percentage_24h": -1.517868450386797,
+    "current_price": 1556.39,
+    "price_change_percentage_24h": -1.3473613165331155,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.17,
-    "price_change_percentage_24h": -0.9658117981535634,
+    "current_price": 59.25,
+    "price_change_percentage_24h": -0.8319139604630522,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.40974430853706,
-    "eth": 10.579899199307079,
-    "usdt": 9.410813370627631,
-    "usdc": 3.8501073657074323,
-    "bnb": 3.36501298383683,
-    "xrp": 2.7121982329939343,
-    "sol": 1.964365529190669,
-    "figr_heloc": 1.6233352186966865,
-    "trx": 1.5042773616405343,
-    "hype": 0.8890051715083567
+    "btc": 54.418368957347276,
+    "eth": 10.594082374616681,
+    "usdt": 9.399170035834768,
+    "usdc": 3.8451755027216366,
+    "bnb": 3.3632766156293776,
+    "xrp": 2.7153581033812015,
+    "sol": 1.9664403236157986,
+    "figr_heloc": 1.6204383844210686,
+    "trx": 1.5030990525113683,
+    "hype": 0.8883066652467436
    }
   }
  },
@@ -531,7 +531,7 @@
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 36,
+    "pct": 37,
     "inputs": 2
    },
    {
@@ -556,7 +556,7 @@
   {
    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
    "description": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-   "pubDate": "Mon, 28 Dec 2026 21:20:46 GMT",
+   "pubDate": "Mon, 28 Dec 2026 22:02:35 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html"
   },
