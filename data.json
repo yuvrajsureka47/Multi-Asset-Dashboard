@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T21:00:55.400Z",
+ "generated_at": "2026-12-29T21:15:49.810Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
  "quotes": {
   "^GSPC": {
-   "price": 7393.46,
+   "price": 7393.4,
    "prev": 7418.97,
-   "change": -25.51000000000022,
-   "changePct": -0.3438482700428795,
-   "ts": 1798578049000,
+   "change": -25.57000000000062,
+   "changePct": -0.34465700764392654,
+   "ts": 1798578943000,
    "currency": "USD",
    "exchange": "SNP"
   },
@@ -18,25 +18,25 @@
    "prev": 27924.635,
    "change": -168.86499999999796,
    "changePct": -0.6047169461659856,
-   "ts": 1798578048000,
+   "ts": 1798578941000,
    "currency": "USD",
    "exchange": "NIM"
   },
   "^DJI": {
-   "price": 50456.18,
+   "price": 50455.94,
    "prev": 50481.92,
-   "change": -25.739999999997963,
-   "changePct": -0.0509885519409681,
-   "ts": 1798578049000,
+   "change": -25.979999999995925,
+   "changePct": -0.05146396967467943,
+   "ts": 1798578943000,
    "currency": "USD",
    "exchange": "DJI"
   },
   "^RUT": {
-   "price": 2683.9504,
+   "price": 2686.3289,
    "prev": 2692.1924,
-   "change": -8.241999999999734,
-   "changePct": -0.3061445385552583,
-   "ts": 1798577150000,
+   "change": -5.863499999999931,
+   "changePct": -0.21779646952424092,
+   "ts": 1798578015000,
    "currency": "USD",
    "exchange": "WCB"
   },
@@ -46,7 +46,7 @@
    "change": 6.239999999999782,
    "changePct": 0.09919499446796799,
    "ts": 1798563600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0629,
+   "price": 1.063,
    "prev": 1.0675,
-   "change": -0.0045999999999999375,
-   "changePct": -0.43091334894613004,
-   "ts": 1798578044000,
+   "change": -0.0044999999999999485,
+   "changePct": -0.42154566744730204,
+   "ts": 1798578944000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2731,
+   "price": 1.2732,
    "prev": 1.2775,
-   "change": -0.0044000000000001815,
-   "changePct": -0.34442270058709834,
-   "ts": 1798578044000,
+   "change": -0.0042999999999999705,
+   "changePct": -0.33659491193737534,
+   "ts": 1798578944000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.719,
+   "price": 162.718,
    "prev": 162.673,
-   "change": 0.04599999999999227,
-   "changePct": 0.028277587552938882,
-   "ts": 1798578051000,
+   "change": 0.044999999999987494,
+   "changePct": 0.02766285738874152,
+   "ts": 1798578941000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.791,
+   "price": 106.779,
    "prev": 106.4,
-   "change": 0.39099999999999113,
-   "changePct": 0.3674812030075104,
-   "ts": 1798577450000,
+   "change": 0.3789999999999907,
+   "changePct": 0.35620300751878825,
+   "ts": 1798578344000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -221,38 +221,38 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3556.2,
+   "price": 3553,
    "prev": 3603.1,
-   "change": -46.90000000000009,
-   "changePct": -1.3016569065526933,
-   "ts": 1798577449000,
+   "change": -50.09999999999991,
+   "changePct": -1.3904693180872003,
+   "ts": 1798578332000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 41.37,
+   "price": 41.33,
    "prev": 41.894,
-   "change": -0.5240000000000009,
-   "changePct": -1.250775767412997,
-   "ts": 1798577449000,
+   "change": -0.5640000000000001,
+   "changePct": -1.3462548336277274,
+   "ts": 1798578338000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.4375,
+   "price": 5.4385,
    "prev": 5.4535,
-   "change": -0.016000000000000014,
-   "changePct": -0.2933895663335475,
-   "ts": 1798577407000,
+   "change": -0.01499999999999968,
+   "changePct": -0.2750527184376947,
+   "ts": 1798578292000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 78.76,
+   "price": 78.75,
    "prev": 79.89,
-   "change": -1.1299999999999955,
-   "changePct": -1.4144448616848109,
-   "ts": 1798577452000,
+   "change": -1.1400000000000006,
+   "changePct": -1.4269620728501697,
+   "ts": 1798578342000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -261,7 +261,7 @@
    "prev": 87.99,
    "change": -1.0699999999999932,
    "changePct": -1.2160472780997764,
-   "ts": 1798577435000,
+   "ts": 1798578342000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -270,7 +270,7 @@
    "prev": 2.771,
    "change": 0.0129999999999999,
    "changePct": 0.4691447130999603,
-   "ts": 1798577412000,
+   "ts": 1798578332000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -338,11 +338,11 @@
    "exchange": "NMS"
   },
   "TSM": {
-   "price": 342.54,
+   "price": 342.59,
    "prev": 348.03,
-   "change": -5.489999999999952,
-   "changePct": -1.5774502198086233,
-   "ts": 1798578000000,
+   "change": -5.439999999999998,
+   "changePct": -1.563083642214751,
+   "ts": 1798578002000,
    "currency": "USD",
    "exchange": "NYQ"
   },
@@ -401,47 +401,47 @@
    "exchange": "JPX"
   },
   "BABA": {
-   "price": 81.67,
+   "price": 81.57,
    "prev": 83.26,
-   "change": -1.5900000000000034,
-   "changePct": -1.9096805188565977,
-   "ts": 1798577999000,
+   "change": -1.690000000000012,
+   "changePct": -2.029786211866457,
+   "ts": 1798578000000,
    "currency": "USD",
    "exchange": "NYQ"
   },
   "TCEHY": {
-   "price": 44.03,
+   "price": 43.95,
    "prev": 44.93,
-   "change": -0.8999999999999986,
-   "changePct": -2.0031159581571303,
-   "ts": 1798577111000,
+   "change": -0.9799999999999969,
+   "changePct": -2.181170709993316,
+   "ts": 1798577999000,
    "currency": "USD",
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47944.71,
+   "price": 47988.9,
    "prev": 48965.51,
-   "change": -1020.8000000000029,
-   "changePct": -2.0847327026717437,
-   "ts": 1798578048000,
+   "change": -976.6100000000006,
+   "changePct": -1.994485506226731,
+   "ts": 1798578944000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1534.19,
+   "price": 1534.81,
    "prev": 1572.8462,
-   "change": -38.6561999999999,
-   "changePct": -2.457722821214172,
-   "ts": 1798578052000,
+   "change": -38.03620000000001,
+   "changePct": -2.4183038367006264,
+   "ts": 1798578945000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.01,
+   "price": 59.07,
    "prev": 60.013065,
-   "change": -1.0030649999999994,
-   "changePct": -1.6714110502438084,
-   "ts": 1798578050000,
+   "change": -0.9430649999999972,
+   "changePct": -1.5714328205033306,
+   "ts": 1798578945000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,42 +451,42 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47944.71,
-    "price_change_percentage_24h": -2.0847327026717437,
+    "current_price": 47988.9,
+    "price_change_percentage_24h": -1.994485506226731,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1534.19,
-    "price_change_percentage_24h": -2.457722821214172,
+    "current_price": 1534.81,
+    "price_change_percentage_24h": -2.4183038367006264,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.01,
-    "price_change_percentage_24h": -1.6714110502438084,
+    "current_price": 59.07,
+    "price_change_percentage_24h": -1.5714328205033306,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.22004417782011,
-    "eth": 10.547346520085393,
-    "usdt": 9.510326476768922,
-    "usdc": 3.889404694449885,
-    "bnb": 3.3824402759376198,
-    "xrp": 2.6788911673302795,
-    "sol": 1.9790510144861897,
-    "figr_heloc": 1.7056844241203302,
-    "trx": 1.5331066419191817,
-    "hype": 0.8505788152337651
+    "btc": 54.2516757207347,
+    "eth": 10.55073246124868,
+    "usdt": 9.495431020404693,
+    "usdc": 3.8832624291443367,
+    "bnb": 3.37769817284211,
+    "xrp": 2.6758700028769953,
+    "sol": 1.9790877245922025,
+    "figr_heloc": 1.7004861947942878,
+    "trx": 1.53028837223261,
+    "hype": 0.8510312409314722
    }
   }
  },
  "sentiment": {
-  "composite": 63,
+  "composite": 64,
   "label": "Greed",
   "band": "greed",
   "color": "#a8d8a8",
@@ -501,8 +501,8 @@
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 96,
-    "detail": "VIX 15.6 vs 21.2 50-day average"
+    "score": 97,
+    "detail": "VIX 15.5 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
@@ -513,8 +513,8 @@
    {
     "key": "credit",
     "label": "Credit Risk Appetite",
-    "score": 73,
-    "detail": "High-yield -0.5% vs investment-grade -1.1% over 20 days"
+    "score": 74,
+    "detail": "High-yield -0.4% vs investment-grade -1.1% over 20 days"
    }
   ],
   "as_of": "2026-12-29",
@@ -554,18 +554,18 @@
  },
  "news": [
   {
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+   "pubDate": "Tue, 29 Dec 2026 21:08:46 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  {
    "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
    "description": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
    "pubDate": "Tue, 29 Dec 2026 18:28:32 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "pubDate": "Tue, 29 Dec 2026 19:44:35 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
   },
   {
    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
