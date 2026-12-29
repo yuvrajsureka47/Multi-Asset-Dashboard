@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:46:02.572Z",
+ "generated_at": "2026-12-29T23:00:54.033Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 6.239999999999782,
    "changePct": 0.09919499446796799,
    "ts": 1798563600000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0628,
+   "price": 1.063,
    "prev": 1.0675,
-   "change": -0.0046999999999999265,
-   "changePct": -0.44028103044495803,
-   "ts": 1798584341000,
+   "change": -0.0044999999999999485,
+   "changePct": -0.42154566744730204,
+   "ts": 1798585241000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2735,
+   "price": 1.2732,
    "prev": 1.2775,
-   "change": -0.0040000000000000036,
-   "changePct": -0.3131115459882586,
-   "ts": 1798584341000,
+   "change": -0.0042999999999999705,
+   "changePct": -0.33659491193737534,
+   "ts": 1798585241000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.707,
+   "price": 162.731,
    "prev": 162.673,
-   "change": 0.033999999999991815,
-   "changePct": 0.020900825582605483,
-   "ts": 1798584357000,
+   "change": 0.057999999999992724,
+   "changePct": 0.03565434952327229,
+   "ts": 1798585248000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.777,
+   "price": 106.784,
    "prev": 106.4,
-   "change": 0.37699999999999534,
-   "changePct": 0.35432330827067227,
-   "ts": 1798583757000,
+   "change": 0.38400000000000034,
+   "changePct": 0.36090225563909806,
+   "ts": 1798584648000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -222,54 +222,54 @@
   },
   "GC=F": {
    "price": 3556.2,
-   "prev": 3603.1,
-   "change": -46.90000000000009,
-   "changePct": -1.3016569065526933,
+   "prev": 3564.2,
+   "change": -8,
+   "changePct": -0.22445429549408005,
    "ts": 1798581598000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
    "price": 41.395,
-   "prev": 41.894,
-   "change": -0.4989999999999952,
-   "changePct": -1.1911013510287756,
+   "prev": 41.472,
+   "change": -0.07699999999999818,
+   "changePct": -0.18566743827160054,
    "ts": 1798581595000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
    "price": 5.44,
-   "prev": 5.4535,
-   "change": -0.013499999999999623,
-   "changePct": -0.2475474465939236,
+   "prev": 5.4355,
+   "change": 0.0045000000000001705,
+   "changePct": 0.08278907184251992,
    "ts": 1798581597000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
    "price": 78.75,
-   "prev": 79.89,
-   "change": -1.1400000000000006,
-   "changePct": -1.4269620728501697,
+   "prev": 78.93,
+   "change": -0.18000000000000682,
+   "changePct": -0.22805017103763692,
    "ts": 1798581597000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
    "price": 86.92,
-   "prev": 87.99,
-   "change": -1.0699999999999932,
-   "changePct": -1.2160472780997764,
+   "prev": 87.18,
+   "change": -0.2600000000000051,
+   "changePct": -0.2982335398027129,
    "ts": 1798581596000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
    "price": 2.793,
-   "prev": 2.771,
-   "change": 0.02200000000000024,
-   "changePct": 0.793937206784563,
+   "prev": 2.766,
+   "change": 0.027000000000000135,
+   "changePct": 0.9761388286334105,
    "ts": 1798581599000,
    "currency": "USD",
    "exchange": "NYM"
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48127.85,
+   "price": 48122.88,
    "prev": 48965.51,
-   "change": -837.6600000000035,
-   "changePct": -1.7107143375000147,
-   "ts": 1798584356000,
+   "change": -842.6300000000047,
+   "changePct": -1.7208643390010738,
+   "ts": 1798585250000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1537.55,
+   "price": 1537.68,
    "prev": 1572.8462,
-   "change": -35.2962,
-   "changePct": -2.2440973567536355,
-   "ts": 1798584359000,
+   "change": -35.16619999999989,
+   "changePct": -2.2358320858072385,
+   "ts": 1798585248000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.38,
+   "price": 59.43,
    "prev": 60.013065,
-   "change": -0.6330649999999949,
-   "changePct": -1.054878633510878,
-   "ts": 1798584355000,
+   "change": -0.5830649999999977,
+   "changePct": -0.9715634420604876,
+   "ts": 1798585248000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48127.85,
-    "price_change_percentage_24h": -1.7107143375000147,
+    "current_price": 48122.88,
+    "price_change_percentage_24h": -1.7208643390010738,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1537.55,
-    "price_change_percentage_24h": -2.2440973567536355,
+    "current_price": 1537.68,
+    "price_change_percentage_24h": -2.2358320858072385,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.38,
-    "price_change_percentage_24h": -1.054878633510878,
+    "current_price": 59.43,
+    "price_change_percentage_24h": -0.9715634420604876,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.218801969577015,
-    "eth": 10.54587151821444,
-    "usdt": 9.493632202986404,
-    "usdc": 3.8795074906481757,
-    "bnb": 3.3778979618469207,
-    "xrp": 2.68424664991283,
-    "sol": 1.9886621546308874,
-    "figr_heloc": 1.693641271178877,
-    "trx": 1.5263829937282722,
-    "hype": 0.8561333120080235
+    "btc": 54.257838848176256,
+    "eth": 10.540145412820404,
+    "usdt": 9.490965510238237,
+    "usdc": 3.877729629543757,
+    "bnb": 3.369884669630732,
+    "xrp": 2.683047101652634,
+    "sol": 1.9853924514616916,
+    "figr_heloc": 1.689974651531672,
+    "trx": 1.52554283040422,
+    "hype": 0.8556402479877699
    }
   }
  },
@@ -573,13 +573,6 @@
    "pubDate": "Tue, 29 Dec 2026 21:31:47 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
-  },
-  {
-   "title": "Amazon shares are doing something unusual",
-   "description": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-   "pubDate": "Tue, 29 Dec 2026 16:55:33 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
   }
  ]
 }
