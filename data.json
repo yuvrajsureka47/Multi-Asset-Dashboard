@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:46:02.500Z",
+ "generated_at": "2026-12-29T14:01:00.996Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -41,29 +41,29 @@
    "exchange": "WCB"
   },
   "^STOXX50E": {
-   "price": 6294.35,
+   "price": 6291.72,
    "prev": 6290.64,
-   "change": 3.7100000000000364,
-   "changePct": 0.05897651113400284,
-   "ts": 1798551045000,
+   "change": 1.0799999999999272,
+   "changePct": 0.01716836442714775,
+   "ts": 1798551945000,
    "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10938.4,
+   "price": 10933.94,
    "prev": 10938,
-   "change": 0.3999999999996362,
-   "changePct": 0.0036569756811083943,
-   "ts": 1798551057000,
+   "change": -4.059999999999491,
+   "changePct": -0.03711830316327931,
+   "ts": 1798551957000,
    "currency": "GBP",
    "exchange": "FGI"
   },
   "^GDAXI": {
-   "price": 26469,
+   "price": 26462.16,
    "prev": 26454.58,
-   "change": 14.419999999998254,
-   "changePct": 0.054508519885774986,
-   "ts": 1798551058000,
+   "change": 7.579999999998108,
+   "changePct": 0.02865288354605557,
+   "ts": 1798551957000,
    "currency": "EUR",
    "exchange": "GER"
   },
@@ -140,11 +140,11 @@
    "exchange": "NSI"
   },
   "^IRX": {
-   "price": 4.353,
+   "price": 4.345,
    "prev": 4.31,
-   "change": 0.04300000000000015,
-   "changePct": 0.9976798143851544,
-   "ts": 1798551053000,
+   "change": 0.03500000000000014,
+   "changePct": 0.8120649651972192,
+   "ts": 1798551953000,
    "currency": "USD",
    "exchange": "CGI"
   },
@@ -153,25 +153,25 @@
    "prev": 4.87,
    "change": 0.024999999999999467,
    "changePct": 0.5133470225872581,
-   "ts": 1798551053000,
+   "ts": 1798551953000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TNX": {
-   "price": 5.058,
+   "price": 5.062,
    "prev": 5.0360003,
-   "change": 0.0219996999999994,
-   "changePct": 0.43684866341249823,
-   "ts": 1798551053000,
+   "change": 0.025999699999999848,
+   "changePct": 0.516276776234502,
+   "ts": 1798551953000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TYX": {
-   "price": 5.459,
+   "price": 5.466,
    "prev": 5.438,
-   "change": 0.020999999999999908,
-   "changePct": 0.3861713865391671,
-   "ts": 1798551053000,
+   "change": 0.02800000000000047,
+   "changePct": 0.5148951820522337,
+   "ts": 1798551953000,
    "currency": "USD",
    "exchange": "CGI"
   },
@@ -180,34 +180,34 @@
    "prev": 1.0675,
    "change": 0,
    "changePct": 0,
-   "ts": 1798551945000,
+   "ts": 1798552845000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.279,
+   "price": 1.2788,
    "prev": 1.2775,
-   "change": 0.0014999999999998348,
-   "changePct": 0.11741682974558393,
-   "ts": 1798551945000,
+   "change": 0.0012999999999998568,
+   "changePct": 0.10176125244617273,
+   "ts": 1798552845000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.72,
+   "price": 162.742,
    "prev": 162.673,
-   "change": 0.046999999999997044,
-   "changePct": 0.028892317717136243,
-   "ts": 1798551958000,
+   "change": 0.0689999999999884,
+   "changePct": 0.04241638132940832,
+   "ts": 1798552858000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.462,
+   "price": 106.412,
    "prev": 106.4,
-   "change": 0.06199999999999761,
-   "changePct": 0.05827067669172708,
-   "ts": 1798551358000,
+   "change": 0.012000000000000455,
+   "changePct": 0.011278195488722232,
+   "ts": 1798552257000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -221,56 +221,56 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3609.4,
+   "price": 3605,
    "prev": 3603.1,
-   "change": 6.300000000000182,
-   "changePct": 0.17484943520857546,
-   "ts": 1798551355000,
+   "change": 1.900000000000091,
+   "changePct": 0.05273236934861899,
+   "ts": 1798552257000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.615,
+   "price": 42.515,
    "prev": 41.894,
-   "change": 0.7210000000000036,
-   "changePct": 1.7210101685205605,
-   "ts": 1798551357000,
+   "change": 0.6210000000000022,
+   "changePct": 1.4823125029837263,
+   "ts": 1798552256000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.473,
+   "price": 5.4815,
    "prev": 5.4535,
-   "change": 0.01949999999999985,
-   "changePct": 0.35756853396900795,
-   "ts": 1798551357000,
+   "change": 0.02799999999999958,
+   "changePct": 0.5134317410837,
+   "ts": 1798552255000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 79.77,
+   "price": 79.95,
    "prev": 79.89,
-   "change": -0.12000000000000455,
-   "changePct": -0.150206533984234,
-   "ts": 1798551358000,
+   "change": 0.060000000000002274,
+   "changePct": 0.075103266992117,
+   "ts": 1798552256000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 87.82,
+   "price": 87.99,
    "prev": 87.99,
-   "change": -0.1700000000000017,
-   "changePct": -0.19320377315604242,
-   "ts": 1798551340000,
+   "change": 0,
+   "changePct": 0,
+   "ts": 1798552235000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.742,
+   "price": 2.766,
    "prev": 2.771,
-   "change": -0.028999999999999915,
-   "changePct": -1.046553590761455,
-   "ts": 1798551356000,
+   "change": -0.004999999999999893,
+   "changePct": -0.18044027426921305,
+   "ts": 1798552255000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48130.33,
+   "price": 48177.7,
    "prev": 48965.51,
-   "change": -835.1800000000003,
-   "changePct": -1.7056495480185956,
-   "ts": 1798551959000,
+   "change": -787.810000000005,
+   "changePct": -1.6089079844159797,
+   "ts": 1798552857000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1542.62,
+   "price": 1544.24,
    "prev": 1572.8462,
-   "change": -30.226200000000063,
-   "changePct": -1.9217517898444274,
-   "ts": 1798551958000,
+   "change": -28.606199999999944,
+   "changePct": -1.8187537980509438,
+   "ts": 1798552854000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.37,
+   "price": 59.38,
    "prev": 60.013065,
-   "change": -0.643065,
-   "changePct": -1.0715416718009654,
-   "ts": 1798551955000,
+   "change": -0.6330649999999949,
+   "changePct": -1.054878633510878,
+   "ts": 1798552858000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,26 +451,39 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48130.33,
-    "price_change_percentage_24h": -1.7056495480185956,
+    "current_price": 48177.7,
+    "price_change_percentage_24h": -1.6089079844159797,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1542.62,
-    "price_change_percentage_24h": -1.9217517898444274,
+    "current_price": 1544.24,
+    "price_change_percentage_24h": -1.8187537980509438,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.37,
-    "price_change_percentage_24h": -1.0715416718009654,
+    "current_price": 59.38,
+    "price_change_percentage_24h": -1.054878633510878,
     "total_volume": null
    }
   ],
-  "global": null
+  "global": {
+   "market_cap_percentage": {
+    "btc": 54.24888573426193,
+    "eth": 10.573783414327512,
+    "usdt": 9.449713231000539,
+    "usdc": 3.865904759025878,
+    "bnb": 3.372590278960872,
+    "xrp": 2.679099489361569,
+    "sol": 1.9826896041577298,
+    "figr_heloc": 1.6262066717113037,
+    "trx": 1.5203146800030183,
+    "hype": 0.8863267339357553
+   }
+  }
  },
  "sentiment": {
   "composite": 64,
@@ -518,7 +531,7 @@
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 37,
+    "pct": 38,
     "inputs": 2
    },
    {
@@ -548,18 +561,25 @@
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
   },
   {
+   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "description": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+   "pubDate": "Tue, 29 Dec 2026 14:00:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
+  },
+  {
+   "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "description": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+   "pubDate": "Tue, 29 Dec 2026 13:58:12 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
+  },
+  {
    "title": "Discount retailer Poundstretcher on brink of administration",
    "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
    "pubDate": "Tue, 29 Dec 2026 13:21:02 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
-   "description": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-   "pubDate": "Tue, 29 Dec 2026 13:16:12 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
   },
   {
    "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
@@ -574,13 +594,6 @@
    "pubDate": "Tue, 29 Dec 2026 13:00:11 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
-  },
-  {
-   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-   "description": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-   "pubDate": "Tue, 29 Dec 2026 11:19:30 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
   },
   {
    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
