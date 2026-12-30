@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-30T21:00:54.248Z",
+ "generated_at": "2026-12-30T21:15:52.238Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
  "quotes": {
   "^GSPC": {
-   "price": 7331.26,
+   "price": 7331.44,
    "prev": 7393.4,
-   "change": -62.13999999999942,
-   "changePct": -0.840479346444118,
-   "ts": 1798664449000,
+   "change": -61.960000000000036,
+   "changePct": -0.8380447426082728,
+   "ts": 1798665347000,
    "currency": "USD",
    "exchange": "SNP"
   },
@@ -18,25 +18,25 @@
    "prev": 27755.77,
    "change": -200.58599999999933,
    "changePct": -0.7226821666269728,
-   "ts": 1798664445000,
+   "ts": 1798665344000,
    "currency": "USD",
    "exchange": "NIM"
   },
   "^DJI": {
-   "price": 49961.35,
+   "price": 49962.51,
    "prev": 50455.94,
-   "change": -494.5900000000038,
-   "changePct": -0.9802413749501124,
-   "ts": 1798664448000,
+   "change": -493.4300000000003,
+   "changePct": -0.9779423393955206,
+   "ts": 1798665347000,
    "currency": "USD",
    "exchange": "DJI"
   },
   "^RUT": {
-   "price": 2641.6921,
+   "price": 2645.1733,
    "prev": 2686.3296,
-   "change": -44.63749999999982,
-   "changePct": -1.6616538789581077,
-   "ts": 1798663545000,
+   "change": -41.1563000000001,
+   "changePct": -1.532064419794209,
+   "ts": 1798664404000,
    "currency": "USD",
    "exchange": "WCB"
   },
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0601,
+   "price": 1.06,
    "prev": 1.063,
-   "change": -0.0028999999999999027,
-   "changePct": -0.27281279397929475,
-   "ts": 1798664443000,
+   "change": -0.0029999999999998916,
+   "changePct": -0.282220131702718,
+   "ts": 1798665344000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,25 +189,25 @@
    "prev": 1.2733,
    "change": -0.0033000000000000806,
    "changePct": -0.2591690881960324,
-   "ts": 1798664443000,
+   "ts": 1798665344000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.383,
+   "price": 162.367,
    "prev": 162.684,
-   "change": -0.3009999999999877,
-   "changePct": -0.1850212682255094,
-   "ts": 1798664450000,
+   "change": -0.3170000000000073,
+   "changePct": -0.19485628580561534,
+   "ts": 1798665348000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.98,
+   "price": 106.978,
    "prev": 106.806,
-   "change": 0.1740000000000066,
-   "changePct": 0.16291219594405426,
-   "ts": 1798663848000,
+   "change": 0.17199999999999704,
+   "changePct": 0.16103964196767695,
+   "ts": 1798664748000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -338,11 +338,11 @@
    "exchange": "NMS"
   },
   "TSM": {
-   "price": 341.52,
+   "price": 341.38,
    "prev": 342.59,
-   "change": -1.0699999999999932,
-   "changePct": -0.312326687877636,
-   "ts": 1798664400000,
+   "change": -1.2099999999999795,
+   "changePct": -0.35319186199246316,
+   "ts": 1798664402000,
    "currency": "USD",
    "exchange": "NYQ"
   },
@@ -405,43 +405,43 @@
    "prev": 81.68,
    "change": -0.13000000000000966,
    "changePct": -0.15915768854065823,
-   "ts": 1798664399000,
+   "ts": 1798664400000,
    "currency": "USD",
    "exchange": "NYQ"
   },
   "TCEHY": {
-   "price": 44.52,
+   "price": 44.5,
    "prev": 43.95,
-   "change": 0.5700000000000003,
-   "changePct": 1.2969283276450516,
-   "ts": 1798663499000,
+   "change": 0.5499999999999972,
+   "changePct": 1.251422070534692,
+   "ts": 1798664399000,
    "currency": "USD",
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48182.48,
+   "price": 48373.72,
    "prev": 48033.723,
-   "change": 148.75700000000506,
-   "changePct": 0.3096928380921152,
-   "ts": 1798664449000,
+   "change": 339.997000000003,
+   "changePct": 0.707829788667439,
+   "ts": 1798665348000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1554.98,
+   "price": 1559.04,
    "prev": 1536.2722,
-   "change": 18.707799999999907,
-   "changePct": 1.217739929160985,
-   "ts": 1798664449000,
+   "change": 22.767799999999852,
+   "changePct": 1.482016012526937,
+   "ts": 1798665346000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 58.65,
+   "price": 58.85,
    "prev": 59.27845,
-   "change": -0.6284500000000008,
-   "changePct": -1.0601660468517662,
-   "ts": 1798664450000,
+   "change": -0.428449999999998,
+   "changePct": -0.722775308733609,
+   "ts": 1798665346000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48182.48,
-    "price_change_percentage_24h": 0.3096928380921152,
+    "current_price": 48373.72,
+    "price_change_percentage_24h": 0.707829788667439,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1554.98,
-    "price_change_percentage_24h": 1.217739929160985,
+    "current_price": 1559.04,
+    "price_change_percentage_24h": 1.482016012526937,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 58.65,
-    "price_change_percentage_24h": -1.0601660468517662,
+    "current_price": 58.85,
+    "price_change_percentage_24h": -0.722775308733609,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.202910449679244,
-    "eth": 10.636512686425048,
-    "usdt": 9.44723371898171,
-    "usdc": 3.8505331450749845,
-    "bnb": 3.3405620164405203,
-    "xrp": 2.6383463336837942,
-    "sol": 1.955678467298436,
-    "figr_heloc": 1.6719706831792702,
-    "trx": 1.5208031247813965,
-    "zec": 0.909743500910605
+    "btc": 54.19853050266743,
+    "eth": 10.63536905669802,
+    "usdt": 9.451024680652681,
+    "usdc": 3.8519330792662205,
+    "bnb": 3.3393685700815348,
+    "xrp": 2.6363330514743857,
+    "sol": 1.9592392426889778,
+    "figr_heloc": 1.6715138259295346,
+    "trx": 1.5206944812988952,
+    "zec": 0.9163777619999813
    }
   }
  },
@@ -495,7 +495,7 @@
    {
     "key": "momentum",
     "label": "Stock Price Momentum",
-    "score": 14,
+    "score": 15,
     "detail": "S&P 500 -2.8% vs its 125-day average"
    },
    {
@@ -513,7 +513,7 @@
    {
     "key": "credit",
     "label": "Credit Risk Appetite",
-    "score": 44,
+    "score": 43,
     "detail": "High-yield -0.2% vs investment-grade -0.2% over 20 days"
    }
   ],
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 67,
+    "pct": 66,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 67,
+  "leading_pct": 66,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -557,13 +557,13 @@
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
    "pubDate": "Wed, 30 Dec 2026 19:43:41 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
   },
   {
    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
    "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-   "pubDate": "Wed, 30 Dec 2026 20:33:34 GMT",
+   "pubDate": "Wed, 30 Dec 2026 21:02:40 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
   },
@@ -585,7 +585,7 @@
    "title": "Prediction market traders are split on rate outlook for 2027",
    "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
    "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
   },
   {
@@ -596,18 +596,18 @@
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "pubDate": "Wed, 30 Dec 2026 16:27:31 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Restaurant bankruptcies hit record high in 2026",
    "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
    "pubDate": "Wed, 30 Dec 2026 17:39:28 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+  },
+  {
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "pubDate": "Wed, 30 Dec 2026 16:27:31 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
