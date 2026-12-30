@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-30T17:30:54.936Z",
+ "generated_at": "2026-12-30T17:45:52.787Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
  "quotes": {
   "^GSPC": {
-   "price": 7346.15,
+   "price": 7340.48,
    "prev": 7393.4,
-   "change": -47.25,
-   "changePct": -0.6390835069115699,
-   "ts": 1798651850000,
+   "change": -52.92000000000007,
+   "changePct": -0.7157735277409591,
+   "ts": 1798652747000,
    "currency": "USD",
    "exchange": "SNP"
   },
   "^NDX": {
-   "price": 27610.861,
+   "price": 27580.941,
    "prev": 27755.77,
-   "change": -144.90899999999965,
-   "changePct": -0.522086038326444,
-   "ts": 1798651847000,
+   "change": -174.82900000000154,
+   "changePct": -0.6298834440550615,
+   "ts": 1798652748000,
    "currency": "USD",
    "exchange": "NIM"
   },
   "^DJI": {
-   "price": 50093.84,
+   "price": 50068.72,
    "prev": 50455.94,
-   "change": -362.1000000000058,
-   "changePct": -0.7176558399268863,
-   "ts": 1798651850000,
+   "change": -387.22000000000116,
+   "changePct": -0.7674418512468525,
+   "ts": 1798652748000,
    "currency": "USD",
    "exchange": "DJI"
   },
   "^RUT": {
-   "price": 2645.9478,
+   "price": 2646.0474,
    "prev": 2686.3296,
-   "change": -40.38180000000011,
-   "changePct": -1.5032332592396744,
-   "ts": 1798650945000,
+   "change": -40.2822000000001,
+   "changePct": -1.499525598050221,
+   "ts": 1798651845000,
    "currency": "USD",
    "exchange": "WCB"
   },
@@ -144,16 +144,16 @@
    "prev": 4.325,
    "change": -0.012000000000000455,
    "changePct": -0.2774566473988544,
-   "ts": 1798650944000,
+   "ts": 1798651844000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^FVX": {
-   "price": 4.877,
+   "price": 4.875,
    "prev": 4.896,
-   "change": -0.019000000000000128,
-   "changePct": -0.3880718954248392,
-   "ts": 1798650944000,
+   "change": -0.020999999999999908,
+   "changePct": -0.4289215686274491,
+   "ts": 1798651844000,
    "currency": "USD",
    "exchange": "CGI"
   },
@@ -162,52 +162,52 @@
    "prev": 5.064,
    "change": -0.006000000000000227,
    "changePct": -0.11848341232227938,
-   "ts": 1798650944000,
+   "ts": 1798651845000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TYX": {
-   "price": 5.468,
+   "price": 5.467,
    "prev": 5.46,
-   "change": 0.008000000000000007,
-   "changePct": 0.14652014652014664,
-   "ts": 1798650944000,
+   "change": 0.006999999999999673,
+   "changePct": 0.12820512820512223,
+   "ts": 1798651844000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0602,
+   "price": 1.0604,
    "prev": 1.063,
-   "change": -0.0027999999999999137,
-   "changePct": -0.2634054562558715,
-   "ts": 1798651844000,
+   "change": -0.0025999999999999357,
+   "changePct": -0.244590780809025,
+   "ts": 1798652744000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2706,
+   "price": 1.2709,
    "prev": 1.2733,
-   "change": -0.0027000000000001467,
-   "changePct": -0.2120474357967601,
-   "ts": 1798651844000,
+   "change": -0.0024000000000001798,
+   "changePct": -0.18848660959712396,
+   "ts": 1798652744000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.421,
+   "price": 162.429,
    "prev": 162.684,
-   "change": -0.26300000000000523,
-   "changePct": -0.16166310147279708,
-   "ts": 1798651851000,
+   "change": -0.25499999999999545,
+   "changePct": -0.15674559268274413,
+   "ts": 1798652748000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.983,
+   "price": 106.971,
    "prev": 106.806,
-   "change": 0.1770000000000067,
-   "changePct": 0.16572102690860693,
-   "ts": 1798651250000,
+   "change": 0.16500000000000625,
+   "changePct": 0.15448570305039627,
+   "ts": 1798652147000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -275,74 +275,74 @@
    "exchange": "NYM"
   },
   "NVDA": {
-   "price": 136.92,
+   "price": 136.89,
    "prev": 140.11,
-   "change": -3.190000000000026,
-   "changePct": -2.276782528013722,
-   "ts": 1798651852000,
+   "change": -3.2200000000000273,
+   "changePct": -2.2981942759260776,
+   "ts": 1798652749000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "MSFT": {
-   "price": 462.815,
+   "price": 462.45,
    "prev": 461.84,
-   "change": 0.9750000000000227,
-   "changePct": 0.211112073445354,
-   "ts": 1798651852000,
+   "change": 0.6100000000000136,
+   "changePct": 0.13208037415555468,
+   "ts": 1798652750000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "AMZN": {
-   "price": 273.19,
+   "price": 272.63,
    "prev": 273.99,
-   "change": -0.8000000000000114,
-   "changePct": -0.29198145917734636,
-   "ts": 1798651846000,
+   "change": -1.3600000000000136,
+   "changePct": -0.4963684806014868,
+   "ts": 1798652749000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "GOOGL": {
-   "price": 281.96,
+   "price": 281.765,
    "prev": 285.55,
-   "change": -3.590000000000032,
-   "changePct": -1.2572229031693334,
-   "ts": 1798651852000,
+   "change": -3.785000000000025,
+   "changePct": -1.3255121694974696,
+   "ts": 1798652749000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "META": {
-   "price": 705.75,
+   "price": 705.435,
    "prev": 722.07,
-   "change": -16.32000000000005,
-   "changePct": -2.2601686817067668,
-   "ts": 1798651851000,
+   "change": -16.635000000000105,
+   "changePct": -2.303793261041188,
+   "ts": 1798652749000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "AMD": {
-   "price": 476.646,
+   "price": 475.83,
    "prev": 476.95,
-   "change": -0.3039999999999736,
-   "changePct": -0.06373833735191815,
-   "ts": 1798651852000,
+   "change": -1.1200000000000045,
+   "changePct": -0.23482545340182504,
+   "ts": 1798652740000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "AVGO": {
-   "price": 395.63,
+   "price": 395.235,
    "prev": 397.98,
-   "change": -2.3500000000000227,
-   "changePct": -0.5904819337655216,
-   "ts": 1798651852000,
+   "change": -2.7450000000000045,
+   "changePct": -0.6897331524197207,
+   "ts": 1798652748000,
    "currency": "USD",
    "exchange": "NMS"
   },
   "TSM": {
-   "price": 341.91,
+   "price": 341.64,
    "prev": 342.59,
-   "change": -0.67999999999995,
-   "changePct": -0.1984879885577367,
-   "ts": 1798651842000,
+   "change": -0.9499999999999886,
+   "changePct": -0.27729939577920804,
+   "ts": 1798652742000,
    "currency": "USD",
    "exchange": "NYQ"
   },
@@ -401,11 +401,11 @@
    "exchange": "JPX"
   },
   "BABA": {
-   "price": 82.045,
+   "price": 82.16,
    "prev": 81.68,
-   "change": 0.3649999999999949,
-   "changePct": 0.44686581782565477,
-   "ts": 1798651853000,
+   "change": 0.47999999999998977,
+   "changePct": 0.587659157688528,
+   "ts": 1798652748000,
    "currency": "USD",
    "exchange": "NYQ"
   },
@@ -414,34 +414,34 @@
    "prev": 43.95,
    "change": 0.5899999999999963,
    "changePct": 1.3424345847553953,
-   "ts": 1798650941000,
+   "ts": 1798651801000,
    "currency": "USD",
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48616.37,
+   "price": 48512.12,
    "prev": 48033.723,
-   "change": 582.6470000000045,
-   "changePct": 1.2129957113672085,
-   "ts": 1798651849000,
+   "change": 478.3970000000045,
+   "changePct": 0.9959606920329797,
+   "ts": 1798652748000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1566.35,
+   "price": 1563.63,
    "prev": 1536.2722,
-   "change": 30.077799999999797,
-   "changePct": 1.9578431478483953,
-   "ts": 1798651848000,
+   "change": 27.357799999999997,
+   "changePct": 1.7807911905194922,
+   "ts": 1798652746000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.36,
+   "price": 59.08,
    "prev": 59.27845,
-   "change": 0.08155000000000001,
-   "changePct": 0.13757107346767672,
-   "ts": 1798651850000,
+   "change": -0.19845000000000113,
+   "changePct": -0.3347759598977388,
+   "ts": 1798652749000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,42 +451,42 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48616.37,
-    "price_change_percentage_24h": 1.2129957113672085,
+    "current_price": 48512.12,
+    "price_change_percentage_24h": 0.9959606920329797,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1566.35,
-    "price_change_percentage_24h": 1.9578431478483953,
+    "current_price": 1563.63,
+    "price_change_percentage_24h": 1.7807911905194922,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.36,
-    "price_change_percentage_24h": 0.13757107346767672,
+    "current_price": 59.08,
+    "price_change_percentage_24h": -0.3347759598977388,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.28188153403376,
-    "eth": 10.634420620344397,
-    "usdt": 9.387851228736418,
-    "usdc": 3.833207113992658,
-    "bnb": 3.3357957603084487,
-    "xrp": 2.6372184696818857,
-    "sol": 1.966087233744561,
-    "figr_heloc": 1.6606409888858296,
-    "trx": 1.5092855496447868,
-    "zec": 0.8995369027142125
+    "btc": 54.268171764986974,
+    "eth": 10.637216131630597,
+    "usdt": 9.389035256506615,
+    "usdc": 3.8342627779280125,
+    "bnb": 3.3372271688565993,
+    "xrp": 2.6353646040166177,
+    "sol": 1.9634426138171555,
+    "figr_heloc": 1.664286140892531,
+    "trx": 1.509958646348475,
+    "zec": 0.9005522764675415
    }
   }
  },
  "sentiment": {
-  "composite": 48,
+  "composite": 47,
   "label": "Neutral",
   "band": "neutral",
   "color": "var(--gold)",
@@ -495,26 +495,26 @@
    {
     "key": "momentum",
     "label": "Stock Price Momentum",
-    "score": 16,
-    "detail": "S&P 500 -2.6% vs its 125-day average"
+    "score": 15,
+    "detail": "S&P 500 -2.7% vs its 125-day average"
    },
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 94,
-    "detail": "VIX 16.3 vs 21.2 50-day average"
+    "score": 93,
+    "detail": "VIX 16.4 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
     "label": "Safe Haven Demand",
     "score": 36,
-    "detail": "S&P -0.8% vs 20-yr Treasuries -0.7% over 20 days"
+    "detail": "S&P -0.9% vs 20-yr Treasuries -0.8% over 20 days"
    },
    {
     "key": "credit",
     "label": "Credit Risk Appetite",
-    "score": 45,
-    "detail": "High-yield -0.1% vs investment-grade -0.1% over 20 days"
+    "score": 44,
+    "detail": "High-yield -0.2% vs investment-grade -0.1% over 20 days"
    }
   ],
   "as_of": "2026-12-30",
@@ -525,7 +525,7 @@
    {
     "key": "growth",
     "label": "Growth",
-    "pct": 11,
+    "pct": 10,
     "inputs": 2
    },
    {
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 59,
+    "pct": 60,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 59,
+  "leading_pct": 60,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -582,6 +582,13 @@
    "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
   },
   {
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "pubDate": "Wed, 30 Dec 2026 17:39:28 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+  },
+  {
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
    "pubDate": "Wed, 30 Dec 2026 15:32:19 GMT",
@@ -601,13 +608,6 @@
    "pubDate": "Wed, 30 Dec 2026 16:27:31 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-   "pubDate": "Wed, 30 Dec 2026 16:05:16 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
   }
  ]
 }
