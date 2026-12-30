@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:15:55.713Z",
+ "generated_at": "2026-12-30T03:30:49.903Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -77,29 +77,29 @@
    "exchange": "OSA"
   },
   "^HSI": {
-   "price": 22755.38,
+   "price": 22784.2,
    "prev": 22496.09,
-   "change": 259.2900000000009,
-   "changePct": 1.152600296318164,
-   "ts": 1798599648000,
+   "change": 288.1100000000006,
+   "changePct": 1.280711448078313,
+   "ts": 1798600544000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3560.38,
+   "price": 3566.5393,
    "prev": 3562.5017,
-   "change": -2.1216999999996915,
-   "changePct": -0.05955646280813541,
-   "ts": 1798599650000,
+   "change": 4.037600000000111,
+   "changePct": 0.1133360862676953,
+   "ts": 1798600545000,
    "currency": "CNY",
    "exchange": "SHH"
   },
   "^KS11": {
-   "price": 5155.51,
+   "price": 5165,
    "prev": 5238.44,
-   "change": -82.92999999999938,
-   "changePct": -1.5831048938233405,
-   "ts": 1798599340000,
+   "change": -73.4399999999996,
+   "changePct": -1.4019440902253268,
+   "ts": 1798600240000,
    "currency": "KRW",
    "exchange": "KSC"
   },
@@ -176,101 +176,101 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0624,
+   "price": 1.0626,
    "prev": 1.063,
-   "change": -0.0005999999999999339,
-   "changePct": -0.05644402634053941,
-   "ts": 1798600541000,
+   "change": -0.00039999999999995595,
+   "changePct": -0.037629350893692945,
+   "ts": 1798601442000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2724,
+   "price": 1.2725,
    "prev": 1.2733,
-   "change": -0.0009000000000001229,
-   "changePct": -0.07068247859892585,
-   "ts": 1798600541000,
+   "change": -0.0008000000000001339,
+   "changePct": -0.0628288698657138,
+   "ts": 1798601442000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.777,
+   "price": 162.763,
    "prev": 162.684,
-   "change": 0.09299999999998931,
-   "changePct": 0.05716603968428937,
-   "ts": 1798600551000,
+   "change": 0.07900000000000773,
+   "changePct": 0.04856039930171851,
+   "ts": 1798601445000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.809,
+   "price": 106.825,
    "prev": 106.806,
-   "change": 0.0030000000000001137,
-   "changePct": 0.00280883096455266,
-   "ts": 1798599949000,
+   "change": 0.019000000000005457,
+   "changePct": 0.017789262775504612,
+   "ts": 1798600842000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.567,
+   "price": 93.645,
    "prev": 93.567,
-   "change": 0,
-   "changePct": 0,
-   "ts": 1798597501000,
+   "change": 0.07800000000000296,
+   "changePct": 0.08336272403732402,
+   "ts": 1798601445000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3564,
+   "price": 3562.7,
    "prev": 3564.2,
-   "change": -0.1999999999998181,
-   "changePct": -0.005611357387346897,
-   "ts": 1798599940000,
+   "change": -1.5,
+   "changePct": -0.042085180405140005,
+   "ts": 1798600842000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 41.45,
+   "price": 41.355,
    "prev": 41.472,
-   "change": -0.021999999999998465,
-   "changePct": -0.05304783950616914,
-   "ts": 1798599920000,
+   "change": -0.11700000000000443,
+   "changePct": -0.28211805555556624,
+   "ts": 1798600837000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.4655,
+   "price": 5.453,
    "prev": 5.4355,
-   "change": 0.02999999999999936,
-   "changePct": 0.5519271456167668,
-   "ts": 1798599945000,
+   "change": 0.01750000000000007,
+   "changePct": 0.3219575016097888,
+   "ts": 1798600839000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 78.64,
+   "price": 78.37,
    "prev": 78.93,
-   "change": -0.29000000000000625,
-   "changePct": -0.36741416444952013,
-   "ts": 1798599945000,
+   "change": -0.5600000000000023,
+   "changePct": -0.7094894210059575,
+   "ts": 1798600835000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 86.77,
+   "price": 86.46,
    "prev": 87.18,
-   "change": -0.4100000000000108,
-   "changePct": -0.4702913512273581,
-   "ts": 1798599941000,
+   "change": -0.7200000000000131,
+   "changePct": -0.8258774948382807,
+   "ts": 1798600805000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.795,
+   "price": 2.794,
    "prev": 2.766,
-   "change": 0.028999999999999915,
-   "changePct": 1.0484454085321733,
-   "ts": 1798599723000,
+   "change": 0.028000000000000025,
+   "changePct": 1.012292118582792,
+   "ts": 1798600822000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -347,29 +347,29 @@
    "exchange": "NYQ"
   },
   "2330.TW": {
-   "price": 2145,
+   "price": 2150,
    "prev": 2140,
-   "change": 5,
-   "changePct": 0.23364485981308408,
-   "ts": 1798599303000,
+   "change": 10,
+   "changePct": 0.46728971962616817,
+   "ts": 1798600243000,
    "currency": "TWD",
    "exchange": "TAI"
   },
   "005930.KS": {
-   "price": 175600,
+   "price": 176100,
    "prev": 181100,
-   "change": -5500,
-   "changePct": -3.0369961347321923,
-   "ts": 1798599353000,
+   "change": -5000,
+   "changePct": -2.7609055770292654,
+   "ts": 1798600247000,
    "currency": "KRW",
    "exchange": "KSC"
   },
   "000660.KS": {
-   "price": 1114000,
+   "price": 1117500,
    "prev": 1157000,
-   "change": -43000,
-   "changePct": -3.7165082108902334,
-   "ts": 1798599353000,
+   "change": -39500,
+   "changePct": -3.41400172860847,
+   "ts": 1798600247000,
    "currency": "KRW",
    "exchange": "KSC"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48230.53,
+   "price": 48201.68,
    "prev": 48033.723,
-   "change": 196.8070000000007,
-   "changePct": 0.40972672470131183,
-   "ts": 1798600550000,
+   "change": 167.95700000000215,
+   "changePct": 0.34966475532201025,
+   "ts": 1798601443000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1545.65,
+   "price": 1545.32,
    "prev": 1536.2722,
-   "change": 9.37779999999998,
-   "changePct": 0.6104256784702593,
-   "ts": 1798600549000,
+   "change": 9.047799999999825,
+   "changePct": 0.5889451101178439,
+   "ts": 1798601443000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.4,
+   "price": 59.31,
    "prev": 59.27845,
-   "change": 0.12154999999999916,
-   "changePct": 0.2050492210913058,
-   "ts": 1798600549000,
+   "change": 0.031550000000002854,
+   "changePct": 0.05322338893814337,
+   "ts": 1798601444000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48230.53,
-    "price_change_percentage_24h": 0.40972672470131183,
+    "current_price": 48201.68,
+    "price_change_percentage_24h": 0.34966475532201025,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1545.65,
-    "price_change_percentage_24h": 0.6104256784702593,
+    "current_price": 1545.32,
+    "price_change_percentage_24h": 0.5889451101178439,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.4,
-    "price_change_percentage_24h": 0.2050492210913058,
+    "current_price": 59.31,
+    "price_change_percentage_24h": 0.05322338893814337,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.20010081823256,
-    "eth": 10.564431215499889,
-    "usdt": 9.459342406227844,
-    "usdc": 3.861629422969077,
-    "bnb": 3.3528145386007395,
-    "xrp": 2.673444514379133,
-    "sol": 1.9826501885797272,
-    "figr_heloc": 1.6748403486884242,
-    "trx": 1.5203215187949144,
-    "hype": 0.8556302413307872
+    "btc": 54.210064303317765,
+    "eth": 10.570546767218964,
+    "usdt": 9.45741317374834,
+    "usdc": 3.860517875804585,
+    "bnb": 3.3526076527810735,
+    "xrp": 2.6740998209298232,
+    "sol": 1.9792649204738426,
+    "figr_heloc": 1.675138265029659,
+    "trx": 1.5198080357804837,
+    "hype": 0.8553089167966401
    }
   }
  },
@@ -556,7 +556,7 @@
   {
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
    "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "pubDate": "Wed, 30 Dec 2026 03:05:57 GMT",
+   "pubDate": "Wed, 30 Dec 2026 03:24:29 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
   },
@@ -568,6 +568,13 @@
    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
   },
   {
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "pubDate": "Wed, 30 Dec 2026 03:26:36 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+  },
+  {
    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
    "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
    "pubDate": "Wed, 30 Dec 2026 03:07:50 GMT",
@@ -575,18 +582,18 @@
    "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
   },
   {
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "pubDate": "Wed, 30 Dec 2026 01:46:12 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
-  },
-  {
    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
    "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
    "pubDate": "Tue, 29 Dec 2026 21:53:43 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+  },
+  {
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "pubDate": "Wed, 30 Dec 2026 01:46:12 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
   },
   {
    "title": "India's biggest corporate feuds that went public in 2026",
