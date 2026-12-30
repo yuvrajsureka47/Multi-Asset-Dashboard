@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:52:33.573Z",
+ "generated_at": "2026-12-30T23:00:52.952Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
    "ts": 1798650000000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -180,34 +180,34 @@
    "prev": 1.063,
    "change": -0.0028999999999999027,
    "changePct": -0.27281279397929475,
-   "ts": 1798671105000,
+   "ts": 1798671645000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2707,
+   "price": 1.2702,
    "prev": 1.2733,
-   "change": -0.0026000000000001577,
-   "changePct": -0.20419382706354808,
-   "ts": 1798671105000,
+   "change": -0.0031000000000001027,
+   "changePct": -0.2434618707296083,
+   "ts": 1798671645000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.323,
+   "price": 162.36,
    "prev": 162.684,
-   "change": -0.36099999999999,
-   "changePct": -0.221902584150863,
-   "ts": 1798671149000,
+   "change": -0.32399999999998386,
+   "changePct": -0.19915910599689204,
+   "ts": 1798671647000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.955,
+   "price": 106.957,
    "prev": 106.806,
-   "change": 0.1490000000000009,
-   "changePct": 0.13950527123944434,
-   "ts": 1798670549000,
+   "change": 0.15099999999999625,
+   "changePct": 0.14137782521580833,
+   "ts": 1798671046000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49685.17,
+   "price": 49714.86,
    "prev": 48033.723,
-   "change": 1651.4470000000001,
-   "changePct": 3.438099103831698,
-   "ts": 1798671146000,
+   "change": 1681.1370000000024,
+   "changePct": 3.4999098445898156,
+   "ts": 1798671650000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1583.78,
+   "price": 1582.78,
    "prev": 1536.2722,
-   "change": 47.50779999999986,
-   "changePct": 3.0924077126436225,
-   "ts": 1798671148000,
+   "change": 46.50779999999986,
+   "changePct": 3.0273150812726977,
+   "ts": 1798671650000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.93,
+   "price": 59.96,
    "prev": 59.27845,
-   "change": 0.6515500000000003,
-   "changePct": 1.099134677104412,
-   "ts": 1798671149000,
+   "change": 0.6815500000000014,
+   "changePct": 1.1497432878221368,
+   "ts": 1798671649000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,22 +451,22 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49685.17,
-    "price_change_percentage_24h": 3.438099103831698,
+    "current_price": 49714.86,
+    "price_change_percentage_24h": 3.4999098445898156,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1583.78,
-    "price_change_percentage_24h": 3.0924077126436225,
+    "current_price": 1582.78,
+    "price_change_percentage_24h": 3.0273150812726977,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.93,
-    "price_change_percentage_24h": 1.099134677104412,
+    "current_price": 59.96,
+    "price_change_percentage_24h": 1.1497432878221368,
     "total_volume": null
    }
   ],
@@ -564,7 +564,7 @@
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
    "pubDate": "Wed, 30 Dec 2026 19:43:41 GMT",
-   "source": "CNBC Markets",
+   "source": "CNBC Business",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
   },
   {
@@ -589,18 +589,18 @@
    "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
   },
   {
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
+   "source": "CNBC Business",
+   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+  },
+  {
    "title": "Restaurant bankruptcies hit record high in 2026",
    "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
    "pubDate": "Wed, 30 Dec 2026 17:39:28 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
-  },
-  {
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-   "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
   }
  ]
 }
