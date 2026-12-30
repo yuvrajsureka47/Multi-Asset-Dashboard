@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:30:52.632Z",
+ "generated_at": "2026-12-30T22:45:50.606Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0606,
+   "price": 1.0602,
    "prev": 1.063,
-   "change": -0.0023999999999999577,
-   "changePct": -0.22577610536217854,
-   "ts": 1798669845000,
+   "change": -0.0027999999999999137,
+   "changePct": -0.2634054562558715,
+   "ts": 1798670685000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,25 +189,25 @@
    "prev": 1.2733,
    "change": -0.0026000000000001577,
    "changePct": -0.20419382706354808,
-   "ts": 1798669845000,
+   "ts": 1798670745000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.351,
+   "price": 162.347,
    "prev": 162.684,
-   "change": -0.3329999999999984,
-   "changePct": -0.20469130338570382,
-   "ts": 1798669841000,
+   "change": -0.3369999999999891,
+   "changePct": -0.20715005778072157,
+   "ts": 1798670744000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.947,
+   "price": 106.953,
    "prev": 106.806,
-   "change": 0.14100000000000534,
-   "changePct": 0.132015055333975,
-   "ts": 1798669248000,
+   "change": 0.14700000000000557,
+   "changePct": 0.13763271726308032,
+   "ts": 1798670146000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49600.27,
+   "price": 49776.84,
    "prev": 48033.723,
-   "change": 1566.5469999999987,
-   "changePct": 3.2613482823307254,
-   "ts": 1798669848000,
+   "change": 1743.1169999999984,
+   "changePct": 3.628944189897582,
+   "ts": 1798670746000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1587.22,
+   "price": 1585.78,
    "prev": 1536.2722,
-   "change": 50.947799999999916,
-   "changePct": 3.3163263645596084,
-   "ts": 1798669847000,
+   "change": 49.50779999999986,
+   "changePct": 3.222592975385472,
+   "ts": 1798670741000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.9,
+   "price": 60.04,
    "prev": 59.27845,
-   "change": 0.6215499999999992,
-   "changePct": 1.048526066386687,
-   "ts": 1798669845000,
+   "change": 0.7615499999999997,
+   "changePct": 1.284699583069395,
+   "ts": 1798670747000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49600.27,
-    "price_change_percentage_24h": 3.2613482823307254,
+    "current_price": 49776.84,
+    "price_change_percentage_24h": 3.628944189897582,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1587.22,
-    "price_change_percentage_24h": 3.3163263645596084,
+    "current_price": 1585.78,
+    "price_change_percentage_24h": 3.222592975385472,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.9,
-    "price_change_percentage_24h": 1.048526066386687,
+    "current_price": 60.04,
+    "price_change_percentage_24h": 1.284699583069395,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.604660354257895,
-    "eth": 10.624919205811722,
-    "usdt": 9.244533243735276,
-    "usdc": 3.7693258334040136,
-    "bnb": 3.3300520570878427,
-    "xrp": 2.63516158592096,
-    "sol": 1.9598358513157628,
-    "figr_heloc": 1.6400095845241085,
-    "trx": 1.4921333020761098,
-    "zec": 0.9203873264348726
+    "btc": 54.70071954706997,
+    "eth": 10.602886134810474,
+    "usdt": 9.246882848078213,
+    "usdc": 3.768176937892516,
+    "bnb": 3.322730082221654,
+    "xrp": 2.6267087961245217,
+    "sol": 1.956691390431498,
+    "figr_heloc": 1.6303704887484936,
+    "trx": 1.490583842892645,
+    "zec": 0.9116432908869015
    }
   }
  },
@@ -564,8 +564,15 @@
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
    "pubDate": "Wed, 30 Dec 2026 19:43:41 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+  },
+  {
+   "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
+   "description": "",
+   "pubDate": "2026-12-30T22:33:45.000Z",
+   "source": "24/7 Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/1-etf-put-1-000-223345545.html"
   },
   {
    "title": "Best-Performing Country ETFs of 2026: South Korea Leads",
@@ -573,13 +580,6 @@
    "pubDate": "2026-12-30T21:47:51.000Z",
    "source": "etf.com",
    "link": "https://finance.yahoo.com/news/best-performing-country-etfs-2026-214751807.html"
-  },
-  {
-   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-   "description": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
-   "pubDate": "Wed, 30 Dec 2026 16:35:48 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
   },
   {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -592,7 +592,7 @@
    "title": "Prediction market traders are split on rate outlook for 2027",
    "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
    "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
   },
   {
