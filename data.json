@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:45:53.610Z",
+ "generated_at": "2026-12-30T00:00:52.367Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -69,9 +69,9 @@
   },
   "^N225": {
    "price": 60755.81,
-   "prev": 59947.27,
-   "change": 808.5400000000009,
-   "changePct": 1.348751994878167,
+   "prev": 60755.81,
+   "change": 0,
+   "changePct": 0,
    "ts": 1798526702000,
    "currency": "JPY",
    "exchange": "OSA"
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0629,
+   "price": 1.063,
    "prev": 1.0675,
-   "change": -0.0045999999999999375,
-   "changePct": -0.43091334894613004,
-   "ts": 1798587942000,
+   "change": -0.0044999999999999485,
+   "changePct": -0.42154566744730204,
+   "ts": 1798588842000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,24 +189,24 @@
    "prev": 1.2775,
    "change": -0.0044000000000001815,
    "changePct": -0.34442270058709834,
-   "ts": 1798587942000,
+   "ts": 1798588842000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.708,
+   "price": 162.746,
    "prev": 162.673,
-   "change": 0.03499999999999659,
-   "changePct": 0.021515555746802844,
-   "ts": 1798587944000,
+   "change": 0.0730000000000075,
+   "changePct": 0.04487530198619777,
+   "ts": 1798588848000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
    "price": 106.772,
-   "prev": 106.4,
-   "change": 0.3719999999999999,
-   "changePct": 0.34962406015037584,
+   "prev": 106.806,
+   "change": -0.033999999999991815,
+   "changePct": -0.03183341759825461,
    "ts": 1798585499000,
    "currency": "USD",
    "exchange": "NYB"
@@ -221,56 +221,56 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3554.8,
+   "price": 3552.9,
    "prev": 3564.2,
-   "change": -9.399999999999636,
-   "changePct": -0.2637337972055338,
-   "ts": 1798587347000,
+   "change": -11.299999999999727,
+   "changePct": -0.3170416923853804,
+   "ts": 1798588246000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 41.315,
+   "price": 41.285,
    "prev": 41.472,
-   "change": -0.15700000000000358,
-   "changePct": -0.3785686728395148,
-   "ts": 1798587294000,
+   "change": -0.18700000000000472,
+   "changePct": -0.4509066358024805,
+   "ts": 1798588232000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.43,
+   "price": 5.431,
    "prev": 5.4355,
-   "change": -0.0055000000000005045,
-   "changePct": -0.10118664336308536,
-   "ts": 1798587272000,
+   "change": -0.0045000000000001705,
+   "changePct": -0.08278907184251992,
+   "ts": 1798588166000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 78.63,
+   "price": 78.57,
    "prev": 78.93,
-   "change": -0.30000000000001137,
-   "changePct": -0.38008361839606153,
-   "ts": 1798587341000,
+   "change": -0.36000000000001364,
+   "changePct": -0.45610034207527383,
+   "ts": 1798588234000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 86.85,
+   "price": 86.79,
    "prev": 87.18,
-   "change": -0.3300000000000125,
-   "changePct": -0.3785271851342194,
-   "ts": 1798587109000,
+   "change": -0.39000000000000057,
+   "changePct": -0.4473503097040612,
+   "ts": 1798588229000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.798,
+   "price": 2.801,
    "prev": 2.766,
-   "change": 0.03200000000000003,
-   "changePct": 1.1569052783803335,
-   "ts": 1798587330000,
+   "change": 0.03500000000000014,
+   "changePct": 1.265365148228494,
+   "ts": 1798588236000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48034.55,
+   "price": 48033.74,
    "prev": 48965.51,
-   "change": -930.9599999999991,
-   "changePct": -1.9012566191999207,
-   "ts": 1798587950000,
+   "change": -931.7700000000041,
+   "changePct": -1.9029108447966827,
+   "ts": 1798588848000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1535.67,
+   "price": 1536.07,
    "prev": 1572.8462,
-   "change": -37.17619999999988,
-   "changePct": -2.363625890439884,
-   "ts": 1798587946000,
+   "change": -36.77620000000002,
+   "changePct": -2.3381942875279234,
+   "ts": 1798588846000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.26,
+   "price": 59.3,
    "prev": 60.013065,
-   "change": -0.7530649999999994,
-   "changePct": -1.2548350929918335,
-   "ts": 1798587947000,
+   "change": -0.7130650000000003,
+   "changePct": -1.188182939831519,
+   "ts": 1798588843000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48034.55,
-    "price_change_percentage_24h": -1.9012566191999207,
+    "current_price": 48033.74,
+    "price_change_percentage_24h": -1.9029108447966827,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1535.67,
-    "price_change_percentage_24h": -2.363625890439884,
+    "current_price": 1536.07,
+    "price_change_percentage_24h": -2.3381942875279234,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.26,
-    "price_change_percentage_24h": -1.2548350929918335,
+    "current_price": 59.3,
+    "price_change_percentage_24h": -1.188182939831519,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.260915996621286,
-    "eth": 10.547455168719813,
-    "usdt": 9.48808763405023,
-    "usdc": 3.8758970550291947,
-    "bnb": 3.3685127190042583,
-    "xrp": 2.6813260768187233,
-    "sol": 1.9863958316132018,
-    "figr_heloc": 1.6894810773433446,
-    "trx": 1.5251807443187715,
-    "hype": 0.8536900943518648
+    "btc": 54.24421797724842,
+    "eth": 10.548250285893213,
+    "usdt": 9.497585437862435,
+    "usdc": 3.8792560133380554,
+    "bnb": 3.369333580746424,
+    "xrp": 2.6817340145955764,
+    "sol": 1.9856947462719834,
+    "figr_heloc": 1.680595816856334,
+    "trx": 1.5274429804899465,
+    "hype": 0.8539112328237788
    }
   }
  },
@@ -553,6 +553,13 @@
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "pubDate": "Tue, 29 Dec 2026 23:59:49 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+  },
   {
    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
    "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
