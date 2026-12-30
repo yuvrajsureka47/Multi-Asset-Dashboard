@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:46:02.003Z",
+ "generated_at": "2026-12-30T14:00:52.780Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -41,20 +41,20 @@
    "exchange": "WCB"
   },
   "^STOXX50E": {
-   "price": 6312.62,
+   "price": 6313.57,
    "prev": 6296.88,
-   "change": 15.739999999999782,
-   "changePct": 0.2499650620624783,
-   "ts": 1798637445000,
+   "change": 16.6899999999996,
+   "changePct": 0.265051898718089,
+   "ts": 1798638345000,
    "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10958.97,
+   "price": 10958.07,
    "prev": 10945.47,
-   "change": 13.5,
-   "changePct": 0.12333869628257171,
-   "ts": 1798637456000,
+   "change": 12.600000000000364,
+   "changePct": 0.11511611653040359,
+   "ts": 1798638347000,
    "currency": "GBP",
    "exchange": "FGI"
   },
@@ -63,7 +63,7 @@
    "prev": 26493.64,
    "change": 91.42000000000189,
    "changePct": 0.34506394742286034,
-   "ts": 1798637457000,
+   "ts": 1798638348000,
    "currency": "EUR",
    "exchange": "GER"
   },
@@ -144,70 +144,70 @@
    "prev": 4.325,
    "change": -0.004999999999999893,
    "changePct": -0.11560693641618251,
-   "ts": 1798637454000,
+   "ts": 1798638344000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^FVX": {
-   "price": 4.914,
+   "price": 4.905,
    "prev": 4.896,
-   "change": 0.017999999999999794,
-   "changePct": 0.3676470588235252,
-   "ts": 1798637454000,
+   "change": 0.009000000000000341,
+   "changePct": 0.18382352941177169,
+   "ts": 1798638344000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TNX": {
-   "price": 5.089,
+   "price": 5.083,
    "prev": 5.064,
-   "change": 0.025000000000000355,
-   "changePct": 0.4936808846761524,
-   "ts": 1798637454000,
+   "change": 0.019000000000000128,
+   "changePct": 0.37519747235387296,
+   "ts": 1798638344000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TYX": {
-   "price": 5.487,
+   "price": 5.481,
    "prev": 5.46,
-   "change": 0.027000000000000135,
-   "changePct": 0.494505494505497,
-   "ts": 1798637454000,
+   "change": 0.020999999999999908,
+   "changePct": 0.38461538461538297,
+   "ts": 1798638344000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0613,
+   "price": 1.0612,
    "prev": 1.063,
-   "change": -0.0017000000000000348,
-   "changePct": -0.1599247412982159,
-   "ts": 1798638344000,
+   "change": -0.0018000000000000238,
+   "changePct": -0.16933207902163913,
+   "ts": 1798639244000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.272,
+   "price": 1.2717,
    "prev": 1.2733,
-   "change": -0.0013000000000000789,
-   "changePct": -0.10209691353177404,
-   "ts": 1798638344000,
+   "change": -0.0016000000000000458,
+   "changePct": -0.12565773973141017,
+   "ts": 1798639244000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.461,
+   "price": 162.455,
    "prev": 162.684,
-   "change": -0.22299999999998477,
-   "changePct": -0.1370755575225497,
-   "ts": 1798638357000,
+   "change": -0.228999999999985,
+   "changePct": -0.14076368911508508,
+   "ts": 1798639248000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.925,
+   "price": 106.89,
    "prev": 106.806,
-   "change": 0.11899999999999977,
-   "changePct": 0.11141696159391774,
-   "ts": 1798637758000,
+   "change": 0.08400000000000318,
+   "changePct": 0.07864726700747447,
+   "ts": 1798638648000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -221,38 +221,38 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3537.2,
+   "price": 3537.9,
    "prev": 3564.2,
-   "change": -27,
-   "changePct": -0.7575332472925201,
-   "ts": 1798637757000,
+   "change": -26.299999999999727,
+   "changePct": -0.7378934964367805,
+   "ts": 1798635882000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 40.975,
+   "price": 41.11,
    "prev": 41.472,
-   "change": -0.4969999999999999,
-   "changePct": -1.1983989197530862,
-   "ts": 1798635899000,
+   "change": -0.3620000000000019,
+   "changePct": -0.8728780864197576,
+   "ts": 1798638647000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.525,
+   "price": 5.529,
    "prev": 5.4355,
-   "change": 0.08950000000000014,
-   "changePct": 1.6465826510900585,
-   "ts": 1798637755000,
+   "change": 0.0934999999999997,
+   "changePct": 1.7201729371722878,
+   "ts": 1798638642000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 77.2,
+   "price": 76.96,
    "prev": 78.93,
-   "change": -1.730000000000004,
-   "changePct": -2.1918155327505433,
-   "ts": 1798637751000,
+   "change": -1.970000000000013,
+   "changePct": -2.4958824274673925,
+   "ts": 1798638649000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -266,11 +266,11 @@
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.778,
+   "price": 2.741,
    "prev": 2.766,
-   "change": 0.01200000000000001,
-   "changePct": 0.43383947939262507,
-   "ts": 1798635899000,
+   "change": -0.02499999999999991,
+   "changePct": -0.9038322487346315,
+   "ts": 1798638646000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48656.77,
+   "price": 48778.74,
    "prev": 48033.723,
-   "change": 623.0469999999987,
-   "changePct": 1.2971032872051136,
-   "ts": 1798638356000,
+   "change": 745.0169999999998,
+   "changePct": 1.5510290551494412,
+   "ts": 1798639249000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1576.01,
+   "price": 1579.61,
    "prev": 1536.2722,
-   "change": 39.73779999999988,
-   "changePct": 2.5866379668915362,
-   "ts": 1798638356000,
+   "change": 43.33779999999979,
+   "changePct": 2.8209714398268604,
+   "ts": 1798639244000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.29,
+   "price": 60.41,
    "prev": 59.27845,
-   "change": 1.0115499999999997,
-   "changePct": 1.7064380057170856,
-   "ts": 1798638355000,
+   "change": 1.1315499999999972,
+   "changePct": 1.9088724485879727,
+   "ts": 1798639246000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48656.77,
-    "price_change_percentage_24h": 1.2971032872051136,
+    "current_price": 48778.74,
+    "price_change_percentage_24h": 1.5510290551494412,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1576.01,
-    "price_change_percentage_24h": 2.5866379668915362,
+    "current_price": 1579.61,
+    "price_change_percentage_24h": 2.8209714398268604,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.29,
-    "price_change_percentage_24h": 1.7064380057170856,
+    "current_price": 60.41,
+    "price_change_percentage_24h": 1.9088724485879727,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.18814012162149,
-    "eth": 10.66709298500873,
-    "usdt": 9.374811871244129,
-    "usdc": 3.826717277271708,
-    "bnb": 3.3478086294811464,
-    "xrp": 2.6629590546042374,
-    "sol": 1.99138022991345,
-    "figr_heloc": 1.658559958798584,
-    "trx": 1.5072125533747986,
-    "zec": 0.9044831054385659
+    "btc": 54.21335379236649,
+    "eth": 10.68094377112765,
+    "usdt": 9.359146561284145,
+    "usdc": 3.820057489270137,
+    "bnb": 3.3456755521093964,
+    "xrp": 2.659105539064606,
+    "sol": 1.9917118195450692,
+    "figr_heloc": 1.6560703777576649,
+    "trx": 1.503873076367837,
+    "zec": 0.9022698771669618
    }
   }
  },
@@ -531,13 +531,13 @@
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 35,
+    "pct": 34,
     "inputs": 2
    },
    {
     "key": "liquidity",
     "label": "Liquidity",
-    "pct": 19,
+    "pct": 20,
     "inputs": 2
    },
    {
@@ -568,6 +568,13 @@
    "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
   },
   {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "pubDate": "Wed, 30 Dec 2026 13:48:53 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+  },
+  {
    "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
    "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
    "pubDate": "Wed, 30 Dec 2026 13:27:36 GMT",
@@ -575,11 +582,11 @@
    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-   "pubDate": "Wed, 30 Dec 2026 13:12:43 GMT",
+   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "pubDate": "Wed, 30 Dec 2026 10:13:40 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+   "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html"
   },
   {
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -587,13 +594,6 @@
    "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-   "pubDate": "Wed, 30 Dec 2026 10:13:40 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html"
   },
   {
    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
