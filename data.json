@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:45:50.606Z",
+ "generated_at": "2026-12-30T22:52:33.573Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
    "ts": 1798650000000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0602,
+   "price": 1.0601,
    "prev": 1.063,
-   "change": -0.0027999999999999137,
-   "changePct": -0.2634054562558715,
-   "ts": 1798670685000,
+   "change": -0.0028999999999999027,
+   "changePct": -0.27281279397929475,
+   "ts": 1798671105000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,25 +189,25 @@
    "prev": 1.2733,
    "change": -0.0026000000000001577,
    "changePct": -0.20419382706354808,
-   "ts": 1798670745000,
+   "ts": 1798671105000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.347,
+   "price": 162.323,
    "prev": 162.684,
-   "change": -0.3369999999999891,
-   "changePct": -0.20715005778072157,
-   "ts": 1798670744000,
+   "change": -0.36099999999999,
+   "changePct": -0.221902584150863,
+   "ts": 1798671149000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.953,
+   "price": 106.955,
    "prev": 106.806,
-   "change": 0.14700000000000557,
-   "changePct": 0.13763271726308032,
-   "ts": 1798670146000,
+   "change": 0.1490000000000009,
+   "changePct": 0.13950527123944434,
+   "ts": 1798670549000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49776.84,
+   "price": 49685.17,
    "prev": 48033.723,
-   "change": 1743.1169999999984,
-   "changePct": 3.628944189897582,
-   "ts": 1798670746000,
+   "change": 1651.4470000000001,
+   "changePct": 3.438099103831698,
+   "ts": 1798671146000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1585.78,
+   "price": 1583.78,
    "prev": 1536.2722,
-   "change": 49.50779999999986,
-   "changePct": 3.222592975385472,
-   "ts": 1798670741000,
+   "change": 47.50779999999986,
+   "changePct": 3.0924077126436225,
+   "ts": 1798671148000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.04,
+   "price": 59.93,
    "prev": 59.27845,
-   "change": 0.7615499999999997,
-   "changePct": 1.284699583069395,
-   "ts": 1798670747000,
+   "change": 0.6515500000000003,
+   "changePct": 1.099134677104412,
+   "ts": 1798671149000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49776.84,
-    "price_change_percentage_24h": 3.628944189897582,
+    "current_price": 49685.17,
+    "price_change_percentage_24h": 3.438099103831698,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1585.78,
-    "price_change_percentage_24h": 3.222592975385472,
+    "current_price": 1583.78,
+    "price_change_percentage_24h": 3.0924077126436225,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.04,
-    "price_change_percentage_24h": 1.284699583069395,
+    "current_price": 59.93,
+    "price_change_percentage_24h": 1.099134677104412,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.70071954706997,
-    "eth": 10.602886134810474,
-    "usdt": 9.246882848078213,
-    "usdc": 3.768176937892516,
-    "bnb": 3.322730082221654,
-    "xrp": 2.6267087961245217,
-    "sol": 1.956691390431498,
-    "figr_heloc": 1.6303704887484936,
-    "trx": 1.490583842892645,
-    "zec": 0.9116432908869015
+    "btc": 54.67974318947834,
+    "eth": 10.595229228564165,
+    "usdt": 9.25560288321407,
+    "usdc": 3.7727834292244786,
+    "bnb": 3.3224064801202746,
+    "xrp": 2.6277725419926536,
+    "sol": 1.956093860812504,
+    "figr_heloc": 1.6377717954703601,
+    "trx": 1.491518178042213,
+    "zec": 0.915215280752376
    }
   }
  },
@@ -589,18 +589,18 @@
    "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
   },
   {
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-   "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
-  },
-  {
    "title": "Restaurant bankruptcies hit record high in 2026",
    "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
    "pubDate": "Wed, 30 Dec 2026 17:39:28 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+  },
+  {
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
   }
  ]
 }
