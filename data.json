@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:15:51.359Z",
+ "generated_at": "2026-12-30T23:30:54.820Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -180,25 +180,25 @@
    "prev": 1.063,
    "change": -0.0029999999999998916,
    "changePct": -0.282220131702718,
-   "ts": 1798672546000,
+   "ts": 1798673441000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.27,
+   "price": 1.2701,
    "prev": 1.2733,
-   "change": -0.0033000000000000806,
-   "changePct": -0.2591690881960324,
-   "ts": 1798672546000,
+   "change": -0.0032000000000000917,
+   "changePct": -0.25131547946282035,
+   "ts": 1798673441000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.377,
+   "price": 162.391,
    "prev": 162.684,
-   "change": -0.30699999999998795,
-   "changePct": -0.18870939981804477,
-   "ts": 1798672543000,
+   "change": -0.29300000000000637,
+   "changePct": -0.1801037594354739,
+   "ts": 1798673450000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -221,11 +221,11 @@
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3537,
+   "price": 3534.5,
    "prev": 3564.2,
-   "change": -27.199999999999818,
-   "changePct": -0.763144604679867,
-   "ts": 1798667999000,
+   "change": -29.699999999999818,
+   "changePct": -0.833286572021767,
+   "ts": 1798671894000,
    "currency": "USD",
    "exchange": "CMX"
   },
@@ -234,43 +234,43 @@
    "prev": 41.472,
    "change": -0.8220000000000027,
    "changePct": -1.9820601851851916,
-   "ts": 1798667998000,
+   "ts": 1798671895000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.51,
+   "price": 5.509,
    "prev": 5.4355,
-   "change": 0.07449999999999957,
-   "changePct": 1.3706190782816587,
-   "ts": 1798667989000,
+   "change": 0.07350000000000012,
+   "changePct": 1.3522215067611096,
+   "ts": 1798671893000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 77.43,
+   "price": 77.42,
    "prev": 78.93,
-   "change": -1.5,
-   "changePct": -1.9004180919802356,
-   "ts": 1798667998000,
+   "change": -1.5100000000000051,
+   "changePct": -1.9130875459267769,
+   "ts": 1798671860000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 85.44,
+   "price": 85.46,
    "prev": 87.18,
-   "change": -1.740000000000009,
-   "changePct": -1.995870612525819,
-   "ts": 1798667998000,
+   "change": -1.720000000000013,
+   "changePct": -1.9729295710025383,
+   "ts": 1798671646000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.763,
+   "price": 2.762,
    "prev": 2.766,
-   "change": -0.0030000000000001137,
-   "changePct": -0.10845986984816028,
-   "ts": 1798667992000,
+   "change": -0.0040000000000000036,
+   "changePct": -0.1446131597975417,
+   "ts": 1798671848000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49795.92,
+   "price": 49748.29,
    "prev": 48033.723,
-   "change": 1762.1970000000001,
-   "changePct": 3.6686662826447995,
-   "ts": 1798672546000,
+   "change": 1714.5670000000027,
+   "changePct": 3.5695067817250035,
+   "ts": 1798673450000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1582.08,
+   "price": 1580.94,
    "prev": 1536.2722,
-   "change": 45.807799999999816,
-   "changePct": 2.981750239313047,
-   "ts": 1798672548000,
+   "change": 44.66779999999994,
+   "changePct": 2.907544639550201,
+   "ts": 1798673449000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.04,
+   "price": 59.93,
    "prev": 59.27845,
-   "change": 0.7615499999999997,
-   "changePct": 1.284699583069395,
-   "ts": 1798672547000,
+   "change": 0.6515500000000003,
+   "changePct": 1.099134677104412,
+   "ts": 1798673448000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49795.92,
-    "price_change_percentage_24h": 3.6686662826447995,
+    "current_price": 49748.29,
+    "price_change_percentage_24h": 3.5695067817250035,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1582.08,
-    "price_change_percentage_24h": 2.981750239313047,
+    "current_price": 1580.94,
+    "price_change_percentage_24h": 2.907544639550201,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.04,
-    "price_change_percentage_24h": 1.284699583069395,
+    "current_price": 59.93,
+    "price_change_percentage_24h": 1.099134677104412,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.725029325608,
-    "eth": 10.580146947335987,
-    "usdt": 9.24553714576033,
-    "usdc": 3.768955841713629,
-    "bnb": 3.322830640213558,
-    "xrp": 2.6290840314865784,
-    "sol": 1.9575332634708924,
-    "figr_heloc": 1.6356965988499943,
-    "trx": 1.4874485243420783,
-    "zec": 0.9141828702305076
+    "btc": 54.71188847205061,
+    "eth": 10.584232855465858,
+    "usdt": 9.240426101343473,
+    "usdc": 3.7668607173171247,
+    "bnb": 3.3197474210662166,
+    "xrp": 2.625379389419089,
+    "sol": 1.95728081330961,
+    "figr_heloc": 1.6367770261877954,
+    "trx": 1.4867342410352515,
+    "zec": 0.9210186477275473
    }
   }
  },
@@ -564,8 +564,15 @@
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
    "pubDate": "Wed, 30 Dec 2026 19:43:41 GMT",
-   "source": "CNBC Markets",
+   "source": "CNBC Business",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+  },
+  {
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+   "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
   },
   {
    "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
@@ -575,18 +582,18 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/1-etf-put-1-000-223345545.html"
   },
   {
-   "title": "Best-Performing Country ETFs of 2026: South Korea Leads",
-   "description": "",
-   "pubDate": "2026-12-30T21:47:51.000Z",
-   "source": "etf.com",
-   "link": "https://finance.yahoo.com/news/best-performing-country-etfs-2026-214751807.html"
-  },
-  {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
    "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
    "pubDate": "Wed, 30 Dec 2026 18:24:15 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+  },
+  {
+   "title": "Best-Performing Country ETFs of 2026: South Korea Leads",
+   "description": "",
+   "pubDate": "2026-12-30T21:47:51.000Z",
+   "source": "etf.com",
+   "link": "https://finance.yahoo.com/news/best-performing-country-etfs-2026-214751807.html"
   },
   {
    "title": "Restaurant bankruptcies hit record high in 2026",
