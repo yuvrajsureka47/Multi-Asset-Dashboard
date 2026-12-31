@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:45:51.682Z",
+ "generated_at": "2026-12-31T07:00:50.774Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3611.347,
+   "price": 3605.944,
    "prev": 3562.5,
-   "change": 48.84700000000021,
-   "changePct": 1.3711438596491285,
-   "ts": 1798698645000,
+   "change": 43.44399999999996,
+   "changePct": 1.219480701754385,
+   "ts": 1798699545000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25079.5,
+   "price": 25065.2,
    "prev": 25078.65,
-   "change": 0.8499999999985448,
-   "changePct": 0.0033893371453349555,
-   "ts": 1798699546000,
+   "change": -13.450000000000728,
+   "changePct": -0.05363127600568901,
+   "ts": 1798700446000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62394.9,
+   "price": 62352.9,
    "prev": 62653.45,
-   "change": -258.54999999999563,
-   "changePct": -0.41266682042249175,
-   "ts": 1798699547000,
+   "change": -300.54999999999563,
+   "changePct": -0.4797022350724432,
+   "ts": 1798700447000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1214,
+   "price": 1215.3,
    "prev": 1220.7,
-   "change": -6.7000000000000455,
-   "changePct": -0.5488654050954407,
-   "ts": 1798699546000,
+   "change": -5.400000000000091,
+   "changePct": -0.44236913246498655,
+   "ts": 1798700443000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2506.2,
+   "price": 2505,
    "prev": 2432.4,
-   "change": 73.79999999999973,
-   "changePct": 3.034040453872707,
-   "ts": 1798699546000,
+   "change": 72.59999999999991,
+   "changePct": 2.9847064627528326,
+   "ts": 1798700443000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0592,
+   "price": 1.0591,
    "prev": 1.0603,
-   "change": -0.001100000000000101,
-   "changePct": -0.10374422333302848,
-   "ts": 1798699545000,
+   "change": -0.0012000000000000899,
+   "changePct": -0.11317551636330188,
+   "ts": 1798700445000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,34 +189,34 @@
    "prev": 1.2706,
    "change": -0.0007999999999999119,
    "changePct": -0.06296237997795624,
-   "ts": 1798699545000,
+   "ts": 1798700445000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.422,
+   "price": 162.429,
    "prev": 162.378,
-   "change": 0.04400000000001114,
-   "changePct": 0.02709726687113473,
-   "ts": 1798699548000,
+   "change": 0.051000000000016144,
+   "changePct": 0.03140819569154451,
+   "ts": 1798700446000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.031,
+   "price": 107.04,
    "prev": 107,
-   "change": 0.03100000000000591,
-   "changePct": 0.028971962616827954,
-   "ts": 1798698946000,
+   "change": 0.04000000000000625,
+   "changePct": 0.0373831775700993,
+   "ts": 1798699846000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.735,
+   "price": 93.76,
    "prev": 93.675,
-   "change": 0.060000000000002274,
-   "changePct": 0.06405124099279666,
-   "ts": 1798699538000,
+   "change": 0.08500000000000796,
+   "changePct": 0.09073925807313367,
+   "ts": 1798700277000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 51120.12,
+   "price": 50865.81,
    "prev": 49941.16,
-   "change": 1178.9599999999991,
-   "changePct": 2.360698069488172,
-   "ts": 1798699546000,
+   "change": 924.6499999999942,
+   "changePct": 1.8514788202756884,
+   "ts": 1798700445000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1646.26,
+   "price": 1639.11,
    "prev": 1594.5442,
-   "change": 51.715799999999945,
-   "changePct": 3.24329673645923,
-   "ts": 1798699545000,
+   "change": 44.565799999999854,
+   "changePct": 2.7948927348642862,
+   "ts": 1798700446000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.29,
+   "price": 60.9,
    "prev": 60.36486,
-   "change": 0.925139999999999,
-   "changePct": 1.53258037871702,
-   "ts": 1798699546000,
+   "change": 0.5351399999999984,
+   "changePct": 0.8865091379322313,
+   "ts": 1798700446000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 51120.12,
-    "price_change_percentage_24h": 2.360698069488172,
+    "current_price": 50865.81,
+    "price_change_percentage_24h": 1.8514788202756884,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1646.26,
-    "price_change_percentage_24h": 3.24329673645923,
+    "current_price": 1639.11,
+    "price_change_percentage_24h": 2.7948927348642862,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.29,
-    "price_change_percentage_24h": 1.53258037871702,
+    "current_price": 60.9,
+    "price_change_percentage_24h": 0.8865091379322313,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.901191592131305,
-    "eth": 10.754602154861669,
-    "usdt": 9.02977036728462,
-    "usdc": 3.6783975525676915,
-    "bnb": 3.3387759806577115,
-    "xrp": 2.61215414567546,
-    "sol": 1.953315657814797,
-    "figr_heloc": 1.590090465591593,
-    "trx": 1.4517477521701287,
-    "zec": 0.9594949700144328
+    "btc": 54.88580272430607,
+    "eth": 10.741587504944837,
+    "usdt": 9.050650439326724,
+    "usdc": 3.6864717681622374,
+    "bnb": 3.3397499653258977,
+    "xrp": 2.6122895444257463,
+    "sol": 1.9505609603344372,
+    "figr_heloc": 1.5958624387018807,
+    "trx": 1.455305408844077,
+    "zec": 0.9510252181787403
    }
   }
  },
@@ -568,18 +568,18 @@
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
   },
   {
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Trump signs legislation to ban Chinese cars from US market",
    "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
    "pubDate": "Thu, 31 Dec 2026 05:26:06 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-   "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
