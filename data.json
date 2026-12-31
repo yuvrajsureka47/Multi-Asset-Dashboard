@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:15:48.813Z",
+ "generated_at": "2026-12-31T03:30:57.413Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -77,20 +77,20 @@
    "exchange": "OSA"
   },
   "^HSI": {
-   "price": 22679.91,
+   "price": 22669.78,
    "prev": 22723.81,
-   "change": -43.900000000001455,
-   "changePct": -0.19318943434222277,
-   "ts": 1798686042000,
+   "change": -54.030000000002474,
+   "changePct": -0.23776822636698017,
+   "ts": 1798686952000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3594.454,
+   "price": 3590.8828,
    "prev": 3583.5686,
-   "change": 10.885400000000118,
-   "changePct": 0.3037586611290242,
-   "ts": 1798686040000,
+   "change": 7.314199999999801,
+   "changePct": 0.20410380870062877,
+   "ts": 1798686950000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -180,97 +180,97 @@
    "prev": 1.0603,
    "change": -0.00029999999999996696,
    "changePct": -0.028293879090820238,
-   "ts": 1798686885000,
+   "ts": 1798687846000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2699,
+   "price": 1.27,
    "prev": 1.2706,
-   "change": -0.0006999999999999229,
-   "changePct": -0.0550920824807117,
-   "ts": 1798686885000,
+   "change": -0.0005999999999999339,
+   "changePct": -0.04722178498346717,
+   "ts": 1798687846000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.387,
+   "price": 162.343,
    "prev": 162.378,
-   "change": 0.009000000000014552,
-   "changePct": 0.005542622769103297,
-   "ts": 1798686945000,
+   "change": -0.03499999999999659,
+   "changePct": -0.02155464410203143,
+   "ts": 1798687854000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.98,
+   "price": 106.969,
    "prev": 107,
-   "change": -0.01999999999999602,
-   "changePct": -0.01869158878504301,
-   "ts": 1798686343000,
+   "change": -0.03100000000000591,
+   "changePct": -0.028971962616827954,
+   "ts": 1798687253000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.675,
+   "price": 93.83,
    "prev": 93.675,
-   "change": 0,
-   "changePct": 0,
-   "ts": 1798684582000,
+   "change": 0.15500000000000114,
+   "changePct": 0.165465705898053,
+   "ts": 1798687851000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3541.7,
+   "price": 3580.3,
    "prev": 3564.2,
-   "change": -22.5,
-   "changePct": -0.6312777060771001,
-   "ts": 1798682698000,
+   "change": 16.100000000000364,
+   "changePct": 0.45171426968184625,
+   "ts": 1798686298000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 40.66,
+   "price": 41.815,
    "prev": 41.472,
-   "change": -0.8120000000000047,
-   "changePct": -1.957947530864209,
-   "ts": 1798682695000,
+   "change": 0.3429999999999964,
+   "changePct": 0.8270640432098679,
+   "ts": 1798686298000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.527,
+   "price": 6.101,
    "prev": 5.4355,
-   "change": 0.09149999999999991,
-   "changePct": 1.6833777941311732,
-   "ts": 1798682697000,
+   "change": 0.6654999999999998,
+   "changePct": 12.2435838469322,
+   "ts": 1798686299000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 78.49,
+   "price": 78.88,
    "prev": 78.93,
-   "change": -0.44000000000001194,
-   "changePct": -0.5574559736475508,
-   "ts": 1798682696000,
+   "change": -0.05000000000001137,
+   "changePct": -0.06334726973268892,
+   "ts": 1798686297000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 86.5,
+   "price": 86.97,
    "prev": 87.18,
-   "change": -0.6800000000000068,
-   "changePct": -0.7799954117917031,
-   "ts": 1798682670000,
+   "change": -0.21000000000000796,
+   "changePct": -0.24088093599450325,
+   "ts": 1798686273000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.763,
+   "price": 2.761,
    "prev": 2.766,
-   "change": -0.0030000000000001137,
-   "changePct": -0.10845986984816028,
-   "ts": 1798682683000,
+   "change": -0.004999999999999893,
+   "changePct": -0.18076644974692313,
+   "ts": 1798686297000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -351,7 +351,7 @@
    "prev": 2175,
    "change": -15,
    "changePct": -0.6896551724137931,
-   "ts": 1798685724000,
+   "ts": 1798686644000,
    "currency": "TWD",
    "exchange": "TAI"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50764.96,
+   "price": 50800.39,
    "prev": 49941.16,
-   "change": 823.7999999999956,
-   "changePct": 1.6495411800606867,
-   "ts": 1798686944000,
+   "change": 859.2299999999959,
+   "changePct": 1.7204846663553586,
+   "ts": 1798687852000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1639.26,
+   "price": 1637.93,
    "prev": 1594.5442,
-   "change": 44.715799999999945,
-   "changePct": 2.804299811820829,
-   "ts": 1798686943000,
+   "change": 43.38580000000002,
+   "changePct": 2.7208903961395374,
+   "ts": 1798687851000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.16,
+   "price": 61.2,
    "prev": 60.36486,
-   "change": 0.7951399999999964,
-   "changePct": 1.31722329845542,
-   "ts": 1798686942000,
+   "change": 0.8351400000000027,
+   "changePct": 1.3834870154589982,
+   "ts": 1798687853000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50764.96,
-    "price_change_percentage_24h": 1.6495411800606867,
+    "current_price": 50800.39,
+    "price_change_percentage_24h": 1.7204846663553586,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1639.26,
-    "price_change_percentage_24h": 2.804299811820829,
+    "current_price": 1637.93,
+    "price_change_percentage_24h": 2.7208903961395374,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.16,
-    "price_change_percentage_24h": 1.31722329845542,
+    "current_price": 61.2,
+    "price_change_percentage_24h": 1.3834870154589982,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.808872718922515,
-    "eth": 10.773858995069887,
-    "usdt": 9.080200632354055,
-    "usdc": 3.7007941582235215,
-    "bnb": 3.3381707897053414,
-    "xrp": 2.621049387841083,
-    "sol": 1.9598045902320924,
-    "figr_heloc": 1.5978406086253067,
-    "trx": 1.4626178611237928,
-    "zec": 0.9088206533091037
+    "btc": 54.82979429448115,
+    "eth": 10.75315772663836,
+    "usdt": 9.07859860847007,
+    "usdc": 3.7002752511479198,
+    "bnb": 3.341399733626793,
+    "xrp": 2.621287914831923,
+    "sol": 1.959541386555884,
+    "figr_heloc": 1.5961905558889835,
+    "trx": 1.4620973735243439,
+    "zec": 0.9058312489726174
    }
   }
  },
@@ -525,13 +525,13 @@
    {
     "key": "growth",
     "label": "Growth",
-    "pct": 11,
+    "pct": 16,
     "inputs": 2
    },
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 34,
+    "pct": 35,
     "inputs": 2
    },
    {
@@ -561,6 +561,13 @@
    "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
   },
   {
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "description": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+   "pubDate": "Thu, 31 Dec 2026 03:26:20 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+  },
+  {
    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
    "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
@@ -585,7 +592,7 @@
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
    "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
    "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
-   "source": "CNBC Markets",
+   "source": "CNBC Business",
    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
   },
   {
