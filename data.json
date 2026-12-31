@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:00:46.388Z",
+ "generated_at": "2026-12-31T23:15:46.589Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -203,11 +203,11 @@
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.449,
+   "price": 107.447,
    "prev": 107,
-   "change": 0.44899999999999807,
-   "changePct": 0.41962616822429727,
-   "ts": 1798757281000,
+   "change": 0.44700000000000273,
+   "changePct": 0.4177570093457969,
+   "ts": 1798758003000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49457.9,
+   "price": 49258.14,
    "prev": 49941.16,
-   "change": -483.26000000000204,
-   "changePct": -0.9676587408061846,
-   "ts": 1798758040000,
+   "change": -683.0200000000041,
+   "changePct": -1.3676494498726182,
+   "ts": 1798758939000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1602.42,
+   "price": 1596.3,
    "prev": 1594.5442,
-   "change": 7.875800000000027,
-   "changePct": 0.4939217112953047,
-   "ts": 1798758041000,
+   "change": 1.7557999999999083,
+   "changePct": 0.1101129714685807,
+   "ts": 1798758940000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.96,
+   "price": 59.74,
    "prev": 60.36486,
-   "change": -0.40485999999999933,
-   "changePct": -0.6706882116516122,
-   "ts": 1798758039000,
+   "change": -0.6248599999999982,
+   "changePct": -1.035138655171234,
+   "ts": 1798758939000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49457.9,
-    "price_change_percentage_24h": -0.9676587408061846,
+    "current_price": 49258.14,
+    "price_change_percentage_24h": -1.3676494498726182,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1602.42,
-    "price_change_percentage_24h": 0.4939217112953047,
+    "current_price": 1596.3,
+    "price_change_percentage_24h": 0.1101129714685807,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.96,
-    "price_change_percentage_24h": -0.6706882116516122,
+    "current_price": 59.74,
+    "price_change_percentage_24h": -1.035138655171234,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.52136119423766,
-    "eth": 10.746351004798857,
-    "usdt": 9.248739661920444,
-    "usdc": 3.75865269237733,
-    "bnb": 3.33671473492563,
-    "xrp": 2.585583455502946,
-    "sol": 1.9622938972228765,
-    "figr_heloc": 1.6249909718990545,
-    "trx": 1.4866041633500293,
-    "zec": 0.9545428759705458
+    "btc": 54.44309282981891,
+    "eth": 10.725305650972212,
+    "usdt": 9.296365963210178,
+    "usdc": 3.778244437745785,
+    "bnb": 3.338941533196835,
+    "xrp": 2.585473713192904,
+    "sol": 1.9587492460366271,
+    "figr_heloc": 1.636263775969618,
+    "trx": 1.4944702098623541,
+    "zec": 0.9499878971355202
    }
   }
  },
@@ -575,13 +575,6 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
   },
   {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-  },
-  {
    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
    "description": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
    "pubDate": "Thu, 31 Dec 2026 17:45:33 GMT",
@@ -589,18 +582,11 @@
    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
   },
   {
-   "title": "Energy investing outlook for 2027: Four themes to watch",
-   "description": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-   "pubDate": "Thu, 31 Dec 2026 17:02:05 GMT",
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
-  },
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "pubDate": "Thu, 31 Dec 2026 17:03:21 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   }
  ]
 }
