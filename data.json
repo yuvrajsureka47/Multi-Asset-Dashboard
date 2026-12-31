@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:15:52.008Z",
+ "generated_at": "2026-12-31T00:30:50.069Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -180,25 +180,25 @@
    "prev": 1.0603,
    "change": -0.00019999999999997797,
    "changePct": -0.01886258606054682,
-   "ts": 1798676142000,
+   "ts": 1798677042000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2699,
+   "price": 1.27,
    "prev": 1.2706,
-   "change": -0.0006999999999999229,
-   "changePct": -0.0550920824807117,
-   "ts": 1798676142000,
+   "change": -0.0005999999999999339,
+   "changePct": -0.04722178498346717,
+   "ts": 1798677042000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.421,
+   "price": 162.36,
    "prev": 162.378,
-   "change": 0.043000000000006366,
-   "changePct": 0.02648141989678797,
-   "ts": 1798676145000,
+   "change": -0.01799999999997226,
+   "changePct": -0.011085245538171588,
+   "ts": 1798677046000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -213,64 +213,64 @@
   },
   "USDINR=X": {
    "price": 93.675,
-   "prev": 93.567,
-   "change": 0.10800000000000409,
-   "changePct": 0.11542531020552556,
+   "prev": 93.675,
+   "change": 0,
+   "changePct": 0,
    "ts": 1798665983000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3534.5,
+   "price": 3530.1,
    "prev": 3564.2,
-   "change": -29.699999999999818,
-   "changePct": -0.833286572021767,
-   "ts": 1798671894000,
+   "change": -34.09999999999991,
+   "changePct": -0.9567364345435135,
+   "ts": 1798675499000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 40.65,
+   "price": 40.565,
    "prev": 41.472,
-   "change": -0.8220000000000027,
-   "changePct": -1.9820601851851916,
-   "ts": 1798671895000,
+   "change": -0.9070000000000036,
+   "changePct": -2.1870177469135887,
+   "ts": 1798675491000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 5.509,
+   "price": 5.506,
    "prev": 5.4355,
-   "change": 0.07350000000000012,
-   "changePct": 1.3522215067611096,
-   "ts": 1798671893000,
+   "change": 0.07050000000000001,
+   "changePct": 1.2970287921994297,
+   "ts": 1798675462000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 77.42,
+   "price": 77.24,
    "prev": 78.93,
-   "change": -1.5100000000000051,
-   "changePct": -1.9130875459267769,
-   "ts": 1798671860000,
+   "change": -1.690000000000012,
+   "changePct": -2.1411377169644137,
+   "ts": 1798675497000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 85.46,
+   "price": 85.3,
    "prev": 87.18,
-   "change": -1.720000000000013,
-   "changePct": -1.9729295710025383,
-   "ts": 1798671646000,
+   "change": -1.8800000000000097,
+   "changePct": -2.1564579031888154,
+   "ts": 1798675485000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.762,
+   "price": 2.765,
    "prev": 2.766,
-   "change": -0.0040000000000000036,
-   "changePct": -0.1446131597975417,
-   "ts": 1798671848000,
+   "change": -0.0009999999999998899,
+   "changePct": -0.03615328994938141,
+   "ts": 1798675488000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50002.48,
+   "price": 50718.02,
    "prev": 49941.16,
-   "change": 61.31999999999971,
-   "changePct": 0.12278449279111599,
-   "ts": 1798676145000,
+   "change": 776.8599999999933,
+   "changePct": 1.5555505719130138,
+   "ts": 1798677044000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1597.81,
+   "price": 1615.31,
    "prev": 1594.5442,
-   "change": 3.2657999999998992,
-   "changePct": 0.20481087949772098,
-   "ts": 1798676146000,
+   "change": 20.7657999999999,
+   "changePct": 1.3023031910937244,
+   "ts": 1798677042000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.32,
+   "price": 61.01,
    "prev": 60.36486,
-   "change": -0.0448599999999999,
-   "changePct": -0.0743147586195013,
-   "ts": 1798676148000,
+   "change": 0.6451399999999978,
+   "changePct": 1.0687343596920424,
+   "ts": 1798677046000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50002.48,
-    "price_change_percentage_24h": 0.12278449279111599,
+    "current_price": 50718.02,
+    "price_change_percentage_24h": 1.5555505719130138,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1597.81,
-    "price_change_percentage_24h": 0.20481087949772098,
+    "current_price": 1615.31,
+    "price_change_percentage_24h": 1.3023031910937244,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.32,
-    "price_change_percentage_24h": -0.0743147586195013,
+    "current_price": 61.01,
+    "price_change_percentage_24h": 1.0687343596920424,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.77083110514758,
-    "eth": 10.637303938226832,
-    "usdt": 9.214406649744022,
-    "usdc": 3.7576504030631273,
-    "bnb": 3.316462679070522,
-    "xrp": 2.622359226005031,
-    "sol": 1.9601592848265423,
-    "figr_heloc": 1.5888343786063197,
-    "trx": 1.4804105534606042,
-    "zec": 0.9016061236129651
+    "btc": 54.81153752026591,
+    "eth": 10.62835009981493,
+    "usdt": 9.197068828069412,
+    "usdc": 3.7509417129026263,
+    "bnb": 3.315907225962507,
+    "xrp": 2.624114559446931,
+    "sol": 1.958701150310272,
+    "figr_heloc": 1.586563875602619,
+    "trx": 1.4781197963565433,
+    "zec": 0.9032724574359016
    }
   }
  },
@@ -554,6 +554,13 @@
  },
  "news": [
   {
+   "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "description": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+   "pubDate": "Thu, 31 Dec 2026 00:24:13 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+  },
+  {
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
    "pubDate": "Wed, 30 Dec 2026 19:43:41 GMT",
@@ -564,15 +571,8 @@
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
    "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
    "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
-   "source": "CNBC Business",
-   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
-  },
-  {
-   "title": "Google says the Gemini hack was material. It hasn’t said why",
-   "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-   "pubDate": "Wed, 30 Dec 2026 18:24:15 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
   },
   {
    "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
@@ -592,7 +592,7 @@
    "title": "Prediction market traders are split on rate outlook for 2027",
    "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
    "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
   }
  ]
