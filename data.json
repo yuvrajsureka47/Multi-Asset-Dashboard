@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:46:04.792Z",
+ "generated_at": "2026-12-31T12:00:54.913Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,16 +45,16 @@
    "prev": 6296.88,
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
-   "ts": 1798716660000,
-   "currency": "USD",
+   "ts": 1798717545000,
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10946.6,
+   "price": 10952.4,
    "prev": 10948.63,
-   "change": -2.029999999998836,
-   "changePct": -0.01854113254351308,
-   "ts": 1798716659000,
+   "change": 3.7700000000004366,
+   "changePct": 0.034433531866548024,
+   "ts": 1798717549000,
    "currency": "GBP",
    "exchange": "FGI"
   },
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0591,
+   "price": 1.059,
    "prev": 1.0603,
-   "change": -0.0012000000000000899,
-   "changePct": -0.11317551636330188,
-   "ts": 1798717541000,
+   "change": -0.0013000000000000789,
+   "changePct": -0.1226068093935753,
+   "ts": 1798718441000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,25 +189,25 @@
    "prev": 1.2706,
    "change": 0.0004999999999999449,
    "changePct": 0.03935148748622265,
-   "ts": 1798717541000,
+   "ts": 1798718441000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.505,
+   "price": 162.516,
    "prev": 162.378,
-   "change": 0.12700000000000955,
-   "changePct": 0.0782125657416704,
-   "ts": 1798717561000,
+   "change": 0.13800000000000523,
+   "changePct": 0.0849868824594497,
+   "ts": 1798718450000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.976,
+   "price": 107.057,
    "prev": 107,
-   "change": -0.02400000000000091,
-   "changePct": -0.022429906542056927,
-   "ts": 1798716960000,
+   "change": 0.05700000000000216,
+   "changePct": 0.0532710280373852,
+   "ts": 1798717850000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 51027.53,
+   "price": 50946.61,
    "prev": 49941.16,
-   "change": 1086.3699999999953,
-   "changePct": 2.1752998929139715,
-   "ts": 1798717559000,
+   "change": 1005.4499999999971,
+   "changePct": 2.013269215212456,
+   "ts": 1798718450000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1639.52,
+   "price": 1637.72,
    "prev": 1594.5442,
-   "change": 44.975799999999936,
-   "changePct": 2.820605411878826,
-   "ts": 1798717561000,
+   "change": 43.17579999999998,
+   "changePct": 2.707720488400383,
+   "ts": 1798718446000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 60.36486,
    "change": 0.9051400000000029,
    "changePct": 1.4994485202152428,
-   "ts": 1798717562000,
+   "ts": 1798718449000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 51027.53,
-    "price_change_percentage_24h": 2.1752998929139715,
+    "current_price": 50946.61,
+    "price_change_percentage_24h": 2.013269215212456,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1639.52,
-    "price_change_percentage_24h": 2.820605411878826,
+    "current_price": 1637.72,
+    "price_change_percentage_24h": 2.707720488400383,
     "total_volume": null
    },
    {
@@ -472,16 +472,16 @@
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.918342372046155,
-    "eth": 10.726909553496563,
-    "usdt": 9.048961874631004,
-    "usdc": 3.6831989790218547,
-    "bnb": 3.333915869175367,
-    "xrp": 2.588223801639076,
-    "sol": 1.9537542124576743,
-    "figr_heloc": 1.5921606404613389,
-    "trx": 1.4552803850184985,
-    "zec": 0.967201196230285
+    "btc": 54.90569689391497,
+    "eth": 10.729234520927669,
+    "usdt": 9.052460072271936,
+    "usdc": 3.684475692062362,
+    "bnb": 3.334971206232588,
+    "xrp": 2.587001167943073,
+    "sol": 1.9569679293576911,
+    "figr_heloc": 1.5921147044682515,
+    "trx": 1.4558304556190709,
+    "zec": 0.9641809761981106
    }
   }
  },
@@ -502,7 +502,7 @@
     "key": "volatility",
     "label": "Market Volatility",
     "score": 83,
-    "detail": "VIX 17.7 vs 21.2 50-day average"
+    "detail": "VIX 17.8 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
@@ -559,13 +559,6 @@
    "pubDate": "Thu, 31 Dec 2026 10:34:24 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-  },
-  {
-   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "description": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-   "pubDate": "Thu, 31 Dec 2026 06:00:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
   },
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
