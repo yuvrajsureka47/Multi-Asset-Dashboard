@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:30:45.030Z",
+ "generated_at": "2026-12-31T10:40:56.405Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,16 +45,16 @@
    "prev": 6296.88,
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
-   "ts": 1798712130000,
-   "currency": "USD",
+   "ts": 1798712745000,
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10952.71,
+   "price": 10953.92,
    "prev": 10948.63,
-   "change": 4.079999999999927,
-   "changePct": 0.0372649363436332,
-   "ts": 1798712139000,
+   "change": 5.290000000000873,
+   "changePct": 0.04831654736712149,
+   "ts": 1798712752000,
    "currency": "GBP",
    "exchange": "FGI"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0597,
+   "price": 1.0601,
    "prev": 1.0603,
-   "change": -0.0005999999999999339,
-   "changePct": -0.056587758181640475,
-   "ts": 1798712984000,
+   "change": -0.00019999999999997797,
+   "changePct": -0.01886258606054682,
+   "ts": 1798713644000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2713,
+   "price": 1.2718,
    "prev": 1.2706,
-   "change": 0.000700000000000145,
-   "changePct": 0.05509208248072918,
-   "ts": 1798712984000,
+   "change": 0.0012000000000000899,
+   "changePct": 0.09444356996695183,
+   "ts": 1798713644000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.525,
+   "price": 162.524,
    "prev": 162.378,
-   "change": 0.14700000000001978,
-   "changePct": 0.090529505228553,
-   "ts": 1798713039000,
+   "change": 0.146000000000015,
+   "changePct": 0.08991365825420625,
+   "ts": 1798713651000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.997,
+   "price": 107.013,
    "prev": 107,
-   "change": -0.0030000000000001137,
-   "changePct": -0.002803738317757116,
-   "ts": 1798712440000,
+   "change": 0.01300000000000523,
+   "changePct": 0.012149532710285262,
+   "ts": 1798713051000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50755.85,
+   "price": 50887.8,
    "prev": 49941.16,
-   "change": 814.689999999995,
-   "changePct": 1.6312997135028402,
-   "ts": 1798713040000,
+   "change": 946.6399999999994,
+   "changePct": 1.8955106369175232,
+   "ts": 1798713650000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1631.03,
+   "price": 1632.21,
    "prev": 1594.5442,
-   "change": 36.48579999999993,
-   "changePct": 2.2881648561388217,
-   "ts": 1798713039000,
+   "change": 37.66579999999999,
+   "changePct": 2.3621671948635847,
+   "ts": 1798713650000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.6,
+   "price": 60.76,
    "prev": 60.36486,
-   "change": 0.23514000000000124,
-   "changePct": 0.38953126040547636,
-   "ts": 1798713040000,
+   "change": 0.3951399999999978,
+   "changePct": 0.6545861284197426,
+   "ts": 1798713648000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50755.85,
-    "price_change_percentage_24h": 1.6312997135028402,
+    "current_price": 50887.8,
+    "price_change_percentage_24h": 1.8955106369175232,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1631.03,
-    "price_change_percentage_24h": 2.2881648561388217,
+    "current_price": 1632.21,
+    "price_change_percentage_24h": 2.3621671948635847,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.6,
-    "price_change_percentage_24h": 0.38953126040547636,
+    "current_price": 60.76,
+    "price_change_percentage_24h": 0.6545861284197426,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.8792456655939,
-    "eth": 10.709944892284755,
-    "usdt": 9.080354800085736,
-    "usdc": 3.695855454092576,
-    "bnb": 3.3359344997564073,
-    "xrp": 2.590128913431573,
-    "sol": 1.9411986823178726,
-    "figr_heloc": 1.597834392922946,
-    "trx": 1.4595289796279929,
-    "zec": 0.9649497611142508
+    "btc": 54.84371555529462,
+    "eth": 10.712412854690264,
+    "usdt": 9.09521020006119,
+    "usdc": 3.701543374907491,
+    "bnb": 3.3350209722355015,
+    "xrp": 2.5897129462801134,
+    "sol": 1.9424763363532611,
+    "figr_heloc": 1.598764275408295,
+    "trx": 1.4614123102552696,
+    "zec": 0.9652835775577366
    }
   }
  },
@@ -554,9 +554,9 @@
  },
  "news": [
   {
-   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "pubDate": "Thu, 31 Dec 2026 08:40:01 GMT",
+   "pubDate": "Thu, 31 Dec 2026 10:34:24 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
