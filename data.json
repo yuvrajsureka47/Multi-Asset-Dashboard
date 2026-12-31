@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:45:50.574Z",
+ "generated_at": "2026-12-31T09:00:53.282Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,16 +45,16 @@
    "prev": 6296.88,
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
-   "ts": 1798705845000,
-   "currency": "USD",
+   "ts": 1798706745000,
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10961.71,
+   "price": 10952.58,
    "prev": 10948.63,
-   "change": 13.079999999999927,
-   "changePct": 0.11946700180753143,
-   "ts": 1798705845000,
+   "change": 3.9500000000007276,
+   "changePct": 0.036077573175828645,
+   "ts": 1798706749000,
    "currency": "GBP",
    "exchange": "FGI"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25184.7,
+   "price": 25191.4,
    "prev": 25274.8,
-   "change": -90.09999999999854,
-   "changePct": -0.3564815547501802,
-   "ts": 1798706746000,
+   "change": -83.39999999999782,
+   "changePct": -0.3299729374713067,
+   "ts": 1798707648000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62635.25,
+   "price": 62687,
    "prev": 62849.8,
-   "change": -214.5500000000029,
-   "changePct": -0.34136942360994454,
-   "ts": 1798706746000,
+   "change": -162.8000000000029,
+   "changePct": -0.25903025944394875,
+   "ts": 1798707649000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1221.1,
+   "price": 1221,
    "prev": 1220.7,
-   "change": 0.3999999999998636,
-   "changePct": 0.03276808388628357,
-   "ts": 1798706746000,
+   "change": 0.2999999999999545,
+   "changePct": 0.024576062914717336,
+   "ts": 1798707645000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2505.9,
+   "price": 2504.8,
    "prev": 2432.4,
-   "change": 73.5,
-   "changePct": 3.0217069560927476,
-   "ts": 1798706746000,
+   "change": 72.40000000000009,
+   "changePct": 2.976484130899527,
+   "ts": 1798707645000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -176,47 +176,47 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.058,
+   "price": 1.0589,
    "prev": 1.0603,
-   "change": -0.0022999999999999687,
-   "changePct": -0.21691973969630943,
-   "ts": 1798706742000,
+   "change": -0.0014000000000000679,
+   "changePct": -0.13203810242384872,
+   "ts": 1798707642000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.269,
+   "price": 1.2701,
    "prev": 1.2706,
-   "change": -0.0016000000000000458,
-   "changePct": -0.12592475995592994,
-   "ts": 1798706742000,
+   "change": -0.0004999999999999449,
+   "changePct": -0.03935148748622265,
+   "ts": 1798707642000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.556,
+   "price": 162.529,
    "prev": 162.378,
-   "change": 0.1780000000000257,
-   "changePct": 0.1096207614332149,
-   "ts": 1798706746000,
+   "change": 0.15100000000001046,
+   "changePct": 0.09299289312592253,
+   "ts": 1798707650000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.172,
+   "price": 107.131,
    "prev": 107,
-   "change": 0.17199999999999704,
-   "changePct": 0.1607476635513991,
-   "ts": 1798706146000,
+   "change": 0.13100000000000023,
+   "changePct": 0.1224299065420563,
+   "ts": 1798707047000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.687,
+   "price": 93.695,
    "prev": 93.675,
-   "change": 0.012000000000000455,
-   "changePct": 0.012810248198559334,
-   "ts": 1798706697000,
+   "change": 0.01999999999999602,
+   "changePct": 0.0213504136642605,
+   "ts": 1798707624000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50997.11,
+   "price": 50910.99,
    "prev": 49941.16,
-   "change": 1055.949999999997,
-   "changePct": 2.114388212047932,
-   "ts": 1798706745000,
+   "change": 969.8299999999945,
+   "changePct": 1.9419452812069131,
+   "ts": 1798707646000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1636.42,
+   "price": 1633.58,
    "prev": 1594.5442,
-   "change": 41.87580000000003,
-   "changePct": 2.626192488110397,
-   "ts": 1798706748000,
+   "change": 39.03579999999988,
+   "changePct": 2.448085164399951,
+   "ts": 1798707646000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.88,
+   "price": 60.66,
    "prev": 60.36486,
-   "change": 0.5151400000000024,
-   "changePct": 0.853377279430454,
-   "ts": 1798706737000,
+   "change": 0.2951399999999964,
+   "changePct": 0.48892683591082026,
+   "ts": 1798707648000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,45 +451,45 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50997.11,
-    "price_change_percentage_24h": 2.114388212047932,
+    "current_price": 50910.99,
+    "price_change_percentage_24h": 1.9419452812069131,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1636.42,
-    "price_change_percentage_24h": 2.626192488110397,
+    "current_price": 1633.58,
+    "price_change_percentage_24h": 2.448085164399951,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.88,
-    "price_change_percentage_24h": 0.853377279430454,
+    "current_price": 60.66,
+    "price_change_percentage_24h": 0.48892683591082026,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.95006270574694,
-    "eth": 10.712472700444694,
-    "usdt": 9.047117930855354,
-    "usdc": 3.6821436556494627,
-    "bnb": 3.3368848532771245,
-    "xrp": 2.6023463610547757,
-    "sol": 1.942808150036487,
-    "figr_heloc": 1.5897563055399972,
-    "trx": 1.4524285796530418,
-    "zec": 0.9576240813781554
+    "btc": 54.92200824615734,
+    "eth": 10.70755428524742,
+    "usdt": 9.062409410119633,
+    "usdc": 3.688152195321949,
+    "bnb": 3.3373765716164803,
+    "xrp": 2.6021959455710904,
+    "sol": 1.941862069214226,
+    "figr_heloc": 1.595393351253377,
+    "trx": 1.4552746971641077,
+    "zec": 0.9560846283378878
    }
   }
  },
  "sentiment": {
-  "composite": 45,
-  "label": "Neutral",
-  "band": "neutral",
-  "color": "var(--gold)",
+  "composite": 44,
+  "label": "Fear",
+  "band": "fear",
+  "color": "#ff7a35",
   "coverage": 4,
   "components": [
    {
@@ -501,8 +501,8 @@
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 85,
-    "detail": "VIX 17.6 vs 21.2 50-day average"
+    "score": 83,
+    "detail": "VIX 17.8 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 71,
+    "pct": 72,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 71,
+  "leading_pct": 72,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -563,7 +563,7 @@
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
    "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "pubDate": "Thu, 31 Dec 2026 08:44:04 GMT",
+   "pubDate": "Thu, 31 Dec 2026 08:58:57 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
   },
