@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:30:50.985Z",
+ "generated_at": "2026-12-31T23:45:47.315Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49163.44,
+   "price": 49224.16,
    "prev": 49941.16,
-   "change": -777.7200000000012,
-   "changePct": -1.557272598393792,
-   "ts": 1798759847000,
+   "change": -717,
+   "changePct": -1.435689519426461,
+   "ts": 1798760741000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1594.47,
+   "price": 1594.72,
    "prev": 1594.5442,
-   "change": -0.07420000000001892,
-   "changePct": -0.00465336740116824,
-   "ts": 1798759845000,
+   "change": 0.17579999999998108,
+   "changePct": 0.01102509419306038,
+   "ts": 1798760743000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.62,
+   "price": 59.59,
    "prev": 60.36486,
-   "change": -0.7448600000000027,
-   "changePct": -1.2339298061819455,
-   "ts": 1798759844000,
+   "change": -0.7748599999999968,
+   "changePct": -1.2836275939346116,
+   "ts": 1798760740000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49163.44,
-    "price_change_percentage_24h": -1.557272598393792,
+    "current_price": 49224.16,
+    "price_change_percentage_24h": -1.435689519426461,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1594.47,
-    "price_change_percentage_24h": -0.00465336740116824,
+    "current_price": 1594.72,
+    "price_change_percentage_24h": 0.01102509419306038,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.62,
-    "price_change_percentage_24h": -1.2339298061819455,
+    "current_price": 59.59,
+    "price_change_percentage_24h": -1.2836275939346116,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.44405187530944,
-    "eth": 10.722411576193377,
-    "usdt": 9.29636808757206,
-    "usdc": 3.7779934064244824,
-    "bnb": 3.340876950243969,
-    "xrp": 2.584574174378203,
-    "sol": 1.958971903542929,
-    "figr_heloc": 1.6416431603187664,
-    "trx": 1.494393410428734,
-    "zec": 0.950032367298335
+    "btc": 54.43064614942597,
+    "eth": 10.719669653473995,
+    "usdt": 9.303719302797074,
+    "usdc": 3.7843436255175473,
+    "bnb": 3.338539241225802,
+    "xrp": 2.5862881135234495,
+    "sol": 1.9556669804956943,
+    "figr_heloc": 1.6396994663568396,
+    "trx": 1.4951709883218,
+    "zec": 0.9498681336031878
    }
   }
  },
@@ -573,13 +573,6 @@
    "pubDate": "Thu, 31 Dec 2026 21:18:13 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
-  },
-  {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "description": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-   "pubDate": "Thu, 31 Dec 2026 17:45:33 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
   },
   {
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
