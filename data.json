@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:30:51.555Z",
+ "generated_at": "2026-12-31T05:45:52.241Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3589.833,
+   "price": 3591.51,
    "prev": 3562.5,
-   "change": 27.333000000000084,
-   "changePct": 0.7672421052631603,
-   "ts": 1798694145000,
+   "change": 29.01000000000022,
+   "changePct": 0.8143157894736904,
+   "ts": 1798695045000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25127.6,
+   "price": 25117.55,
    "prev": 25078.65,
-   "change": 48.94999999999709,
-   "changePct": 0.19518594501696498,
-   "ts": 1798695047000,
+   "change": 38.89999999999782,
+   "changePct": 0.15511201759264479,
+   "ts": 1798695948000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62513.1,
+   "price": 62440.5,
    "prev": 62653.45,
-   "change": -140.34999999999854,
-   "changePct": -0.22401001062191875,
-   "ts": 1798695047000,
+   "change": -212.9499999999971,
+   "changePct": -0.33988551308826104,
+   "ts": 1798695948000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1223.9,
+   "price": 1222.5,
    "prev": 1220.7,
-   "change": 3.2000000000000455,
-   "changePct": 0.2621446710903617,
-   "ts": 1798695044000,
+   "change": 1.7999999999999545,
+   "changePct": 0.14745637748832263,
+   "ts": 1798695945000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2507.7,
+   "price": 2510,
    "prev": 2432.4,
-   "change": 75.29999999999973,
-   "changePct": 3.095707942772559,
-   "ts": 1798695044000,
+   "change": 77.59999999999991,
+   "changePct": 3.190264759085673,
+   "ts": 1798695945000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -180,43 +180,43 @@
    "prev": 1.0603,
    "change": -0.001100000000000101,
    "changePct": -0.10374422333302848,
-   "ts": 1798695043000,
+   "ts": 1798695943000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2692,
+   "price": 1.2693,
    "prev": 1.2706,
-   "change": -0.0013999999999998458,
-   "changePct": -0.1101841649614234,
-   "ts": 1798695043000,
+   "change": -0.0012999999999998568,
+   "changePct": -0.10231386746417889,
+   "ts": 1798695943000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.433,
+   "price": 162.421,
    "prev": 162.378,
-   "change": 0.05500000000000682,
-   "changePct": 0.03387158358891403,
-   "ts": 1798695046000,
+   "change": 0.043000000000006366,
+   "changePct": 0.02648141989678797,
+   "ts": 1798695945000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.004,
+   "price": 107.026,
    "prev": 107,
-   "change": 0.0040000000000048885,
-   "changePct": 0.0037383177570139148,
-   "ts": 1798694446000,
+   "change": 0.02599999999999625,
+   "changePct": 0.024299065420557243,
+   "ts": 1798695347000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.8,
+   "price": 93.83,
    "prev": 93.675,
-   "change": 0.125,
-   "changePct": 0.13344008540165467,
-   "ts": 1798695039000,
+   "change": 0.15500000000000114,
+   "changePct": 0.165465705898053,
+   "ts": 1798695921000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -351,7 +351,7 @@
    "prev": 2175,
    "change": -25,
    "changePct": -1.1494252873563218,
-   "ts": 1798693849000,
+   "ts": 1798694697000,
    "currency": "TWD",
    "exchange": "TAI"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 51076.38,
+   "price": 51169.59,
    "prev": 49941.16,
-   "change": 1135.219999999994,
-   "changePct": 2.2731150017340283,
-   "ts": 1798695046000,
+   "change": 1228.429999999993,
+   "changePct": 2.4597546392594665,
+   "ts": 1798695945000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1641.86,
+   "price": 1645.63,
    "prev": 1594.5442,
-   "change": 47.315799999999854,
-   "changePct": 2.967355812400801,
-   "ts": 1798695046000,
+   "change": 51.08580000000006,
+   "changePct": 3.2037870132417816,
+   "ts": 1798695946000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.02,
+   "price": 61.05,
    "prev": 60.36486,
-   "change": 0.6551400000000029,
-   "changePct": 1.0853002889429428,
-   "ts": 1798695046000,
+   "change": 0.685139999999997,
+   "changePct": 1.134998076695609,
+   "ts": 1798695948000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 51076.38,
-    "price_change_percentage_24h": 2.2731150017340283,
+    "current_price": 51169.59,
+    "price_change_percentage_24h": 2.4597546392594665,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1641.86,
-    "price_change_percentage_24h": 2.967355812400801,
+    "current_price": 1645.63,
+    "price_change_percentage_24h": 3.2037870132417816,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.02,
-    "price_change_percentage_24h": 1.0853002889429428,
+    "current_price": 61.05,
+    "price_change_percentage_24h": 1.134998076695609,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.95681051316925,
-    "eth": 10.72594629474171,
-    "usdt": 9.02248296951753,
-    "usdc": 3.6780568549768042,
-    "bnb": 3.347302618599586,
-    "xrp": 2.6079088204243006,
-    "sol": 1.9475077649675692,
-    "figr_heloc": 1.5868308545464844,
-    "trx": 1.4498793789313185,
-    "zec": 0.9483709825785505
+    "btc": 54.95162505034487,
+    "eth": 10.749498105678557,
+    "usdt": 9.026356150151349,
+    "usdc": 3.677952808894895,
+    "bnb": 3.3447845699659173,
+    "xrp": 2.605653848544838,
+    "sol": 1.945606285829481,
+    "figr_heloc": 1.585682370099675,
+    "trx": 1.4503648292111109,
+    "zec": 0.9471700570519693
    }
   }
  },
@@ -559,6 +559,13 @@
    "pubDate": "Thu, 31 Dec 2026 00:24:13 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "pubDate": "Thu, 31 Dec 2026 05:39:43 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
   },
   {
    "title": "Trump signs legislation to ban Chinese cars from US market",
