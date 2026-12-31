@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:45:48.252Z",
+ "generated_at": "2026-12-31T02:00:49.992Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -77,20 +77,20 @@
    "exchange": "OSA"
   },
   "^HSI": {
-   "price": 22598.67,
+   "price": 22635.19,
    "prev": 22723.81,
-   "change": -125.14000000000306,
-   "changePct": -0.550699904637484,
-   "ts": 1798680642000,
+   "change": -88.62000000000262,
+   "changePct": -0.3899874184830916,
+   "ts": 1798681542000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3584.3325,
+   "price": 3583.469,
    "prev": 3583.5686,
-   "change": 0.7638999999999214,
-   "changePct": 0.021316739966968163,
-   "ts": 1798680640000,
+   "change": -0.09960000000000946,
+   "changePct": -0.0027793524030769066,
+   "ts": 1798681545000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.06,
+   "price": 1.0595,
    "prev": 1.0603,
-   "change": -0.00029999999999996696,
-   "changePct": -0.028293879090820238,
-   "ts": 1798681544000,
+   "change": -0.0007999999999999119,
+   "changePct": -0.07545034424218729,
+   "ts": 1798682444000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2695,
+   "price": 1.2692,
    "prev": 1.2706,
-   "change": -0.0010999999999998789,
-   "changePct": -0.08657327246968982,
-   "ts": 1798681544000,
+   "change": -0.0013999999999998458,
+   "changePct": -0.1101841649614234,
+   "ts": 1798682444000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.273,
+   "price": 162.376,
    "prev": 162.378,
-   "change": -0.10499999999998977,
-   "changePct": -0.06466393230609428,
-   "ts": 1798681543000,
+   "change": -0.001999999999981128,
+   "changePct": -0.0012316939486760078,
+   "ts": 1798682446000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.966,
+   "price": 106.985,
    "prev": 107,
-   "change": -0.034000000000006025,
-   "changePct": -0.03177570093458507,
-   "ts": 1798680943000,
+   "change": -0.015000000000000568,
+   "changePct": -0.014018691588785577,
+   "ts": 1798681845000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -347,11 +347,11 @@
    "exchange": "NYQ"
   },
   "2330.TW": {
-   "price": 2150,
+   "price": 2145,
    "prev": 2175,
-   "change": -25,
-   "changePct": -1.1494252873563218,
-   "ts": 1798680344000,
+   "change": -30,
+   "changePct": -1.3793103448275863,
+   "ts": 1798681206000,
    "currency": "TWD",
    "exchange": "TAI"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50686.55,
+   "price": 50788.71,
    "prev": 49941.16,
-   "change": 745.3899999999994,
-   "changePct": 1.492536416855354,
-   "ts": 1798681542000,
+   "change": 847.5499999999956,
+   "changePct": 1.697097143918955,
+   "ts": 1798682445000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1633.23,
+   "price": 1639.76,
    "prev": 1594.5442,
-   "change": 38.68579999999997,
-   "changePct": 2.4261353181680363,
-   "ts": 1798681543000,
+   "change": 45.215799999999945,
+   "changePct": 2.8356567350092865,
+   "ts": 1798682445000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.92,
+   "price": 60.93,
    "prev": 60.36486,
-   "change": 0.5551400000000015,
-   "changePct": 0.9196409964340205,
-   "ts": 1798681543000,
+   "change": 0.5651399999999995,
+   "changePct": 0.9362069256849093,
+   "ts": 1798682446000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50686.55,
-    "price_change_percentage_24h": 1.492536416855354,
+    "current_price": 50788.71,
+    "price_change_percentage_24h": 1.697097143918955,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1633.23,
-    "price_change_percentage_24h": 2.4261353181680363,
+    "current_price": 1639.76,
+    "price_change_percentage_24h": 2.8356567350092865,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.92,
-    "price_change_percentage_24h": 0.9196409964340205,
+    "current_price": 60.93,
+    "price_change_percentage_24h": 0.9362069256849093,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.90773566557091,
-    "eth": 10.735456889316339,
-    "usdt": 9.071633478227389,
-    "usdc": 3.6984299567372627,
-    "bnb": 3.3151959376058358,
-    "xrp": 2.6254502854368202,
-    "sol": 1.9567379394072253,
-    "figr_heloc": 1.5983475684500088,
-    "trx": 1.4609489748649345,
-    "zec": 0.9097491415775384
+    "btc": 54.87899036965772,
+    "eth": 10.753833110309193,
+    "usdt": 9.09048537710361,
+    "usdc": 3.705673976461958,
+    "bnb": 3.3131890153766075,
+    "xrp": 2.619787718579684,
+    "sol": 1.952402805315628,
+    "figr_heloc": 1.5965143473687466,
+    "trx": 1.464086736966439,
+    "zec": 0.907695006732558
    }
   }
  },
@@ -563,7 +563,7 @@
   {
    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
    "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "pubDate": "Thu, 31 Dec 2026 01:38:59 GMT",
+   "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   },
@@ -585,15 +585,8 @@
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
    "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
    "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
-   "source": "CNBC Markets",
+   "source": "CNBC Business",
    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
-  },
-  {
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-   "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
   },
   {
    "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
