@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:46:04.837Z",
+ "generated_at": "2026-12-31T11:00:52.170Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,16 +45,16 @@
    "prev": 6296.88,
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
-   "ts": 1798713060000,
-   "currency": "EUR",
+   "ts": 1798713945000,
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10952.72,
+   "price": 10947.39,
    "prev": 10948.63,
-   "change": 4.0900000000001455,
-   "changePct": 0.037356271971928416,
-   "ts": 1798713060000,
+   "change": -1.2399999999997817,
+   "changePct": -0.011325617908357318,
+   "ts": 1798713947000,
    "currency": "GBP",
    "exchange": "FGI"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0602,
+   "price": 1.0598,
    "prev": 1.0603,
-   "change": -0.00009999999999998899,
-   "changePct": -0.00943129303027341,
-   "ts": 1798713945000,
+   "change": -0.0004999999999999449,
+   "changePct": -0.04715646515136706,
+   "ts": 1798714845000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2722,
+   "price": 1.2718,
    "prev": 1.2706,
-   "change": 0.0016000000000000458,
-   "changePct": 0.12592475995592994,
-   "ts": 1798713945000,
+   "change": 0.0012000000000000899,
+   "changePct": 0.09444356996695183,
+   "ts": 1798714845000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.512,
+   "price": 162.488,
    "prev": 162.378,
-   "change": 0.13400000000001455,
-   "changePct": 0.08252349456208018,
-   "ts": 1798713961000,
+   "change": 0.11000000000001364,
+   "changePct": 0.06774316717782806,
+   "ts": 1798714847000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.986,
+   "price": 107.027,
    "prev": 107,
-   "change": -0.013999999999995794,
-   "changePct": -0.013084112149528778,
-   "ts": 1798713359000,
+   "change": 0.027000000000001023,
+   "changePct": 0.02523364485981404,
+   "ts": 1798714247000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50920.02,
+   "price": 50788.25,
    "prev": 49941.16,
-   "change": 978.8599999999933,
-   "changePct": 1.9600265592549175,
-   "ts": 1798713961000,
+   "change": 847.0899999999965,
+   "changePct": 1.696176059987386,
+   "ts": 1798714848000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1632.85,
+   "price": 1630.3,
    "prev": 1594.5442,
-   "change": 38.30579999999986,
-   "changePct": 2.402304056544802,
-   "ts": 1798713958000,
+   "change": 35.75579999999991,
+   "changePct": 2.242383748283673,
+   "ts": 1798714846000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.78,
+   "price": 60.66,
    "prev": 60.36486,
-   "change": 0.41514000000000095,
-   "changePct": 0.6877179869215317,
-   "ts": 1798713960000,
+   "change": 0.2951399999999964,
+   "changePct": 0.48892683591082026,
+   "ts": 1798714846000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50920.02,
-    "price_change_percentage_24h": 1.9600265592549175,
+    "current_price": 50788.25,
+    "price_change_percentage_24h": 1.696176059987386,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1632.85,
-    "price_change_percentage_24h": 2.402304056544802,
+    "current_price": 1630.3,
+    "price_change_percentage_24h": 2.242383748283673,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.78,
-    "price_change_percentage_24h": 0.6877179869215317,
+    "current_price": 60.66,
+    "price_change_percentage_24h": 0.48892683591082026,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.91003530384635,
-    "eth": 10.698855419280676,
-    "usdt": 9.071954605034122,
-    "usdc": 3.691068662665998,
-    "bnb": 3.3380707647224823,
-    "xrp": 2.584513783923126,
-    "sol": 1.9429939501245892,
-    "figr_heloc": 1.5894401666926121,
-    "trx": 1.4566188426850206,
-    "zec": 0.9667782417176
+    "btc": 54.90518500487344,
+    "eth": 10.705463983557893,
+    "usdt": 9.073787411579824,
+    "usdc": 3.6931705072454086,
+    "bnb": 3.3387150885934065,
+    "xrp": 2.579013160769139,
+    "sol": 1.9430069491621516,
+    "figr_heloc": 1.5958448481462397,
+    "trx": 1.4571814503723934,
+    "zec": 0.9668037139037701
    }
   }
  },
@@ -501,8 +501,8 @@
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 84,
-    "detail": "VIX 17.7 vs 21.2 50-day average"
+    "score": 85,
+    "detail": "VIX 17.6 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 72,
+    "pct": 71,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 72,
+  "leading_pct": 71,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -561,18 +561,18 @@
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
   {
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "pubDate": "Thu, 31 Dec 2026 09:21:59 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "description": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
    "pubDate": "Thu, 31 Dec 2026 06:00:01 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
+  },
+  {
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "pubDate": "Thu, 31 Dec 2026 09:21:59 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Bet365 boss gets £276m payout but profits fall",
