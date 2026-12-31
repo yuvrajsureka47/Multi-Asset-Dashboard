@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:16:03.987Z",
+ "generated_at": "2026-12-31T07:30:47.005Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -90,7 +90,7 @@
    "prev": 3562.5,
    "change": 48.47200000000021,
    "changePct": 1.360617543859655,
-   "ts": 1798700425000,
+   "ts": 1798700424000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25113.55,
+   "price": 25149.4,
    "prev": 25078.65,
-   "change": 34.89999999999782,
-   "changePct": 0.1391621957322177,
-   "ts": 1798701360000,
+   "change": 70.75,
+   "changePct": 0.28211247415630425,
+   "ts": 1798702242000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62538.25,
+   "price": 62621.2,
    "prev": 62653.45,
-   "change": -115.19999999999709,
-   "changePct": -0.18386856589700504,
-   "ts": 1798701359000,
+   "change": -32.25,
+   "changePct": -0.05147362196335557,
+   "ts": 1798702242000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1216.6,
+   "price": 1222.4,
    "prev": 1220.7,
-   "change": -4.100000000000136,
-   "changePct": -0.33587285983453236,
-   "ts": 1798701358000,
+   "change": 1.7000000000000455,
+   "changePct": 0.1392643565167564,
+   "ts": 1798702241000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2506.8,
+   "price": 2507.1,
    "prev": 2432.4,
-   "change": 74.40000000000009,
-   "changePct": 3.0587074494326627,
-   "ts": 1798701358000,
+   "change": 74.69999999999982,
+   "changePct": 3.0710409472126217,
+   "ts": 1798702241000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -176,47 +176,47 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0589,
+   "price": 1.0586,
    "prev": 1.0603,
-   "change": -0.0014000000000000679,
-   "changePct": -0.13203810242384872,
-   "ts": 1798701345000,
+   "change": -0.0017000000000000348,
+   "changePct": -0.16033198151466896,
+   "ts": 1798702185000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2698,
+   "price": 1.2695,
    "prev": 1.2706,
-   "change": -0.0007999999999999119,
-   "changePct": -0.06296237997795624,
-   "ts": 1798701345000,
+   "change": -0.0010999999999998789,
+   "changePct": -0.08657327246968982,
+   "ts": 1798702185000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.423,
+   "price": 162.427,
    "prev": 162.378,
-   "change": 0.045000000000015916,
-   "changePct": 0.02771311384548148,
-   "ts": 1798701360000,
+   "change": 0.049000000000006594,
+   "changePct": 0.030176501742851004,
+   "ts": 1798702243000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.049,
+   "price": 107.06,
    "prev": 107,
-   "change": 0.049000000000006594,
-   "changePct": 0.04579439252337065,
-   "ts": 1798700758000,
+   "change": 0.060000000000002274,
+   "changePct": 0.05607476635514231,
+   "ts": 1798701641000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.76,
+   "price": 93.69,
    "prev": 93.675,
-   "change": 0.08500000000000796,
-   "changePct": 0.09073925807313367,
-   "ts": 1798701352000,
+   "change": 0.015000000000000568,
+   "changePct": 0.016012810248199165,
+   "ts": 1798702223000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50905.85,
+   "price": 51101.28,
    "prev": 49941.16,
-   "change": 964.689999999995,
-   "changePct": 1.9316531694497985,
-   "ts": 1798701356000,
+   "change": 1160.1199999999953,
+   "changePct": 2.3229736754212262,
+   "ts": 1798702245000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1639.57,
+   "price": 1644.82,
    "prev": 1594.5442,
-   "change": 45.02579999999989,
-   "changePct": 2.823741104197669,
-   "ts": 1798701359000,
+   "change": 50.27579999999989,
+   "changePct": 3.1529887976764703,
+   "ts": 1798702242000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.9,
+   "price": 61.08,
    "prev": 60.36486,
-   "change": 0.5351399999999984,
-   "changePct": 0.8865091379322313,
-   "ts": 1798701360000,
+   "change": 0.7151399999999981,
+   "changePct": 1.1846958644482868,
+   "ts": 1798702239000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50905.85,
-    "price_change_percentage_24h": 1.9316531694497985,
+    "current_price": 51101.28,
+    "price_change_percentage_24h": 2.3229736754212262,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1639.57,
-    "price_change_percentage_24h": 2.823741104197669,
+    "current_price": 1644.82,
+    "price_change_percentage_24h": 3.1529887976764703,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.9,
-    "price_change_percentage_24h": 0.8865091379322313,
+    "current_price": 61.08,
+    "price_change_percentage_24h": 1.1846958644482868,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.858838788779885,
-    "eth": 10.743207974597963,
-    "usdt": 9.074456758284427,
-    "usdc": 3.6959095704950347,
-    "bnb": 3.3431097292469603,
-    "xrp": 2.6048585323192683,
-    "sol": 1.946877333596488,
-    "figr_heloc": 1.5954869908805722,
-    "trx": 1.457769618396988,
-    "zec": 0.9518140396417799
+    "btc": 54.869197417730106,
+    "eth": 10.748836842203623,
+    "usdt": 9.064036272727648,
+    "usdc": 3.691869721503141,
+    "bnb": 3.341387895972376,
+    "xrp": 2.6036629477181914,
+    "sol": 1.9469472136401378,
+    "figr_heloc": 1.5944497268891615,
+    "trx": 1.4556715763253891,
+    "zec": 0.9529253009834171
    }
   }
  },
@@ -561,6 +561,13 @@
    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
   },
   {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
@@ -573,13 +580,6 @@
    "pubDate": "Thu, 31 Dec 2026 05:39:43 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
-  },
-  {
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "pubDate": "Thu, 31 Dec 2026 05:26:06 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
