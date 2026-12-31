@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:30:48.681Z",
+ "generated_at": "2026-12-31T22:45:47.507Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -203,11 +203,11 @@
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.461,
+   "price": 107.449,
    "prev": 107,
-   "change": 0.4609999999999985,
-   "changePct": 0.4308411214953257,
-   "ts": 1798754803000,
+   "change": 0.44899999999999807,
+   "changePct": 0.41962616822429727,
+   "ts": 1798756047000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49510.74,
+   "price": 49599.35,
    "prev": 49941.16,
-   "change": -430.42000000000553,
-   "changePct": -0.8618542300579431,
-   "ts": 1798756243000,
+   "change": -341.81000000000495,
+   "changePct": -0.6844254318482088,
+   "ts": 1798757142000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1602.59,
+   "price": 1607.78,
    "prev": 1594.5442,
-   "change": 8.045799999999872,
-   "changePct": 0.5045830651793706,
-   "ts": 1798756241000,
+   "change": 13.235799999999927,
+   "changePct": 0.83006792787556,
+   "ts": 1798757139000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.24,
+   "price": 60.23,
    "prev": 60.36486,
-   "change": -0.1248599999999982,
-   "changePct": -0.20684219262663445,
-   "ts": 1798756242000,
+   "change": -0.1348600000000033,
+   "changePct": -0.22340812187753492,
+   "ts": 1798757138000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49510.74,
-    "price_change_percentage_24h": -0.8618542300579431,
+    "current_price": 49599.35,
+    "price_change_percentage_24h": -0.6844254318482088,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1602.59,
-    "price_change_percentage_24h": 0.5045830651793706,
+    "current_price": 1607.78,
+    "price_change_percentage_24h": 0.83006792787556,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.24,
-    "price_change_percentage_24h": -0.20684219262663445,
+    "current_price": 60.23,
+    "price_change_percentage_24h": -0.22340812187753492,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.54023826297526,
-    "eth": 10.737219222698275,
-    "usdt": 9.243201228708026,
-    "usdc": 3.7559671805580277,
-    "bnb": 3.3322266035137154,
-    "xrp": 2.588704950767505,
-    "sol": 1.9670015668986023,
-    "figr_heloc": 1.6206838354138924,
-    "trx": 1.4863173965865428,
-    "zec": 0.9643302056619097
+    "btc": 54.53730812659388,
+    "eth": 10.744090035739799,
+    "usdt": 9.246682795939845,
+    "usdc": 3.7574186561447123,
+    "bnb": 3.3357994686411785,
+    "xrp": 2.5854526360693004,
+    "sol": 1.963004761289161,
+    "figr_heloc": 1.6220628448906746,
+    "trx": 1.4859546553611274,
+    "zec": 0.9569255156564896
    }
   }
  },
@@ -556,7 +556,7 @@
   {
    "title": "Trump hikes Canada auto tariffs to 35%",
    "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-   "pubDate": "Thu, 31 Dec 2026 22:06:02 GMT",
+   "pubDate": "Thu, 31 Dec 2026 22:42:42 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
   },
@@ -568,18 +568,18 @@
    "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
   },
   {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-  },
-  {
    "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
    "description": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
    "pubDate": "Thu, 31 Dec 2026 19:21:31 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+  },
+  {
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
   {
    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -589,11 +589,11 @@
    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
   },
   {
-   "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-   "description": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
-   "pubDate": "Thu, 31 Dec 2026 21:18:51 GMT",
+   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "description": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "pubDate": "Thu, 31 Dec 2026 17:02:05 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html"
+   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
   },
   {
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
