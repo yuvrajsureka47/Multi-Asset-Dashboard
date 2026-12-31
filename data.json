@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:31:06.164Z",
+ "generated_at": "2026-12-31T01:45:48.252Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -77,20 +77,20 @@
    "exchange": "OSA"
   },
   "^HSI": {
-   "price": 22723.81,
+   "price": 22598.67,
    "prev": 22723.81,
-   "change": 0,
-   "changePct": 0,
-   "ts": 1798618150000,
+   "change": -125.14000000000306,
+   "changePct": -0.550699904637484,
+   "ts": 1798680642000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3583.569,
-   "prev": 3553.67,
-   "change": 29.898999999999887,
-   "changePct": 0.8413555563684835,
-   "ts": 1798614029000,
+   "price": 3584.3325,
+   "prev": 3583.5686,
+   "change": 0.7638999999999214,
+   "changePct": 0.021316739966968163,
+   "ts": 1798680640000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -180,34 +180,34 @@
    "prev": 1.0603,
    "change": -0.00029999999999996696,
    "changePct": -0.028293879090820238,
-   "ts": 1798680643000,
+   "ts": 1798681544000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2697,
+   "price": 1.2695,
    "prev": 1.2706,
-   "change": -0.0008999999999999009,
-   "changePct": -0.07083267747520076,
-   "ts": 1798680643000,
+   "change": -0.0010999999999998789,
+   "changePct": -0.08657327246968982,
+   "ts": 1798681544000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.314,
+   "price": 162.273,
    "prev": 162.378,
-   "change": -0.06399999999999295,
-   "changePct": -0.039414206357999824,
-   "ts": 1798680661000,
+   "change": -0.10499999999998977,
+   "changePct": -0.06466393230609428,
+   "ts": 1798681543000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.955,
+   "price": 106.966,
    "prev": 107,
-   "change": -0.045000000000001705,
-   "changePct": -0.042056074766356734,
-   "ts": 1798680061000,
+   "change": -0.034000000000006025,
+   "changePct": -0.03177570093458507,
+   "ts": 1798680943000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -347,11 +347,11 @@
    "exchange": "NYQ"
   },
   "2330.TW": {
-   "price": 2145,
+   "price": 2150,
    "prev": 2175,
-   "change": -30,
-   "changePct": -1.3793103448275863,
-   "ts": 1798679457000,
+   "change": -25,
+   "changePct": -1.1494252873563218,
+   "ts": 1798680344000,
    "currency": "TWD",
    "exchange": "TAI"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 51261.37,
+   "price": 50686.55,
    "prev": 49941.16,
-   "change": 1320.2099999999991,
-   "changePct": 2.6435309071715576,
-   "ts": 1798680663000,
+   "change": 745.3899999999994,
+   "changePct": 1.492536416855354,
+   "ts": 1798681542000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1646.96,
+   "price": 1633.23,
    "prev": 1594.5442,
-   "change": 52.41579999999999,
-   "changePct": 3.2871964289230733,
-   "ts": 1798680661000,
+   "change": 38.68579999999997,
+   "changePct": 2.4261353181680363,
+   "ts": 1798681543000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.56,
+   "price": 60.92,
    "prev": 60.36486,
-   "change": 1.195140000000002,
-   "changePct": 1.979860468491109,
-   "ts": 1798680663000,
+   "change": 0.5551400000000015,
+   "changePct": 0.9196409964340205,
+   "ts": 1798681543000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 51261.37,
-    "price_change_percentage_24h": 2.6435309071715576,
+    "current_price": 50686.55,
+    "price_change_percentage_24h": 1.492536416855354,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1646.96,
-    "price_change_percentage_24h": 3.2871964289230733,
+    "current_price": 1633.23,
+    "price_change_percentage_24h": 2.4261353181680363,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.56,
-    "price_change_percentage_24h": 1.979860468491109,
+    "current_price": 60.92,
+    "price_change_percentage_24h": 0.9196409964340205,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.06843820972571,
-    "eth": 10.729577173422394,
-    "usdt": 9.000097997482136,
-    "usdc": 3.669018834037791,
-    "bnb": 3.314494402510954,
-    "xrp": 2.627409054642666,
-    "sol": 1.9605260805507458,
-    "figr_heloc": 1.5783825253488548,
-    "trx": 1.4513336893601374,
-    "zec": 0.9122750513113098
+    "btc": 54.90773566557091,
+    "eth": 10.735456889316339,
+    "usdt": 9.071633478227389,
+    "usdc": 3.6984299567372627,
+    "bnb": 3.3151959376058358,
+    "xrp": 2.6254502854368202,
+    "sol": 1.9567379394072253,
+    "figr_heloc": 1.5983475684500088,
+    "trx": 1.4609489748649345,
+    "zec": 0.9097491415775384
    }
   }
  },
@@ -561,11 +561,18 @@
    "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
   },
   {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "description": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "pubDate": "Wed, 30 Dec 2026 19:43:41 GMT",
-   "source": "CNBC Business",
-   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "pubDate": "Thu, 31 Dec 2026 01:38:59 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "China's factory activity contracts for a third straight month",
+   "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+   "pubDate": "Thu, 31 Dec 2026 01:38:29 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
   },
   {
    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
@@ -582,18 +589,18 @@
    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
   },
   {
-   "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
-   "description": "",
-   "pubDate": "2026-12-30T22:33:45.000Z",
-   "source": "24/7 Wall St.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/1-etf-put-1-000-223345545.html"
-  },
-  {
    "title": "Prediction market traders are split on rate outlook for 2027",
    "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
    "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+  },
+  {
+   "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
+   "description": "",
+   "pubDate": "2026-12-30T22:33:45.000Z",
+   "source": "24/7 Wall St.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/1-etf-put-1-000-223345545.html"
   },
   {
    "title": "Best-Performing Country ETFs of 2026: South Korea Leads",
