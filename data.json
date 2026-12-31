@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:00:49.992Z",
+ "generated_at": "2026-12-31T02:15:54.290Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
    "ts": 1798650000000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -77,20 +77,20 @@
    "exchange": "OSA"
   },
   "^HSI": {
-   "price": 22635.19,
+   "price": 22613.23,
    "prev": 22723.81,
-   "change": -88.62000000000262,
-   "changePct": -0.3899874184830916,
-   "ts": 1798681542000,
+   "change": -110.58000000000175,
+   "changePct": -0.4866261423590575,
+   "ts": 1798682448000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3583.469,
+   "price": 3581.4888,
    "prev": 3583.5686,
-   "change": -0.09960000000000946,
-   "changePct": -0.0027793524030769066,
-   "ts": 1798681545000,
+   "change": -2.0797999999999774,
+   "changePct": -0.05803711975822026,
+   "ts": 1798682450000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0595,
+   "price": 1.059,
    "prev": 1.0603,
-   "change": -0.0007999999999999119,
-   "changePct": -0.07545034424218729,
-   "ts": 1798682444000,
+   "change": -0.0013000000000000789,
+   "changePct": -0.1226068093935753,
+   "ts": 1798683344000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2692,
+   "price": 1.2689,
    "prev": 1.2706,
-   "change": -0.0013999999999998458,
-   "changePct": -0.1101841649614234,
-   "ts": 1798682444000,
+   "change": -0.0017000000000000348,
+   "changePct": -0.13379505745317447,
+   "ts": 1798683344000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.376,
+   "price": 162.343,
    "prev": 162.378,
-   "change": -0.001999999999981128,
-   "changePct": -0.0012316939486760078,
-   "ts": 1798682446000,
+   "change": -0.03499999999999659,
+   "changePct": -0.02155464410203143,
+   "ts": 1798683350000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 106.985,
+   "price": 107.013,
    "prev": 107,
-   "change": -0.015000000000000568,
-   "changePct": -0.014018691588785577,
-   "ts": 1798681845000,
+   "change": 0.01300000000000523,
+   "changePct": 0.012149532710285262,
+   "ts": 1798682750000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -347,11 +347,11 @@
    "exchange": "NYQ"
   },
   "2330.TW": {
-   "price": 2145,
+   "price": 2150,
    "prev": 2175,
-   "change": -30,
-   "changePct": -1.3793103448275863,
-   "ts": 1798681206000,
+   "change": -25,
+   "changePct": -1.1494252873563218,
+   "ts": 1798682135000,
    "currency": "TWD",
    "exchange": "TAI"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50788.71,
+   "price": 50890.12,
    "prev": 49941.16,
-   "change": 847.5499999999956,
-   "changePct": 1.697097143918955,
-   "ts": 1798682445000,
+   "change": 948.9599999999991,
+   "changePct": 1.9001561037028356,
+   "ts": 1798683350000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1639.76,
+   "price": 1643.82,
    "prev": 1594.5442,
-   "change": 45.215799999999945,
-   "changePct": 2.8356567350092865,
-   "ts": 1798682445000,
+   "change": 49.27579999999989,
+   "changePct": 3.0902749512995555,
+   "ts": 1798683349000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.93,
+   "price": 61.15,
    "prev": 60.36486,
-   "change": 0.5651399999999995,
-   "changePct": 0.9362069256849093,
-   "ts": 1798682446000,
+   "change": 0.7851399999999984,
+   "changePct": 1.3006573692045311,
+   "ts": 1798683350000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50788.71,
-    "price_change_percentage_24h": 1.697097143918955,
+    "current_price": 50890.12,
+    "price_change_percentage_24h": 1.9001561037028356,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1639.76,
-    "price_change_percentage_24h": 2.8356567350092865,
+    "current_price": 1643.82,
+    "price_change_percentage_24h": 3.0902749512995555,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.93,
-    "price_change_percentage_24h": 0.9362069256849093,
+    "current_price": 61.15,
+    "price_change_percentage_24h": 1.3006573692045311,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.87899036965772,
-    "eth": 10.753833110309193,
-    "usdt": 9.09048537710361,
-    "usdc": 3.705673976461958,
-    "bnb": 3.3131890153766075,
-    "xrp": 2.619787718579684,
-    "sol": 1.952402805315628,
-    "figr_heloc": 1.5965143473687466,
-    "trx": 1.464086736966439,
-    "zec": 0.907695006732558
+    "btc": 54.85599973869692,
+    "eth": 10.780396541133817,
+    "usdt": 9.080308549168635,
+    "usdc": 3.701344701083494,
+    "bnb": 3.317894181357973,
+    "xrp": 2.62119502134241,
+    "sol": 1.9549778854248696,
+    "figr_heloc": 1.5936130381571056,
+    "trx": 1.4635193363173853,
+    "zec": 0.9063354493305346
    }
   }
  },
@@ -525,7 +525,7 @@
    {
     "key": "growth",
     "label": "Growth",
-    "pct": 10,
+    "pct": 11,
     "inputs": 2
    },
    {
@@ -570,7 +570,7 @@
   {
    "title": "China's factory activity contracts for a third straight month",
    "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-   "pubDate": "Thu, 31 Dec 2026 01:38:29 GMT",
+   "pubDate": "Thu, 31 Dec 2026 02:05:34 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
   },
@@ -585,7 +585,7 @@
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
    "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
    "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
   },
   {
