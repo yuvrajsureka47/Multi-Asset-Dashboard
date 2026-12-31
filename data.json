@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:00:52.186Z",
+ "generated_at": "2026-12-31T14:15:53.986Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,8 +45,8 @@
    "prev": 6296.88,
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
-   "ts": 1798724745000,
-   "currency": "EUR",
+   "ts": 1798725645000,
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -140,74 +140,74 @@
    "exchange": "NSI"
   },
   "^IRX": {
-   "price": 4.303,
+   "price": 4.3,
    "prev": 4.303,
-   "change": 0,
-   "changePct": 0,
-   "ts": 1798724744000,
+   "change": -0.0030000000000001137,
+   "changePct": -0.06971880083662825,
+   "ts": 1798725644000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^FVX": {
-   "price": 4.959,
+   "price": 4.961,
    "prev": 4.87,
-   "change": 0.08899999999999952,
-   "changePct": 1.827515400410668,
-   "ts": 1798724744000,
+   "change": 0.09100000000000019,
+   "changePct": 1.868583162217663,
+   "ts": 1798725644000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TNX": {
-   "price": 5.144,
+   "price": 5.142,
    "prev": 5.056,
-   "change": 0.08800000000000008,
-   "changePct": 1.7405063291139258,
-   "ts": 1798724744000,
+   "change": 0.0860000000000003,
+   "changePct": 1.7009493670886136,
+   "ts": 1798725644000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "^TYX": {
-   "price": 5.543,
+   "price": 5.542,
    "prev": 5.4709997,
-   "change": 0.07200030000000002,
-   "changePct": 1.316035531860841,
-   "ts": 1798724744000,
+   "change": 0.07100029999999968,
+   "changePct": 1.2977573367441362,
+   "ts": 1798725644000,
    "currency": "USD",
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.058,
+   "price": 1.0583,
    "prev": 1.0603,
-   "change": -0.0022999999999999687,
-   "changePct": -0.21691973969630943,
-   "ts": 1798725644000,
+   "change": -0.0020000000000000018,
+   "changePct": -0.1886258606054892,
+   "ts": 1798726544000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2698,
+   "price": 1.2703,
    "prev": 1.2706,
-   "change": -0.0007999999999999119,
-   "changePct": -0.06296237997795624,
-   "ts": 1798725644000,
+   "change": -0.00029999999999996696,
+   "changePct": -0.023610892491733586,
+   "ts": 1798726544000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.707,
+   "price": 162.7,
    "prev": 162.378,
-   "change": 0.32900000000000773,
-   "changePct": 0.20261365455911995,
-   "ts": 1798725649000,
+   "change": 0.32200000000000273,
+   "changePct": 0.19830272573871013,
+   "ts": 1798726550000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.165,
+   "price": 107.111,
    "prev": 107,
-   "change": 0.16500000000000625,
-   "changePct": 0.15420560747664136,
-   "ts": 1798725047000,
+   "change": 0.1110000000000042,
+   "changePct": 0.10373831775701328,
+   "ts": 1798725949000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50905.4,
+   "price": 50940.68,
    "prev": 49941.16,
-   "change": 964.239999999998,
-   "changePct": 1.9307521090819635,
-   "ts": 1798725648000,
+   "change": 999.5199999999968,
+   "changePct": 2.0013952419206857,
+   "ts": 1798726550000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1639.57,
+   "price": 1643.04,
    "prev": 1594.5442,
-   "change": 45.02579999999989,
-   "changePct": 2.823741104197669,
-   "ts": 1798725650000,
+   "change": 48.49579999999992,
+   "changePct": 3.041358151125564,
+   "ts": 1798726548000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 62.71,
+   "price": 62.61,
    "prev": 60.36486,
-   "change": 2.3451400000000007,
-   "changePct": 3.884942332343686,
-   "ts": 1798725648000,
+   "change": 2.2451399999999992,
+   "changePct": 3.7192830398347634,
+   "ts": 1798726548000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,45 +451,45 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50905.4,
-    "price_change_percentage_24h": 1.9307521090819635,
+    "current_price": 50940.68,
+    "price_change_percentage_24h": 2.0013952419206857,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1639.57,
-    "price_change_percentage_24h": 2.823741104197669,
+    "current_price": 1643.04,
+    "price_change_percentage_24h": 3.041358151125564,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 62.71,
-    "price_change_percentage_24h": 3.884942332343686,
+    "current_price": 62.61,
+    "price_change_percentage_24h": 3.7192830398347634,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.82746835286601,
-    "eth": 10.727592745530815,
-    "usdt": 9.066376502410781,
-    "usdc": 3.6918347102474818,
-    "bnb": 3.3285119420621045,
-    "xrp": 2.591298360840724,
-    "sol": 1.99641497013417,
-    "figr_heloc": 1.5953970646489384,
-    "trx": 1.456915166926773,
-    "zec": 0.9710577957846258
+    "btc": 54.84025169889048,
+    "eth": 10.748059275049002,
+    "usdt": 9.05330810018655,
+    "usdc": 3.6860776995320603,
+    "bnb": 3.3255330188674015,
+    "xrp": 2.585512628690499,
+    "sol": 1.99993523998537,
+    "figr_heloc": 1.5904322655328085,
+    "trx": 1.4574747118968039,
+    "zec": 0.973954283967593
    }
   }
  },
  "sentiment": {
-  "composite": 44,
-  "label": "Fear",
-  "band": "fear",
-  "color": "#ff7a35",
+  "composite": 45,
+  "label": "Neutral",
+  "band": "neutral",
+  "color": "var(--gold)",
   "coverage": 4,
   "components": [
    {
@@ -501,8 +501,8 @@
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 82,
-    "detail": "VIX 17.9 vs 21.2 50-day average"
+    "score": 84,
+    "detail": "VIX 17.6 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 73,
+    "pct": 72,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 73,
+  "leading_pct": 72,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -594,13 +594,6 @@
    "pubDate": "Thu, 31 Dec 2026 09:21:59 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Bet365 boss gets £276m payout but profits fall",
-   "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-   "pubDate": "Thu, 31 Dec 2026 08:11:04 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
