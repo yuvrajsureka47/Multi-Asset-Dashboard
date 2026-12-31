@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:30:52.552Z",
+ "generated_at": "2026-12-31T02:45:52.857Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
    "ts": 1798650000000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -77,20 +77,20 @@
    "exchange": "OSA"
   },
   "^HSI": {
-   "price": 22589.93,
+   "price": 22631.48,
    "prev": 22723.81,
-   "change": -133.88000000000102,
-   "changePct": -0.5891617646864721,
-   "ts": 1798683348000,
+   "change": -92.33000000000175,
+   "changePct": -0.40631390598672384,
+   "ts": 1798684246000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3581.4026,
+   "price": 3580.1704,
    "prev": 3583.5686,
-   "change": -2.1660000000001673,
-   "changePct": -0.06044254322353889,
-   "ts": 1798683345000,
+   "change": -3.398200000000088,
+   "changePct": -0.0948272624109969,
+   "ts": 1798684245000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0592,
+   "price": 1.0597,
    "prev": 1.0603,
-   "change": -0.001100000000000101,
-   "changePct": -0.10374422333302848,
-   "ts": 1798684244000,
+   "change": -0.0005999999999999339,
+   "changePct": -0.056587758181640475,
+   "ts": 1798685145000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2689,
+   "price": 1.2694,
    "prev": 1.2706,
-   "change": -0.0017000000000000348,
-   "changePct": -0.13379505745317447,
-   "ts": 1798684244000,
+   "change": -0.0011999999999998678,
+   "changePct": -0.09444356996693434,
+   "ts": 1798685145000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.375,
+   "price": 162.386,
    "prev": 162.378,
-   "change": -0.002999999999985903,
-   "changePct": -0.0018475409230227634,
-   "ts": 1798684248000,
+   "change": 0.008000000000009777,
+   "changePct": 0.004926775794756542,
+   "ts": 1798685148000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.048,
+   "price": 107.008,
    "prev": 107,
-   "change": 0.04800000000000182,
-   "changePct": 0.04485981308411385,
-   "ts": 1798683647000,
+   "change": 0.007999999999995566,
+   "changePct": 0.007476635514014548,
+   "ts": 1798684548000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -216,7 +216,7 @@
    "prev": 93.675,
    "change": 0,
    "changePct": 0,
-   "ts": 1798665983000,
+   "ts": 1798684582000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -351,7 +351,7 @@
    "prev": 2175,
    "change": -30,
    "changePct": -1.3793103448275863,
-   "ts": 1798683050000,
+   "ts": 1798683946000,
    "currency": "TWD",
    "exchange": "TAI"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50957.59,
+   "price": 50900.55,
    "prev": 49941.16,
-   "change": 1016.429999999993,
-   "changePct": 2.035255088187765,
-   "ts": 1798684249000,
+   "change": 959.3899999999994,
+   "changePct": 1.9210406806730147,
+   "ts": 1798685146000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1644.7,
+   "price": 1644.89,
    "prev": 1594.5442,
-   "change": 50.1558,
-   "changePct": 3.145463136111247,
-   "ts": 1798684246000,
+   "change": 50.345800000000054,
+   "changePct": 3.1573787669228643,
+   "ts": 1798685144000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.28,
+   "price": 61.29,
    "prev": 60.36486,
-   "change": 0.915140000000001,
-   "changePct": 1.5160144494661314,
-   "ts": 1798684247000,
+   "change": 0.925139999999999,
+   "changePct": 1.53258037871702,
+   "ts": 1798685147000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,45 +451,45 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50957.59,
-    "price_change_percentage_24h": 2.035255088187765,
+    "current_price": 50900.55,
+    "price_change_percentage_24h": 1.9210406806730147,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1644.7,
-    "price_change_percentage_24h": 3.145463136111247,
+    "current_price": 1644.89,
+    "price_change_percentage_24h": 3.1573787669228643,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.28,
-    "price_change_percentage_24h": 1.5160144494661314,
+    "current_price": 61.29,
+    "price_change_percentage_24h": 1.53258037871702,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.854565624034905,
-    "eth": 10.781107669983514,
-    "usdt": 9.068608390526412,
-    "usdc": 3.697161105652354,
-    "bnb": 3.3175943233815217,
-    "xrp": 2.6216014229614166,
-    "sol": 1.9559994659193014,
-    "figr_heloc": 1.5940959824012846,
-    "trx": 1.4615323894325913,
-    "zec": 0.9128414131588457
+    "btc": 54.84941089064846,
+    "eth": 10.773020141814879,
+    "usdt": 9.070966413833085,
+    "usdc": 3.696259443384353,
+    "bnb": 3.3234529736514267,
+    "xrp": 2.6241733809728163,
+    "sol": 1.9580982919533714,
+    "figr_heloc": 1.5921775733348555,
+    "trx": 1.4614881179309265,
+    "zec": 0.9167212623455986
    }
   }
  },
  "sentiment": {
-  "composite": 62,
-  "label": "Greed",
-  "band": "greed",
-  "color": "#a8d8a8",
+  "composite": 46,
+  "label": "Neutral",
+  "band": "neutral",
+  "color": "var(--gold)",
   "coverage": 4,
   "components": [
    {
@@ -507,14 +507,14 @@
    {
     "key": "safehaven",
     "label": "Safe Haven Demand",
-    "score": 66,
-    "detail": "S&P +0.7% vs 20-yr Treasuries -2.5% over 20 days"
+    "score": 36,
+    "detail": "S&P -1.0% vs 20-yr Treasuries -0.9% over 20 days"
    },
    {
     "key": "credit",
     "label": "Credit Risk Appetite",
-    "score": 74,
-    "detail": "High-yield -0.4% vs investment-grade -1.1% over 20 days"
+    "score": 43,
+    "detail": "High-yield -0.2% vs investment-grade -0.2% over 20 days"
    }
   ],
   "as_of": "2026-12-30",
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 65,
+    "pct": 66,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 65,
+  "leading_pct": 66,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -570,7 +570,7 @@
   {
    "title": "China's factory activity contracts for a third straight month",
    "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-   "pubDate": "Thu, 31 Dec 2026 02:05:34 GMT",
+   "pubDate": "Thu, 31 Dec 2026 02:42:53 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
   },
@@ -585,7 +585,7 @@
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
    "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
    "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
-   "source": "CNBC Business",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
   },
   {
