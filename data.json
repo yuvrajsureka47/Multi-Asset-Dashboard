@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:00:50.774Z",
+ "generated_at": "2026-12-31T07:16:03.987Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
    "ts": 1798650000000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3605.944,
+   "price": 3610.972,
    "prev": 3562.5,
-   "change": 43.44399999999996,
-   "changePct": 1.219480701754385,
-   "ts": 1798699545000,
+   "change": 48.47200000000021,
+   "changePct": 1.360617543859655,
+   "ts": 1798700425000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25065.2,
+   "price": 25113.55,
    "prev": 25078.65,
-   "change": -13.450000000000728,
-   "changePct": -0.05363127600568901,
-   "ts": 1798700446000,
+   "change": 34.89999999999782,
+   "changePct": 0.1391621957322177,
+   "ts": 1798701360000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62352.9,
+   "price": 62538.25,
    "prev": 62653.45,
-   "change": -300.54999999999563,
-   "changePct": -0.4797022350724432,
-   "ts": 1798700447000,
+   "change": -115.19999999999709,
+   "changePct": -0.18386856589700504,
+   "ts": 1798701359000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1215.3,
+   "price": 1216.6,
    "prev": 1220.7,
-   "change": -5.400000000000091,
-   "changePct": -0.44236913246498655,
-   "ts": 1798700443000,
+   "change": -4.100000000000136,
+   "changePct": -0.33587285983453236,
+   "ts": 1798701358000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2505,
+   "price": 2506.8,
    "prev": 2432.4,
-   "change": 72.59999999999991,
-   "changePct": 2.9847064627528326,
-   "ts": 1798700443000,
+   "change": 74.40000000000009,
+   "changePct": 3.0587074494326627,
+   "ts": 1798701358000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -176,11 +176,11 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0591,
+   "price": 1.0589,
    "prev": 1.0603,
-   "change": -0.0012000000000000899,
-   "changePct": -0.11317551636330188,
-   "ts": 1798700445000,
+   "change": -0.0014000000000000679,
+   "changePct": -0.13203810242384872,
+   "ts": 1798701345000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,25 +189,25 @@
    "prev": 1.2706,
    "change": -0.0007999999999999119,
    "changePct": -0.06296237997795624,
-   "ts": 1798700445000,
+   "ts": 1798701345000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.429,
+   "price": 162.423,
    "prev": 162.378,
-   "change": 0.051000000000016144,
-   "changePct": 0.03140819569154451,
-   "ts": 1798700446000,
+   "change": 0.045000000000015916,
+   "changePct": 0.02771311384548148,
+   "ts": 1798701360000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.04,
+   "price": 107.049,
    "prev": 107,
-   "change": 0.04000000000000625,
-   "changePct": 0.0373831775700993,
-   "ts": 1798699846000,
+   "change": 0.049000000000006594,
+   "changePct": 0.04579439252337065,
+   "ts": 1798700758000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -216,61 +216,61 @@
    "prev": 93.675,
    "change": 0.08500000000000796,
    "changePct": 0.09073925807313367,
-   "ts": 1798700277000,
+   "ts": 1798701352000,
    "currency": "INR",
    "exchange": "CCY"
   },
   "GC=F": {
-   "price": 3576.1,
+   "price": 3581.4,
    "prev": 3564.2,
-   "change": 11.900000000000091,
-   "changePct": 0.3338757645474466,
-   "ts": 1798697098000,
+   "change": 17.200000000000273,
+   "changePct": 0.48257673531227974,
+   "ts": 1798700696000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "SI=F": {
-   "price": 42.16,
+   "price": 42.505,
    "prev": 41.472,
-   "change": 0.6879999999999953,
-   "changePct": 1.6589506172839392,
-   "ts": 1798697099000,
+   "change": 1.0330000000000013,
+   "changePct": 2.4908371913580276,
+   "ts": 1798700696000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "HG=F": {
-   "price": 6.313,
+   "price": 6.272,
    "prev": 5.4355,
-   "change": 0.8774999999999995,
-   "changePct": 16.143869009290764,
-   "ts": 1798697098000,
+   "change": 0.8365,
+   "changePct": 15.389568576947843,
+   "ts": 1798700699000,
    "currency": "USD",
    "exchange": "CMX"
   },
   "CL=F": {
-   "price": 79.39,
+   "price": 79.72,
    "prev": 78.93,
-   "change": 0.45999999999999375,
-   "changePct": 0.5827948815405977,
-   "ts": 1798697098000,
+   "change": 0.789999999999992,
+   "changePct": 1.0008868617762472,
+   "ts": 1798700696000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "BZ=F": {
-   "price": 87.54,
+   "price": 87.86,
    "prev": 87.18,
-   "change": 0.35999999999999943,
-   "changePct": 0.41293874741913217,
-   "ts": 1798697083000,
+   "change": 0.6799999999999926,
+   "changePct": 0.7799954117916867,
+   "ts": 1798700665000,
    "currency": "USD",
    "exchange": "NYM"
   },
   "NG=F": {
-   "price": 2.751,
+   "price": 2.727,
    "prev": 2.766,
-   "change": -0.015000000000000124,
-   "changePct": -0.5422993492407854,
-   "ts": 1798697076000,
+   "change": -0.039000000000000146,
+   "changePct": -1.4099783080260357,
+   "ts": 1798700697000,
    "currency": "USD",
    "exchange": "NYM"
   },
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50865.81,
+   "price": 50905.85,
    "prev": 49941.16,
-   "change": 924.6499999999942,
-   "changePct": 1.8514788202756884,
-   "ts": 1798700445000,
+   "change": 964.689999999995,
+   "changePct": 1.9316531694497985,
+   "ts": 1798701356000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1639.11,
+   "price": 1639.57,
    "prev": 1594.5442,
-   "change": 44.565799999999854,
-   "changePct": 2.7948927348642862,
-   "ts": 1798700446000,
+   "change": 45.02579999999989,
+   "changePct": 2.823741104197669,
+   "ts": 1798701359000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 60.36486,
    "change": 0.5351399999999984,
    "changePct": 0.8865091379322313,
-   "ts": 1798700446000,
+   "ts": 1798701360000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50865.81,
-    "price_change_percentage_24h": 1.8514788202756884,
+    "current_price": 50905.85,
+    "price_change_percentage_24h": 1.9316531694497985,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1639.11,
-    "price_change_percentage_24h": 2.7948927348642862,
+    "current_price": 1639.57,
+    "price_change_percentage_24h": 2.823741104197669,
     "total_volume": null
    },
    {
@@ -472,16 +472,16 @@
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.88580272430607,
-    "eth": 10.741587504944837,
-    "usdt": 9.050650439326724,
-    "usdc": 3.6864717681622374,
-    "bnb": 3.3397499653258977,
-    "xrp": 2.6122895444257463,
-    "sol": 1.9505609603344372,
-    "figr_heloc": 1.5958624387018807,
-    "trx": 1.455305408844077,
-    "zec": 0.9510252181787403
+    "btc": 54.858838788779885,
+    "eth": 10.743207974597963,
+    "usdt": 9.074456758284427,
+    "usdc": 3.6959095704950347,
+    "bnb": 3.3431097292469603,
+    "xrp": 2.6048585323192683,
+    "sol": 1.946877333596488,
+    "figr_heloc": 1.5954869908805722,
+    "trx": 1.457769618396988,
+    "zec": 0.9518140396417799
    }
   }
  },
@@ -525,13 +525,13 @@
    {
     "key": "growth",
     "label": "Growth",
-    "pct": 19,
+    "pct": 18,
     "inputs": 2
    },
    {
     "key": "inflation",
     "label": "Inflation",
-    "pct": 36,
+    "pct": 37,
     "inputs": 2
    },
    {
@@ -561,18 +561,18 @@
    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
   },
   {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "pubDate": "Thu, 31 Dec 2026 05:39:43 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
-  },
-  {
    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "pubDate": "Thu, 31 Dec 2026 05:39:43 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
   },
   {
    "title": "Trump signs legislation to ban Chinese cars from US market",
