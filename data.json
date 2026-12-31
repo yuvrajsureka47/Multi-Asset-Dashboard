@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:00:54.913Z",
+ "generated_at": "2026-12-31T12:15:49.539Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,16 +45,16 @@
    "prev": 6296.88,
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
-   "ts": 1798717545000,
+   "ts": 1798718430000,
    "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10952.4,
+   "price": 10953.75,
    "prev": 10948.63,
-   "change": 3.7700000000004366,
-   "changePct": 0.034433531866548024,
-   "ts": 1798717549000,
+   "change": 5.1200000000008,
+   "changePct": 0.04676384168613608,
+   "ts": 1798718444000,
    "currency": "GBP",
    "exchange": "FGI"
   },
@@ -180,34 +180,34 @@
    "prev": 1.0603,
    "change": -0.0013000000000000789,
    "changePct": -0.1226068093935753,
-   "ts": 1798718441000,
+   "ts": 1798719341000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2711,
+   "price": 1.2712,
    "prev": 1.2706,
-   "change": 0.0004999999999999449,
-   "changePct": 0.03935148748622265,
-   "ts": 1798718441000,
+   "change": 0.000600000000000156,
+   "changePct": 0.04722178498348465,
+   "ts": 1798719341000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.516,
+   "price": 162.55,
    "prev": 162.378,
-   "change": 0.13800000000000523,
-   "changePct": 0.0849868824594497,
-   "ts": 1798718450000,
+   "change": 0.17200000000002547,
+   "changePct": 0.10592567958715188,
+   "ts": 1798719344000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.057,
+   "price": 107.05,
    "prev": 107,
-   "change": 0.05700000000000216,
-   "changePct": 0.0532710280373852,
-   "ts": 1798717850000,
+   "change": 0.04999999999999716,
+   "changePct": 0.04672897196261417,
+   "ts": 1798718743000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50946.61,
+   "price": 50925.49,
    "prev": 49941.16,
-   "change": 1005.4499999999971,
-   "changePct": 2.013269215212456,
-   "ts": 1798718450000,
+   "change": 984.3299999999945,
+   "changePct": 1.970979448615119,
+   "ts": 1798719343000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1637.72,
+   "price": 1636,
    "prev": 1594.5442,
-   "change": 43.17579999999998,
-   "changePct": 2.707720488400383,
-   "ts": 1798718446000,
+   "change": 41.455799999999954,
+   "changePct": 2.599852672632088,
+   "ts": 1798719346000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.27,
+   "price": 61.41,
    "prev": 60.36486,
-   "change": 0.9051400000000029,
-   "changePct": 1.4994485202152428,
-   "ts": 1798718449000,
+   "change": 1.0451399999999964,
+   "changePct": 1.7313715297277197,
+   "ts": 1798719346000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50946.61,
-    "price_change_percentage_24h": 2.013269215212456,
+    "current_price": 50925.49,
+    "price_change_percentage_24h": 1.970979448615119,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1637.72,
-    "price_change_percentage_24h": 2.707720488400383,
+    "current_price": 1636,
+    "price_change_percentage_24h": 2.599852672632088,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.27,
-    "price_change_percentage_24h": 1.4994485202152428,
+    "current_price": 61.41,
+    "price_change_percentage_24h": 1.7313715297277197,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.90569689391497,
-    "eth": 10.729234520927669,
-    "usdt": 9.052460072271936,
-    "usdc": 3.684475692062362,
-    "bnb": 3.334971206232588,
-    "xrp": 2.587001167943073,
-    "sol": 1.9569679293576911,
-    "figr_heloc": 1.5921147044682515,
-    "trx": 1.4558304556190709,
-    "zec": 0.9641809761981106
+    "btc": 54.88491320461686,
+    "eth": 10.725627065798411,
+    "usdt": 9.06455695596795,
+    "usdc": 3.689671396097164,
+    "bnb": 3.3348568723153824,
+    "xrp": 2.5857870884425043,
+    "sol": 1.9610500019812498,
+    "figr_heloc": 1.595831296621006,
+    "trx": 1.458561939831301,
+    "zec": 0.9613756488897878
    }
   }
  },
@@ -501,8 +501,8 @@
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 83,
-    "detail": "VIX 17.8 vs 21.2 50-day average"
+    "score": 82,
+    "detail": "VIX 17.9 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 72,
+    "pct": 73,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 72,
+  "leading_pct": 73,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -559,6 +559,20 @@
    "pubDate": "Thu, 31 Dec 2026 10:34:24 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+  },
+  {
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "description": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+   "pubDate": "Thu, 31 Dec 2026 12:06:55 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
+   "description": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
+   "pubDate": "Thu, 31 Dec 2026 12:00:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html"
   },
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
