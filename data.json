@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:30:49.803Z",
+ "generated_at": "2026-12-31T11:46:04.792Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -45,16 +45,16 @@
    "prev": 6296.88,
    "change": 14.4399999999996,
    "changePct": 0.22931991716531996,
-   "ts": 1798715730000,
+   "ts": 1798716660000,
    "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
-   "price": 10951.27,
+   "price": 10946.6,
    "prev": 10948.63,
-   "change": 2.640000000001237,
-   "changePct": 0.024112605869421447,
-   "ts": 1798715744000,
+   "change": -2.029999999998836,
+   "changePct": -0.01854113254351308,
+   "ts": 1798716659000,
    "currency": "GBP",
    "exchange": "FGI"
   },
@@ -176,38 +176,38 @@
    "exchange": "CGI"
   },
   "EURUSD=X": {
-   "price": 1.0594,
+   "price": 1.0591,
    "prev": 1.0603,
-   "change": -0.0009000000000001229,
-   "changePct": -0.08488163727248164,
-   "ts": 1798716586000,
+   "change": -0.0012000000000000899,
+   "changePct": -0.11317551636330188,
+   "ts": 1798717541000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "GBPUSD=X": {
-   "price": 1.2718,
+   "price": 1.2711,
    "prev": 1.2706,
-   "change": 0.0012000000000000899,
-   "changePct": 0.09444356996695183,
-   "ts": 1798716646000,
+   "change": 0.0004999999999999449,
+   "changePct": 0.03935148748622265,
+   "ts": 1798717541000,
    "currency": "USD",
    "exchange": "CCY"
   },
   "USDJPY=X": {
-   "price": 162.51,
+   "price": 162.505,
    "prev": 162.378,
-   "change": 0.132000000000005,
-   "changePct": 0.08129180061338667,
-   "ts": 1798716643000,
+   "change": 0.12700000000000955,
+   "changePct": 0.0782125657416704,
+   "ts": 1798717561000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.038,
+   "price": 106.976,
    "prev": 107,
-   "change": 0.0379999999999967,
-   "changePct": 0.0355140186915857,
-   "ts": 1798716044000,
+   "change": -0.02400000000000091,
+   "changePct": -0.022429906542056927,
+   "ts": 1798716960000,
    "currency": "USD",
    "exchange": "NYB"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 50990.16,
+   "price": 51027.53,
    "prev": 49941.16,
-   "change": 1049,
-   "changePct": 2.100471835255729,
-   "ts": 1798716620000,
+   "change": 1086.3699999999953,
+   "changePct": 2.1752998929139715,
+   "ts": 1798717559000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1638.09,
+   "price": 1639.52,
    "prev": 1594.5442,
-   "change": 43.54579999999987,
-   "changePct": 2.7309246115598347,
-   "ts": 1798716617000,
+   "change": 44.975799999999936,
+   "changePct": 2.820605411878826,
+   "ts": 1798717561000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61,
+   "price": 61.27,
    "prev": 60.36486,
-   "change": 0.6351399999999998,
-   "changePct": 1.0521684304411538,
-   "ts": 1798716618000,
+   "change": 0.9051400000000029,
+   "changePct": 1.4994485202152428,
+   "ts": 1798717562000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,45 +451,45 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 50990.16,
-    "price_change_percentage_24h": 2.100471835255729,
+    "current_price": 51027.53,
+    "price_change_percentage_24h": 2.1752998929139715,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1638.09,
-    "price_change_percentage_24h": 2.7309246115598347,
+    "current_price": 1639.52,
+    "price_change_percentage_24h": 2.820605411878826,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61,
-    "price_change_percentage_24h": 1.0521684304411538,
+    "current_price": 61.27,
+    "price_change_percentage_24h": 1.4994485202152428,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.91021576201736,
-    "eth": 10.72290534241033,
-    "usdt": 9.056426767455665,
-    "usdc": 3.6863447663827835,
-    "bnb": 3.3348098392153096,
-    "xrp": 2.5880878496162545,
-    "sol": 1.9446989075421888,
-    "figr_heloc": 1.5955166422925962,
-    "trx": 1.4552381825422944,
-    "zec": 0.9729005716782098
+    "btc": 54.918342372046155,
+    "eth": 10.726909553496563,
+    "usdt": 9.048961874631004,
+    "usdc": 3.6831989790218547,
+    "bnb": 3.333915869175367,
+    "xrp": 2.588223801639076,
+    "sol": 1.9537542124576743,
+    "figr_heloc": 1.5921606404613389,
+    "trx": 1.4552803850184985,
+    "zec": 0.967201196230285
    }
   }
  },
  "sentiment": {
-  "composite": 45,
-  "label": "Neutral",
-  "band": "neutral",
-  "color": "var(--gold)",
+  "composite": 44,
+  "label": "Fear",
+  "band": "fear",
+  "color": "#ff7a35",
   "coverage": 4,
   "components": [
    {
@@ -501,8 +501,8 @@
    {
     "key": "volatility",
     "label": "Market Volatility",
-    "score": 85,
-    "detail": "VIX 17.6 vs 21.2 50-day average"
+    "score": 83,
+    "detail": "VIX 17.7 vs 21.2 50-day average"
    },
    {
     "key": "safehaven",
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 71,
+    "pct": 72,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 71,
+  "leading_pct": 72,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
@@ -573,13 +573,6 @@
    "pubDate": "Thu, 31 Dec 2026 09:21:59 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "pubDate": "Thu, 31 Dec 2026 05:39:43 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
   },
   {
    "title": "Trump signs legislation to ban Chinese cars from US market",
