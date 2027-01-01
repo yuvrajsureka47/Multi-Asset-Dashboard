@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:15:47.871Z",
+ "generated_at": "2027-01-01T08:31:00.051Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3610.97,
+   "price": 3610.972,
    "prev": 3583.57,
-   "change": 27.399999999999636,
-   "changePct": 0.7646006635840694,
-   "ts": 1798700400000,
+   "change": 27.402000000000044,
+   "changePct": 0.7646564738514956,
+   "ts": 1798700424000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25264.3,
+   "price": 25258.3,
    "prev": 25078.7,
-   "change": 185.59999999999854,
-   "changePct": 0.7400702588252124,
-   "ts": 1798791343000,
+   "change": 179.59999999999854,
+   "changePct": 0.7161455737338799,
+   "ts": 1798792255000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62736.35,
+   "price": 62724.35,
    "prev": 62653.4,
-   "change": 82.94999999999709,
-   "changePct": 0.13239504959028098,
-   "ts": 1798791343000,
+   "change": 70.94999999999709,
+   "changePct": 0.11324205869114379,
+   "ts": 1798792255000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1220.3,
+   "price": 1220.5,
    "prev": 1231,
-   "change": -10.700000000000045,
-   "changePct": -0.8692120227457389,
-   "ts": 1798791343000,
+   "change": -10.5,
+   "changePct": -0.8529650690495532,
+   "ts": 1798792254000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2498,
+   "price": 2490.3,
    "prev": 2518.9,
-   "change": -20.90000000000009,
-   "changePct": -0.8297272619000392,
-   "ts": 1798791343000,
+   "change": -28.59999999999991,
+   "changePct": -1.135416253126361,
+   "ts": 1798792256000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -198,25 +198,25 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798791152000,
+   "ts": 1798792093000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.44,
-   "prev": 107,
-   "change": 0.4399999999999977,
-   "changePct": 0.4112149532710259,
-   "ts": 1798693140000,
+   "price": 107.447,
+   "prev": 107.44,
+   "change": 0.007000000000005002,
+   "changePct": 0.00651526433358619,
+   "ts": 1798758003000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.615,
+   "price": 93.6325,
    "prev": 93.58,
-   "change": 0.03499999999999659,
-   "changePct": 0.03740115409275122,
-   "ts": 1798791303000,
+   "change": 0.052499999999994884,
+   "changePct": 0.05610173113912682,
+   "ts": 1798792236000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49328.06,
+   "price": 49347.32,
    "prev": 49322.438,
-   "change": 5.621999999995751,
-   "changePct": 0.01139846331196311,
-   "ts": 1798791342000,
+   "change": 24.881999999997788,
+   "changePct": 0.05044762791327912,
+   "ts": 1798792256000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1598.16,
+   "price": 1600.68,
    "prev": 1597.6152,
-   "change": 0.544800000000123,
-   "changePct": 0.03410082728307311,
-   "ts": 1798791342000,
+   "change": 3.0648000000001048,
+   "changePct": 0.1918359314558415,
+   "ts": 1798792255000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.05,
+   "price": 60.12,
    "prev": 59.759136,
-   "change": 0.2908639999999991,
-   "changePct": 0.4867272512105916,
-   "ts": 1798791345000,
+   "change": 0.3608639999999994,
+   "changePct": 0.6038641522528027,
+   "ts": 1798792256000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49328.06,
-    "price_change_percentage_24h": 0.01139846331196311,
+    "current_price": 49347.32,
+    "price_change_percentage_24h": 0.05044762791327912,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1598.16,
-    "price_change_percentage_24h": 0.03410082728307311,
+    "current_price": 1600.68,
+    "price_change_percentage_24h": 0.1918359314558415,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.05,
-    "price_change_percentage_24h": 0.4867272512105916,
+    "current_price": 60.12,
+    "price_change_percentage_24h": 0.6038641522528027,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.43994785275169,
-    "eth": 10.728727931663915,
-    "usdt": 9.265482009742072,
-    "usdc": 3.7725525532292035,
-    "bnb": 3.335138263060334,
-    "xrp": 2.5949074927402114,
-    "sol": 1.9682858926954654,
-    "figr_heloc": 1.6470387068054197,
-    "trx": 1.490834594029049,
-    "zec": 0.9571719401671228
+    "btc": 54.44461839365713,
+    "eth": 10.737404380178518,
+    "usdt": 9.264347776410107,
+    "usdc": 3.7716865636259733,
+    "bnb": 3.334467908381539,
+    "xrp": 2.5955222870382935,
+    "sol": 1.9662666731980014,
+    "figr_heloc": 1.6462076938665293,
+    "trx": 1.4900875671329048,
+    "zec": 0.9583577281071555
    }
   }
  },
