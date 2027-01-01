@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:30:47.507Z",
+ "generated_at": "2027-01-01T19:45:47.266Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798831603000,
+   "ts": 1798832551000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49079.73,
+   "price": 49089.46,
    "prev": 49322.438,
-   "change": -242.70799999999872,
-   "changePct": -0.49208435317004956,
-   "ts": 1798831843000,
+   "change": -232.9780000000028,
+   "changePct": -0.4723570233896443,
+   "ts": 1798832731000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1611.13,
+   "price": 1612.21,
    "prev": 1597.6152,
-   "change": 13.51480000000015,
-   "changePct": 0.8459358674103846,
-   "ts": 1798831843000,
+   "change": 14.594800000000077,
+   "changePct": 0.913536626341567,
+   "ts": 1798832740000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.7,
+   "price": 60.84,
    "prev": 59.759136,
-   "change": 0.9408640000000048,
-   "changePct": 1.574427046602556,
-   "ts": 1798831842000,
+   "change": 1.0808640000000054,
+   "changePct": 1.8087008486869778,
+   "ts": 1798832744000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49079.73,
-    "price_change_percentage_24h": -0.49208435317004956,
+    "current_price": 49089.46,
+    "price_change_percentage_24h": -0.4723570233896443,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1611.13,
-    "price_change_percentage_24h": 0.8459358674103846,
+    "current_price": 1612.21,
+    "price_change_percentage_24h": 0.913536626341567,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.7,
-    "price_change_percentage_24h": 1.574427046602556,
+    "current_price": 60.84,
+    "price_change_percentage_24h": 1.8087008486869778,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.14742405737791,
-    "eth": 10.814121242406538,
-    "usdt": 9.278110805625865,
-    "usdc": 3.77352613888893,
-    "bnb": 3.341570936864638,
-    "xrp": 2.624889647617198,
-    "sol": 1.9886068418076497,
-    "figr_heloc": 1.6522721730730512,
-    "trx": 1.4961592234641536,
-    "zec": 0.9644758101509018
+    "btc": 54.153007725924816,
+    "eth": 10.813995205690851,
+    "usdt": 9.269185999272002,
+    "usdc": 3.770159571443401,
+    "bnb": 3.342056197597164,
+    "xrp": 2.6269693633483517,
+    "sol": 1.9894269613688378,
+    "figr_heloc": 1.6520883830252995,
+    "trx": 1.496169400842522,
+    "zec": 0.9676303676932502
    }
   }
  },
@@ -559,13 +559,6 @@
    "pubDate": "Fri, 01 Jan 2027 17:22:10 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
-  },
-  {
-   "title": "How Should Your Child Empty A $2 Million IRA?",
-   "description": "",
-   "pubDate": "2027-01-01T13:31:45.000Z",
-   "source": "Trefis",
-   "link": "https://finance.yahoo.com/markets/options/articles/child-empty-2-million-ira-133145593.html"
   }
  ]
 }
