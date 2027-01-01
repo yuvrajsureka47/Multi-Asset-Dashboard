@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:30:46.224Z",
+ "generated_at": "2027-01-01T22:45:45.678Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47737.21,
+   "price": 47455.2,
    "prev": 49322.438,
-   "change": -1585.2280000000028,
-   "changePct": -3.2140098184116583,
-   "ts": 1798842641000,
+   "change": -1867.2380000000048,
+   "changePct": -3.785777986076043,
+   "ts": 1798843539000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1570.23,
+   "price": 1561.31,
    "prev": 1597.6152,
-   "change": -27.38519999999994,
-   "changePct": -1.7141299106317929,
-   "ts": 1798842642000,
+   "change": -36.30520000000001,
+   "changePct": -2.2724621047671567,
+   "ts": 1798843540000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.3,
+   "price": 58.99,
    "prev": 59.759136,
-   "change": -0.4591360000000009,
-   "changePct": -0.768310974241664,
-   "ts": 1798842637000,
+   "change": -0.769135999999996,
+   "changePct": -1.2870601074285881,
+   "ts": 1798843539000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47737.21,
-    "price_change_percentage_24h": -3.2140098184116583,
+    "current_price": 47455.2,
+    "price_change_percentage_24h": -3.785777986076043,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1570.23,
-    "price_change_percentage_24h": -1.7141299106317929,
+    "current_price": 1561.31,
+    "price_change_percentage_24h": -2.2724621047671567,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.3,
-    "price_change_percentage_24h": -0.768310974241664,
+    "current_price": 58.99,
+    "price_change_percentage_24h": -1.2870601074285881,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.82949113377501,
-    "eth": 10.759623346678943,
-    "usdt": 9.453088078352739,
-    "usdc": 3.844644186192623,
-    "bnb": 3.3384831409598528,
-    "xrp": 2.6284063360100864,
-    "sol": 1.9841482288581953,
-    "figr_heloc": 1.7325239806180381,
-    "trx": 1.5194108218138536,
-    "zec": 0.9540672475274986
+    "btc": 53.78450031367565,
+    "eth": 10.753761934662172,
+    "usdt": 9.474851653052713,
+    "usdc": 3.853793480853931,
+    "bnb": 3.340852043160835,
+    "xrp": 2.628200523563553,
+    "sol": 1.9846486564206445,
+    "figr_heloc": 1.7416775022710662,
+    "trx": 1.522801224983644,
+    "zec": 0.9558845973210124
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
-   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-   "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-   "pubDate": "Fri, 01 Jan 2027 21:01:48 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
-  },
-  {
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
    "pubDate": "Fri, 01 Jan 2027 17:22:10 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "pubDate": "Fri, 01 Jan 2027 21:01:48 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
   }
  ]
 }
