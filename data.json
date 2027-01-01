@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:30:47.306Z",
+ "generated_at": "2027-01-01T10:45:50.804Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798799174000,
+   "ts": 1798800121000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49421.64,
+   "price": 49455.22,
    "prev": 49322.438,
-   "change": 99.2019999999975,
-   "changePct": 0.2011295548691196,
-   "ts": 1798799443000,
+   "change": 132.78199999999924,
+   "changePct": 0.2692121585717219,
+   "ts": 1798800347000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1612.55,
+   "price": 1614.08,
    "prev": 1597.6152,
-   "change": 14.934799999999996,
-   "changePct": 0.9348183467458243,
-   "ts": 1798799437000,
+   "change": 16.46479999999997,
+   "changePct": 1.0305860885650042,
+   "ts": 1798800348000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.63,
+   "price": 60.76,
    "prev": 59.759136,
-   "change": 0.8708640000000045,
-   "changePct": 1.457290145560345,
-   "ts": 1798799435000,
+   "change": 1.000864,
+   "changePct": 1.6748301046387284,
+   "ts": 1798800345000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49421.64,
-    "price_change_percentage_24h": 0.2011295548691196,
+    "current_price": 49455.22,
+    "price_change_percentage_24h": 0.2692121585717219,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1612.55,
-    "price_change_percentage_24h": 0.9348183467458243,
+    "current_price": 1614.08,
+    "price_change_percentage_24h": 1.0305860885650042,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.63,
-    "price_change_percentage_24h": 1.457290145560345,
+    "current_price": 60.76,
+    "price_change_percentage_24h": 1.6748301046387284,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.38848037648745,
-    "eth": 10.783983547449202,
-    "usdt": 9.24595457522285,
-    "usdc": 3.764316819827634,
-    "bnb": 3.3299865051399307,
-    "xrp": 2.6063205684092705,
-    "sol": 1.9799402525720207,
-    "figr_heloc": 1.64286040336671,
-    "trx": 1.4900630936313677,
-    "zec": 0.9587629677453617
+    "btc": 55.278724351615494,
+    "eth": 10.966348537068765,
+    "usdt": 9.39390098751286,
+    "usdc": 3.8240840883207623,
+    "bnb": 3.3837348382589747,
+    "xrp": 2.650588135651264,
+    "sol": 2.0121842431083,
+    "trx": 1.5135528676023657,
+    "zec": 0.9754209071569186,
+    "hype": 0.9289905248657911
    }
   }
  },
@@ -556,7 +556,7 @@
   {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
    "description": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-   "pubDate": "Fri, 01 Jan 2027 09:24:42 GMT",
+   "pubDate": "Fri, 01 Jan 2027 10:43:50 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
   },
