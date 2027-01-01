@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:00:45.398Z",
+ "generated_at": "2027-01-01T15:15:47.475Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798815541000,
+   "ts": 1798816483000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49044.97,
+   "price": 48972.21,
    "prev": 49322.438,
-   "change": -277.46800000000076,
-   "changePct": -0.562559377133792,
-   "ts": 1798815638000,
+   "change": -350.2280000000028,
+   "changePct": -0.7100784434054188,
+   "ts": 1798816542000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1612.8,
+   "price": 1612.17,
    "prev": 1597.6152,
-   "change": 15.184799999999996,
-   "changePct": 0.950466670572488,
-   "ts": 1798815638000,
+   "change": 14.554800000000114,
+   "changePct": 0.911032894529303,
+   "ts": 1798816541000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.62,
+   "price": 60.52,
    "prev": 59.759136,
-   "change": 0.8608639999999994,
-   "changePct": 1.4405563025543064,
-   "ts": 1798815638000,
+   "change": 0.7608640000000051,
+   "changePct": 1.273217872494015,
+   "ts": 1798816543000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49044.97,
-    "price_change_percentage_24h": -0.562559377133792,
+    "current_price": 48972.21,
+    "price_change_percentage_24h": -0.7100784434054188,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1612.8,
-    "price_change_percentage_24h": 0.950466670572488,
+    "current_price": 1612.17,
+    "price_change_percentage_24h": 0.911032894529303,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.62,
-    "price_change_percentage_24h": 1.4405563025543064,
+    "current_price": 60.52,
+    "price_change_percentage_24h": 1.273217872494015,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.14286297393124,
-    "eth": 10.812687222752503,
-    "usdt": 9.305220629874023,
-    "usdc": 3.7883569780277093,
-    "bnb": 3.3395819976545433,
-    "xrp": 2.60809001334144,
-    "sol": 1.9836468425291107,
-    "figr_heloc": 1.6534768084408809,
-    "trx": 1.5074113019038822,
-    "zec": 0.9549996893876674
+    "btc": 54.17325271771646,
+    "eth": 10.825048558339468,
+    "usdt": 9.293811322862675,
+    "usdc": 3.7833683010517247,
+    "bnb": 3.3339836464994304,
+    "xrp": 2.608488162605805,
+    "sol": 1.9834193586836686,
+    "figr_heloc": 1.6492180504901932,
+    "trx": 1.4896941988963175,
+    "zec": 0.9567933871438301
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
-   "title": "How Should Your Child Empty A $2 Million IRA?",
-   "description": "",
-   "pubDate": "2027-01-01T13:31:45.000Z",
-   "source": "Trefis",
-   "link": "https://finance.yahoo.com/markets/options/articles/child-empty-2-million-ira-133145593.html"
-  },
-  {
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
    "pubDate": "Fri, 01 Jan 2027 11:00:01 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "title": "How Should Your Child Empty A $2 Million IRA?",
+   "description": "",
+   "pubDate": "2027-01-01T13:31:45.000Z",
+   "source": "Trefis",
+   "link": "https://finance.yahoo.com/markets/options/articles/child-empty-2-million-ira-133145593.html"
   },
   {
    "title": "Is Your Advisor Worth 1% A Year?",
