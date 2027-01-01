@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:45:47.653Z",
+ "generated_at": "2027-01-01T17:00:47.578Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798821841000,
+   "ts": 1798822783000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49009.65,
+   "price": 49084.53,
    "prev": 49322.438,
-   "change": -312.78800000000047,
-   "changePct": -0.6341697869841724,
-   "ts": 1798821943000,
+   "change": -237.90800000000309,
+   "changePct": -0.482352474141694,
+   "ts": 1798822842000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1611.67,
+   "price": 1613.64,
    "prev": 1597.6152,
-   "change": 14.054800000000114,
-   "changePct": 0.8797362468759758,
-   "ts": 1798821941000,
+   "change": 16.02480000000014,
+   "changePct": 1.0030450386300869,
+   "ts": 1798822843000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.57,
+   "price": 60.67,
    "prev": 59.759136,
-   "change": 0.8108640000000022,
-   "changePct": 1.3568870875241608,
-   "ts": 1798821941000,
+   "change": 0.9108640000000037,
+   "changePct": 1.524225517584464,
+   "ts": 1798822841000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49009.65,
-    "price_change_percentage_24h": -0.6341697869841724,
+    "current_price": 49084.53,
+    "price_change_percentage_24h": -0.482352474141694,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1611.67,
-    "price_change_percentage_24h": 0.8797362468759758,
+    "current_price": 1613.64,
+    "price_change_percentage_24h": 1.0030450386300869,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.57,
-    "price_change_percentage_24h": 1.3568870875241608,
+    "current_price": 60.67,
+    "price_change_percentage_24h": 1.524225517584464,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.15729109851153,
-    "eth": 10.819064875942377,
-    "usdt": 9.273388586960413,
-    "usdc": 3.7728251395407155,
-    "bnb": 3.3388514540415275,
-    "xrp": 2.618806041244367,
-    "sol": 1.9864020272625162,
-    "figr_heloc": 1.653349256457675,
-    "trx": 1.4938217341464939,
-    "zec": 0.9683128936273343
+    "btc": 54.14663097456,
+    "eth": 10.828196627450632,
+    "usdt": 9.273085614419605,
+    "usdc": 3.7731405365739956,
+    "bnb": 3.342624451183724,
+    "xrp": 2.6213857625461707,
+    "sol": 1.9865933721096962,
+    "figr_heloc": 1.6516693030897847,
+    "trx": 1.492549303951611,
+    "zec": 0.9696907508483933
    }
   }
  },
@@ -553,13 +553,6 @@
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
-  {
-   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-   "pubDate": "Fri, 01 Jan 2027 11:00:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
-  },
   {
    "title": "How Should Your Child Empty A $2 Million IRA?",
    "description": "",
