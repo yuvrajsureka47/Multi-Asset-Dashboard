@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:45:49.464Z",
+ "generated_at": "2027-01-01T13:00:49.811Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798807352000,
+   "ts": 1798808293000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49370.06,
+   "price": 49347.69,
    "prev": 49322.438,
-   "change": 47.62199999999575,
-   "changePct": 0.09655240481015101,
-   "ts": 1798807546000,
+   "change": 25.252000000000407,
+   "changePct": 0.05119779358838751,
+   "ts": 1798808445000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1613.6,
+   "price": 1614.76,
    "prev": 1597.6152,
-   "change": 15.98479999999995,
-   "changePct": 1.0005413068178088,
-   "ts": 1798807540000,
+   "change": 17.144800000000032,
+   "changePct": 1.0731495293735334,
+   "ts": 1798808444000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.65,
+   "price": 60.68,
    "prev": 59.759136,
-   "change": 0.8908640000000005,
-   "changePct": 1.4907578315723984,
-   "ts": 1798807544000,
+   "change": 0.9208640000000017,
+   "changePct": 1.5409593605904908,
+   "ts": 1798808443000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49370.06,
-    "price_change_percentage_24h": 0.09655240481015101,
+    "current_price": 49347.69,
+    "price_change_percentage_24h": 0.05119779358838751,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1613.6,
-    "price_change_percentage_24h": 1.0005413068178088,
+    "current_price": 1614.76,
+    "price_change_percentage_24h": 1.0731495293735334,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.65,
-    "price_change_percentage_24h": 1.4907578315723984,
+    "current_price": 60.68,
+    "price_change_percentage_24h": 1.5409593605904908,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.22739220311931,
-    "eth": 10.972215852699678,
-    "usdt": 9.397099421218549,
-    "usdc": 3.8265664443941074,
-    "bnb": 3.380788175796063,
-    "xrp": 2.6477159967641204,
-    "sol": 2.013952154112503,
-    "trx": 1.5173381241763433,
-    "zec": 0.9741312960391071,
-    "hype": 0.9367425294178361
+    "btc": 55.195415941148184,
+    "eth": 10.980170187231565,
+    "usdt": 9.408067645444074,
+    "usdc": 3.8305975360336677,
+    "bnb": 3.386721878972692,
+    "xrp": 2.6497170189492456,
+    "sol": 2.0128063514380163,
+    "trx": 1.519843824686191,
+    "zec": 0.9726448348039806,
+    "hype": 0.9346005457291781
    }
   }
  },
@@ -553,6 +553,13 @@
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+   "pubDate": "Fri, 01 Jan 2027 11:00:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
   {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
    "description": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
