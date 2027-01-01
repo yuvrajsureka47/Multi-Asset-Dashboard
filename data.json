@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:00:44.962Z",
+ "generated_at": "2027-01-01T04:15:48.167Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -9,7 +9,7 @@
    "prev": 7331.44,
    "change": -65.82999999999993,
    "changePct": -0.8979136431587782,
-   "ts": 1798752626000,
+   "ts": 1798750800000,
    "currency": "USD",
    "exchange": "SNP"
   },
@@ -23,19 +23,19 @@
    "exchange": "NIM"
   },
   "^DJI": {
-   "price": 49520.78,
-   "prev": 49962.51,
-   "change": -441.7300000000032,
-   "changePct": -0.8841229153619448,
-   "ts": 1798752641000,
+   "price": 49520.8,
+   "prev": 49962.5,
+   "change": -441.6999999999971,
+   "changePct": -0.8840630472854583,
+   "ts": 1798750800000,
    "currency": "USD",
    "exchange": "DJI"
   },
   "^RUT": {
-   "price": 2621.4421,
-   "prev": 2645.1746,
-   "change": -23.732499999999618,
-   "changePct": -0.8971997538461023,
+   "price": 2621.442,
+   "prev": 2645.18,
+   "change": -23.73799999999983,
+   "changePct": -0.897405847617169,
    "ts": 1798752606000,
    "currency": "USD",
    "exchange": "WCB"
@@ -51,9 +51,9 @@
   },
   "^FTSE": {
    "price": 10960.29,
-   "prev": 10948.63,
-   "change": 11.660000000001673,
-   "changePct": 0.1064973425899101,
+   "prev": 10948.6,
+   "change": 11.69000000000051,
+   "changePct": 0.1067716420364294,
    "ts": 1798734481000,
    "currency": "GBP",
    "exchange": "FGI"
@@ -78,19 +78,19 @@
   },
   "^HSI": {
    "price": 22773.48,
-   "prev": 22723.81,
-   "change": 49.669999999998254,
-   "changePct": 0.2185813030473246,
+   "prev": 22723.8,
+   "change": 49.68000000000029,
+   "changePct": 0.21862540596203228,
    "ts": 1798690132000,
    "currency": "HKD",
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3610.9717,
-   "prev": 3583.5686,
-   "change": 27.403099999999995,
-   "changePct": 0.7646874682404572,
-   "ts": 1798700424000,
+   "price": 3610.97,
+   "prev": 3583.57,
+   "change": 27.399999999999636,
+   "changePct": 0.7646006635840694,
+   "ts": 1798700400000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25205.15,
+   "price": 25180.5,
    "prev": 25309.9,
-   "change": -104.75,
-   "changePct": -0.41386967155144827,
-   "ts": 1798776040000,
+   "change": -129.40000000000146,
+   "changePct": -0.5112623913962577,
+   "ts": 1798776943000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62699.3,
+   "price": 62672.65,
    "prev": 62959.55,
-   "change": -260.25,
-   "changePct": -0.4133606418724403,
-   "ts": 1798776041000,
+   "change": -286.90000000000146,
+   "changePct": -0.4556894069287367,
+   "ts": 1798776944000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1224.3,
+   "price": 1223.2,
    "prev": 1231,
-   "change": -6.7000000000000455,
-   "changePct": -0.5442729488220995,
-   "ts": 1798776036000,
+   "change": -7.7999999999999545,
+   "changePct": -0.633631194151093,
+   "ts": 1798776939000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2509,
+   "price": 2507.1,
    "prev": 2518.9,
-   "change": -9.900000000000091,
-   "changePct": -0.3930287030052837,
-   "ts": 1798776036000,
+   "change": -11.800000000000182,
+   "changePct": -0.4684584540871087,
+   "ts": 1798776939000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -180,7 +180,7 @@
    "prev": 1.054,
    "change": 0.0011999999999998678,
    "changePct": 0.11385199240985464,
-   "ts": 1798774184000,
+   "ts": 1798776884000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -189,7 +189,7 @@
    "prev": 1.2677,
    "change": -0.001000000000000112,
    "changePct": -0.07888301648655927,
-   "ts": 1798775984000,
+   "ts": 1798776884000,
    "currency": "USD",
    "exchange": "CCY"
   },
@@ -203,20 +203,20 @@
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.447,
-   "prev": 107.44,
-   "change": 0.007000000000005002,
-   "changePct": 0.00651526433358619,
-   "ts": 1798758003000,
+   "price": 107.44,
+   "prev": 107,
+   "change": 0.4399999999999977,
+   "changePct": 0.4112149532710259,
+   "ts": 1798693140000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.4975,
+   "price": 93.5225,
    "prev": 93.58,
-   "change": -0.08249999999999602,
-   "changePct": -0.08815986321863221,
-   "ts": 1798776000000,
+   "change": -0.05750000000000455,
+   "changePct": -0.06144475315238784,
+   "ts": 1798776901000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -410,38 +410,38 @@
    "exchange": "NYQ"
   },
   "TCEHY": {
-   "price": 44.59,
-   "prev": 44.5,
-   "change": 0.09000000000000341,
-   "changePct": 0.2022471910112436,
-   "ts": 1798750725000,
+   "price": 44.55,
+   "prev": 44.51,
+   "change": 0.03999999999999915,
+   "changePct": 0.08986744551785925,
+   "ts": 1798750800000,
    "currency": "USD",
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49155.83,
+   "price": 49156.57,
    "prev": 49322.438,
-   "change": -166.60800000000017,
-   "changePct": -0.3377935210745263,
-   "ts": 1798776039000,
+   "change": -165.8680000000022,
+   "changePct": -0.33629318972432426,
+   "ts": 1798776943000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1590.8,
+   "price": 1589.79,
    "prev": 1597.6152,
-   "change": -6.815200000000004,
-   "changePct": -0.4265858261739125,
-   "ts": 1798776040000,
+   "change": -7.825199999999995,
+   "changePct": -0.48980505443363304,
+   "ts": 1798776936000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.92,
+   "price": 59.87,
    "prev": 59.759136,
-   "change": 0.16086400000000367,
-   "changePct": 0.2691872921322083,
-   "ts": 1798776042000,
+   "change": 0.11086399999999941,
+   "changePct": 0.18551807710205082,
+   "ts": 1798776942000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49155.83,
-    "price_change_percentage_24h": -0.3377935210745263,
+    "current_price": 49156.57,
+    "price_change_percentage_24h": -0.33629318972432426,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1590.8,
-    "price_change_percentage_24h": -0.4265858261739125,
+    "current_price": 1589.79,
+    "price_change_percentage_24h": -0.48980505443363304,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.92,
-    "price_change_percentage_24h": 0.2691872921322083,
+    "current_price": 59.87,
+    "price_change_percentage_24h": 0.18551807710205082,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.41104255263372,
-    "eth": 10.70273013883366,
-    "usdt": 9.296589019134178,
-    "usdc": 3.785102947373018,
-    "bnb": 3.359247423120429,
-    "xrp": 2.596024417334677,
-    "sol": 1.9677622619906892,
-    "figr_heloc": 1.6526477613058195,
-    "trx": 1.4967601686639946,
-    "zec": 0.9460166490795794
+    "btc": 54.40258382130736,
+    "eth": 10.70390982005233,
+    "usdt": 9.296164664291059,
+    "usdc": 3.784956227540812,
+    "bnb": 3.361718591780092,
+    "xrp": 2.596651084749788,
+    "sol": 1.9686444434429315,
+    "figr_heloc": 1.6529936189262306,
+    "trx": 1.4959323627256151,
+    "zec": 0.9460477372336977
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "pubDate": "Fri, 01 Jan 2027 04:10:27 GMT",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "title": "Trump hikes Canada auto tariffs to 35%",
    "description": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
    "pubDate": "Thu, 31 Dec 2026 23:22:08 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-  },
-  {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "pubDate": "Thu, 31 Dec 2026 23:49:15 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
