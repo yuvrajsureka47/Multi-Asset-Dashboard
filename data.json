@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:00:45.374Z",
+ "generated_at": "2027-01-01T21:15:46.793Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798836961000,
+   "ts": 1798837903000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48767.79,
+   "price": 48412.15,
    "prev": 49322.438,
-   "change": -554.648000000001,
-   "changePct": -1.1245348415258811,
-   "ts": 1798837239000,
+   "change": -910.2880000000005,
+   "changePct": -1.8455859785357738,
+   "ts": 1798838143000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1602.15,
+   "price": 1587.5,
    "prev": 1597.6152,
-   "change": 4.534800000000132,
-   "changePct": 0.2838480755566254,
-   "ts": 1798837238000,
+   "change": -10.115199999999959,
+   "changePct": -0.6331437006858698,
+   "ts": 1798838143000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.4,
+   "price": 59.78,
    "prev": 59.759136,
-   "change": 0.6408640000000005,
-   "changePct": 1.0724117564216467,
-   "ts": 1798837236000,
+   "change": 0.020864000000003102,
+   "changePct": 0.034913490047786336,
+   "ts": 1798838145000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48767.79,
-    "price_change_percentage_24h": -1.1245348415258811,
+    "current_price": 48412.15,
+    "price_change_percentage_24h": -1.8455859785357738,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1602.15,
-    "price_change_percentage_24h": 0.2838480755566254,
+    "current_price": 1587.5,
+    "price_change_percentage_24h": -0.6331437006858698,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.4,
-    "price_change_percentage_24h": 1.0724117564216467,
+    "current_price": 59.78,
+    "price_change_percentage_24h": 0.034913490047786336,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.08442759546558,
-    "eth": 10.80232494540645,
-    "usdt": 9.315736267648017,
-    "usdc": 3.7881823819619034,
-    "bnb": 3.345978446137185,
-    "xrp": 2.621841674292585,
-    "sol": 1.9859931428107533,
-    "figr_heloc": 1.6695922521257913,
-    "trx": 1.5022510601454482,
-    "zec": 0.9626605072573932
+    "btc": 54.00387143572637,
+    "eth": 10.784616193281064,
+    "usdt": 9.358508670784342,
+    "usdc": 3.8068891411436616,
+    "bnb": 3.347695734783666,
+    "xrp": 2.624096678137835,
+    "sol": 1.9845315361193814,
+    "figr_heloc": 1.6902134045505712,
+    "trx": 1.5081807290283147,
+    "zec": 0.9591694480648036
    }
   }
  },
@@ -556,7 +556,7 @@
   {
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
    "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-   "pubDate": "Fri, 01 Jan 2027 20:58:33 GMT",
+   "pubDate": "Fri, 01 Jan 2027 21:01:48 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
   },
