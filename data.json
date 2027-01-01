@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:45:45.800Z",
+ "generated_at": "2027-01-01T01:00:46.906Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49172.65,
+   "price": 49257.6,
    "prev": 49322.438,
-   "change": -149.78800000000047,
-   "changePct": -0.3036913949793002,
-   "ts": 1798764342000,
+   "change": -64.83800000000338,
+   "changePct": -0.1314574109252332,
+   "ts": 1798765241000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1594.66,
+   "price": 1593.57,
    "prev": 1597.6152,
-   "change": -2.955199999999877,
-   "changePct": -0.1849757062902179,
-   "ts": 1798764341000,
+   "change": -4.0452000000000226,
+   "changePct": -0.2532023981744805,
+   "ts": 1798765243000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.81,
+   "price": 59.89,
    "prev": 59.759136,
-   "change": 0.05086400000000424,
-   "changePct": 0.08511501906587846,
-   "ts": 1798764338000,
+   "change": 0.13086400000000253,
+   "changePct": 0.21898576311411622,
+   "ts": 1798765241000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,45 +451,45 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49172.65,
-    "price_change_percentage_24h": -0.3036913949793002,
+    "current_price": 49257.6,
+    "price_change_percentage_24h": -0.1314574109252332,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1594.66,
-    "price_change_percentage_24h": -0.1849757062902179,
+    "current_price": 1593.57,
+    "price_change_percentage_24h": -0.2532023981744805,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.81,
-    "price_change_percentage_24h": 0.08511501906587846,
+    "current_price": 59.89,
+    "price_change_percentage_24h": 0.21898576311411622,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.485396827098356,
-    "eth": 10.7296779314777,
-    "usdt": 9.268364685480233,
-    "usdc": 3.7748718415085314,
-    "bnb": 3.3440111975814055,
-    "xrp": 2.589912199815659,
-    "sol": 1.9595729385875011,
-    "figr_heloc": 1.6395872961933868,
-    "trx": 1.4901638456565491,
-    "zec": 0.9444757544532381
+    "btc": 54.42180898647288,
+    "eth": 10.717104018622376,
+    "usdt": 9.299958199803353,
+    "usdc": 3.787252279470897,
+    "bnb": 3.3440941748889403,
+    "xrp": 2.593001474332702,
+    "sol": 1.9650973005072077,
+    "figr_heloc": 1.6434047330793482,
+    "trx": 1.4941768883392963,
+    "zec": 0.9481436403665207
    }
   }
  },
  "sentiment": {
-  "composite": 50,
-  "label": "Neutral",
-  "band": "neutral",
-  "color": "var(--gold)",
+  "composite": 44,
+  "label": "Fear",
+  "band": "fear",
+  "color": "#ff7a35",
   "coverage": 4,
   "components": [
    {
@@ -507,14 +507,14 @@
    {
     "key": "safehaven",
     "label": "Safe Haven Demand",
-    "score": 46,
-    "detail": "S&P -1.8% vs 20-yr Treasuries -2.5% over 20 days"
+    "score": 36,
+    "detail": "S&P -1.0% vs 20-yr Treasuries -0.9% over 20 days"
    },
    {
     "key": "credit",
     "label": "Credit Risk Appetite",
-    "score": 58,
-    "detail": "High-yield -1.0% vs investment-grade -1.3% over 20 days"
+    "score": 43,
+    "detail": "High-yield -0.2% vs investment-grade -0.2% over 20 days"
    }
   ],
   "as_of": "2026-12-31",
@@ -543,13 +543,13 @@
    {
     "key": "stress",
     "label": "Stress",
-    "pct": 76,
+    "pct": 72,
     "inputs": 2
    }
   ],
   "leading": "stress",
   "leading_label": "Stress",
-  "leading_pct": 76,
+  "leading_pct": 72,
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
