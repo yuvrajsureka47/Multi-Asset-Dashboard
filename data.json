@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:30:44.756Z",
+ "generated_at": "2027-01-01T23:45:50.269Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47237.34,
+   "price": 47231.47,
    "prev": 49322.438,
-   "change": -2085.0980000000054,
-   "changePct": -4.22748364547593,
-   "ts": 1798846044000,
+   "change": -2090.9680000000008,
+   "changePct": -4.239384922537691,
+   "ts": 1798847143000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1548.59,
+   "price": 1545.76,
    "prev": 1597.6152,
-   "change": -49.02520000000004,
-   "changePct": -3.0686488210678045,
-   "ts": 1798846043000,
+   "change": -51.85519999999997,
+   "changePct": -3.245787846785632,
+   "ts": 1798847147000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 58.54,
+   "price": 58.47,
    "prev": 59.759136,
-   "change": -1.2191359999999989,
-   "changePct": -2.0400830426999463,
-   "ts": 1798846040000,
+   "change": -1.2891359999999992,
+   "changePct": -2.1572199437421573,
+   "ts": 1798847143000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47237.34,
-    "price_change_percentage_24h": -4.22748364547593,
+    "current_price": 47231.47,
+    "price_change_percentage_24h": -4.239384922537691,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1548.59,
-    "price_change_percentage_24h": -3.0686488210678045,
+    "current_price": 1545.76,
+    "price_change_percentage_24h": -3.245787846785632,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 58.54,
-    "price_change_percentage_24h": -2.0400830426999463,
+    "current_price": 58.47,
+    "price_change_percentage_24h": -2.1572199437421573,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 53.6790073728211,
-    "eth": 10.708651980440234,
-    "usdt": 9.556031591984443,
-    "usdc": 3.8867539525223522,
-    "bnb": 3.33503277241625,
-    "xrp": 2.6255165595311563,
-    "sol": 1.9748112311096018,
-    "figr_heloc": 1.7596616289919371,
-    "trx": 1.5333889999191295,
-    "zec": 0.958151749402924
+    "btc": 53.7248646402541,
+    "eth": 10.675729286729553,
+    "usdt": 9.56504148601757,
+    "usdc": 3.8892145770752626,
+    "bnb": 3.334360869595391,
+    "xrp": 2.620537728897545,
+    "sol": 1.9735148435725474,
+    "figr_heloc": 1.7463817509763488,
+    "trx": 1.533462085488235,
+    "zec": 0.9615701310958744
    }
   }
  },
@@ -554,11 +554,11 @@
  },
  "news": [
   {
-   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-   "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-   "pubDate": "Fri, 01 Jan 2027 21:01:48 GMT",
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "description": "",
+   "pubDate": "Fri, 01 Jan 2027 23:38:42 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
   }
  ]
 }
