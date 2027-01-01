@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:31:00.051Z",
+ "generated_at": "2027-01-01T08:45:47.138Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -9,7 +9,7 @@
    "prev": 7331.44,
    "change": -65.82999999999993,
    "changePct": -0.8979136431587782,
-   "ts": 1798750800000,
+   "ts": 1798752626000,
    "currency": "USD",
    "exchange": "SNP"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25258.3,
+   "price": 25261.8,
    "prev": 25078.7,
-   "change": 179.59999999999854,
-   "changePct": 0.7161455737338799,
-   "ts": 1798792255000,
+   "change": 183.09999999999854,
+   "changePct": 0.7301016400371573,
+   "ts": 1798793142000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62724.35,
+   "price": 62728.1,
    "prev": 62653.4,
-   "change": 70.94999999999709,
-   "changePct": 0.11324205869114379,
-   "ts": 1798792255000,
+   "change": 74.69999999999709,
+   "changePct": 0.11922736834712416,
+   "ts": 1798793141000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1220.5,
+   "price": 1219.7,
    "prev": 1231,
-   "change": -10.5,
-   "changePct": -0.8529650690495532,
-   "ts": 1798792254000,
+   "change": -11.299999999999955,
+   "changePct": -0.9179528838342773,
+   "ts": 1798793141000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2490.3,
+   "price": 2491.4,
    "prev": 2518.9,
-   "change": -28.59999999999991,
-   "changePct": -1.135416253126361,
-   "ts": 1798792256000,
+   "change": -27.5,
+   "changePct": -1.091746397236889,
+   "ts": 1798793141000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798792093000,
+   "ts": 1798792723000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -212,11 +212,11 @@
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.6325,
+   "price": 93.635,
    "prev": 93.58,
-   "change": 0.052499999999994884,
-   "changePct": 0.05610173113912682,
-   "ts": 1798792236000,
+   "change": 0.05500000000000682,
+   "changePct": 0.058773242145764924,
+   "ts": 1798793133000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49347.32,
+   "price": 49354.22,
    "prev": 49322.438,
-   "change": 24.881999999997788,
-   "changePct": 0.05044762791327912,
-   "ts": 1798792256000,
+   "change": 31.781999999999243,
+   "changePct": 0.0644372040165558,
+   "ts": 1798793140000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1600.68,
+   "price": 1600.04,
    "prev": 1597.6152,
-   "change": 3.0648000000001048,
-   "changePct": 0.1918359314558415,
-   "ts": 1798792255000,
+   "change": 2.4248000000000047,
+   "changePct": 0.1517762224595763,
+   "ts": 1798793142000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.12,
+   "price": 60.2,
    "prev": 59.759136,
-   "change": 0.3608639999999994,
-   "changePct": 0.6038641522528027,
-   "ts": 1798792256000,
+   "change": 0.4408640000000048,
+   "changePct": 0.7377348963010524,
+   "ts": 1798793137000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49347.32,
-    "price_change_percentage_24h": 0.05044762791327912,
+    "current_price": 49354.22,
+    "price_change_percentage_24h": 0.0644372040165558,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1600.68,
-    "price_change_percentage_24h": 0.1918359314558415,
+    "current_price": 1600.04,
+    "price_change_percentage_24h": 0.1517762224595763,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.12,
-    "price_change_percentage_24h": 0.6038641522528027,
+    "current_price": 60.2,
+    "price_change_percentage_24h": 0.7377348963010524,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.44461839365713,
-    "eth": 10.737404380178518,
-    "usdt": 9.264347776410107,
-    "usdc": 3.7716865636259733,
-    "bnb": 3.334467908381539,
-    "xrp": 2.5955222870382935,
-    "sol": 1.9662666731980014,
-    "figr_heloc": 1.6462076938665293,
-    "trx": 1.4900875671329048,
-    "zec": 0.9583577281071555
+    "btc": 54.43333039806837,
+    "eth": 10.733850812033591,
+    "usdt": 9.267067923161353,
+    "usdc": 3.7727010208393743,
+    "bnb": 3.333380901352977,
+    "xrp": 2.5942086301901788,
+    "sol": 1.9688153651753197,
+    "figr_heloc": 1.6472510767301742,
+    "trx": 1.491517281381789,
+    "zec": 0.9598941925381429
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
-   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "description": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-   "pubDate": "Fri, 01 Jan 2027 08:05:30 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
-  },
-  {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "pubDate": "Fri, 01 Jan 2027 04:10:27 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "description": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "pubDate": "Fri, 01 Jan 2027 08:05:30 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
   },
   {
    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
