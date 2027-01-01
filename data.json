@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:30:49.104Z",
+ "generated_at": "2027-01-01T09:45:46.364Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25306.2,
+   "price": 25302.35,
    "prev": 25078.7,
-   "change": 227.5,
-   "changePct": 0.9071443097130235,
-   "ts": 1798795845000,
+   "change": 223.64999999999782,
+   "changePct": 0.8917926367794097,
+   "ts": 1798796741000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62880.95,
+   "price": 62852.5,
    "prev": 62653.4,
-   "change": 227.54999999999563,
-   "changePct": 0.3631885899248814,
-   "ts": 1798795845000,
+   "change": 199.09999999999854,
+   "changePct": 0.31778004066818166,
+   "ts": 1798796742000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1225,
+   "price": 1227.4,
    "prev": 1231,
-   "change": -6,
-   "changePct": -0.487408610885459,
-   "ts": 1798795845000,
+   "change": -3.599999999999909,
+   "changePct": -0.292445166531268,
+   "ts": 1798796741000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2504.1,
+   "price": 2503.5,
    "prev": 2518.9,
-   "change": -14.800000000000182,
-   "changePct": -0.5875580610584057,
-   "ts": 1798795844000,
+   "change": -15.400000000000091,
+   "changePct": -0.6113779824526615,
+   "ts": 1798796741000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798795711000,
+   "ts": 1798796653000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -212,11 +212,11 @@
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.63,
+   "price": 93.6375,
    "prev": 93.58,
-   "change": 0.04999999999999716,
-   "changePct": 0.053430220132503904,
-   "ts": 1798795842000,
+   "change": 0.05750000000000455,
+   "changePct": 0.06144475315238784,
+   "ts": 1798796730000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49477.92,
+   "price": 49481.3,
    "prev": 49322.438,
-   "change": 155.48199999999633,
-   "changePct": 0.315235836476689,
-   "ts": 1798795843000,
+   "change": 158.862000000001,
+   "changePct": 0.32208870129250505,
+   "ts": 1798796741000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1606.72,
+   "price": 1608.58,
    "prev": 1597.6152,
-   "change": 9.104800000000068,
-   "changePct": 0.5698994351080328,
-   "ts": 1798795843000,
+   "change": 10.964799999999968,
+   "changePct": 0.686322964378404,
+   "ts": 1798796736000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.32,
+   "price": 60.48,
    "prev": 59.759136,
-   "change": 0.5608640000000022,
-   "changePct": 0.9385410123734089,
-   "ts": 1798795839000,
+   "change": 0.7208639999999988,
+   "changePct": 1.2062825004698845,
+   "ts": 1798796740000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49477.92,
-    "price_change_percentage_24h": 0.315235836476689,
+    "current_price": 49481.3,
+    "price_change_percentage_24h": 0.32208870129250505,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1606.72,
-    "price_change_percentage_24h": 0.5698994351080328,
+    "current_price": 1608.58,
+    "price_change_percentage_24h": 0.686322964378404,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.32,
-    "price_change_percentage_24h": 0.9385410123734089,
+    "current_price": 60.48,
+    "price_change_percentage_24h": 1.2062825004698845,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.455414973634355,
-    "eth": 10.745919169200208,
-    "usdt": 9.252421082762293,
-    "usdc": 3.7670671426003897,
-    "bnb": 3.331521350178304,
-    "xrp": 2.596902890582391,
-    "sol": 1.9688333603003336,
-    "figr_heloc": 1.6442955042673921,
-    "trx": 1.4925432815925295,
-    "zec": 0.9594530474033343
+    "btc": 54.45615966932462,
+    "eth": 10.753481640403043,
+    "usdt": 9.24317339964405,
+    "usdc": 3.7629884330952725,
+    "bnb": 3.333070574137248,
+    "xrp": 2.600342602979966,
+    "sol": 1.9706609008860683,
+    "figr_heloc": 1.6422283964920463,
+    "trx": 1.4912052998359782,
+    "zec": 0.9580882674453937
    }
   }
  },
@@ -554,7 +554,7 @@
  },
  "news": [
   {
-   "title": "Warning people will struggle to pay as energy bills rise",
+   "title": "Energy bills rise for millions as higher prices kick in",
    "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
    "pubDate": "Fri, 01 Jan 2027 09:24:42 GMT",
    "source": "BBC Business",
