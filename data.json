@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:00:48.573Z",
+ "generated_at": "2027-01-01T08:15:47.871Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -9,7 +9,7 @@
    "prev": 7331.44,
    "change": -65.82999999999993,
    "changePct": -0.8979136431587782,
-   "ts": 1798752626000,
+   "ts": 1798750800000,
    "currency": "USD",
    "exchange": "SNP"
   },
@@ -23,11 +23,11 @@
    "exchange": "NIM"
   },
   "^DJI": {
-   "price": 49520.78,
+   "price": 49520.8,
    "prev": 49962.5,
-   "change": -441.72000000000116,
-   "changePct": -0.8841030773079832,
-   "ts": 1798752641000,
+   "change": -441.6999999999971,
+   "changePct": -0.8840630472854583,
+   "ts": 1798750800000,
    "currency": "USD",
    "exchange": "DJI"
   },
@@ -46,14 +46,14 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
    "price": 10960.29,
-   "prev": 10948.6,
-   "change": 11.69000000000051,
-   "changePct": 0.1067716420364294,
+   "prev": 10948.63,
+   "change": 11.660000000001673,
+   "changePct": 0.1064973425899101,
    "ts": 1798734481000,
    "currency": "GBP",
    "exchange": "FGI"
@@ -86,11 +86,11 @@
    "exchange": "HKG"
   },
   "000001.SS": {
-   "price": 3610.972,
+   "price": 3610.97,
    "prev": 3583.57,
-   "change": 27.402000000000044,
-   "changePct": 0.7646564738514956,
-   "ts": 1798700424000,
+   "change": 27.399999999999636,
+   "changePct": 0.7646006635840694,
+   "ts": 1798700400000,
    "currency": "CNY",
    "exchange": "SHH"
   },
@@ -104,38 +104,38 @@
    "exchange": "KSC"
   },
   "^NSEI": {
-   "price": 25320.4,
-   "prev": 25309.9,
-   "change": 10.5,
-   "changePct": 0.04148574273308073,
-   "ts": 1798790444000,
+   "price": 25264.3,
+   "prev": 25078.7,
+   "change": 185.59999999999854,
+   "changePct": 0.7400702588252124,
+   "ts": 1798791343000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "^NSEBANK": {
-   "price": 62891.3,
-   "prev": 62959.55,
-   "change": -68.25,
-   "changePct": -0.10840293490026531,
-   "ts": 1798790444000,
+   "price": 62736.35,
+   "prev": 62653.4,
+   "change": 82.94999999999709,
+   "changePct": 0.13239504959028098,
+   "ts": 1798791343000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "RELIANCE.NS": {
-   "price": 1222,
+   "price": 1220.3,
    "prev": 1231,
-   "change": -9,
-   "changePct": -0.7311129163281885,
-   "ts": 1798790444000,
+   "change": -10.700000000000045,
+   "changePct": -0.8692120227457389,
+   "ts": 1798791343000,
    "currency": "INR",
    "exchange": "NSI"
   },
   "TCS.NS": {
-   "price": 2502.8,
+   "price": 2498,
    "prev": 2518.9,
-   "change": -16.09999999999991,
-   "changePct": -0.6391678907459569,
-   "ts": 1798790444000,
+   "change": -20.90000000000009,
+   "changePct": -0.8297272619000392,
+   "ts": 1798791343000,
    "currency": "INR",
    "exchange": "NSI"
   },
@@ -198,25 +198,25 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798790203000,
+   "ts": 1798791152000,
    "currency": "JPY",
    "exchange": "CCY"
   },
   "DX-Y.NYB": {
-   "price": 107.447,
-   "prev": 107.44,
-   "change": 0.007000000000005002,
-   "changePct": 0.00651526433358619,
-   "ts": 1798758003000,
+   "price": 107.44,
+   "prev": 107,
+   "change": 0.4399999999999977,
+   "changePct": 0.4112149532710259,
+   "ts": 1798693140000,
    "currency": "USD",
    "exchange": "NYB"
   },
   "USDINR=X": {
-   "price": 93.655,
+   "price": 93.615,
    "prev": 93.58,
-   "change": 0.07500000000000284,
-   "changePct": 0.08014533019876346,
-   "ts": 1798790443000,
+   "change": 0.03499999999999659,
+   "changePct": 0.03740115409275122,
+   "ts": 1798791303000,
    "currency": "INR",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49352.17,
+   "price": 49328.06,
    "prev": 49322.438,
-   "change": 29.731999999996333,
-   "changePct": 0.060280880681519294,
-   "ts": 1798790442000,
+   "change": 5.621999999995751,
+   "changePct": 0.01139846331196311,
+   "ts": 1798791342000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1599.19,
+   "price": 1598.16,
    "prev": 1597.6152,
-   "change": 1.5748000000000957,
-   "changePct": 0.09857192144892561,
-   "ts": 1798790443000,
+   "change": 0.544800000000123,
+   "changePct": 0.03410082728307311,
+   "ts": 1798791342000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.13,
+   "price": 60.05,
    "prev": 59.759136,
-   "change": 0.3708640000000045,
-   "changePct": 0.6205979952588413,
-   "ts": 1798790441000,
+   "change": 0.2908639999999991,
+   "changePct": 0.4867272512105916,
+   "ts": 1798791345000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49352.17,
-    "price_change_percentage_24h": 0.060280880681519294,
+    "current_price": 49328.06,
+    "price_change_percentage_24h": 0.01139846331196311,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1599.19,
-    "price_change_percentage_24h": 0.09857192144892561,
+    "current_price": 1598.16,
+    "price_change_percentage_24h": 0.03410082728307311,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.13,
-    "price_change_percentage_24h": 0.6205979952588413,
+    "current_price": 60.05,
+    "price_change_percentage_24h": 0.4867272512105916,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.46567027645324,
-    "eth": 10.721897201718535,
-    "usdt": 9.264000062540985,
-    "usdc": 3.7717952233276613,
-    "bnb": 3.3342568008871276,
-    "xrp": 2.5926372286167942,
-    "sol": 1.9670897592660077,
-    "figr_heloc": 1.6459504028257446,
-    "trx": 1.4904509388232652,
-    "zec": 0.9545899488085821
+    "btc": 54.43994785275169,
+    "eth": 10.728727931663915,
+    "usdt": 9.265482009742072,
+    "usdc": 3.7725525532292035,
+    "bnb": 3.335138263060334,
+    "xrp": 2.5949074927402114,
+    "sol": 1.9682858926954654,
+    "figr_heloc": 1.6470387068054197,
+    "trx": 1.490834594029049,
+    "zec": 0.9571719401671228
    }
   }
  },
@@ -554,11 +554,25 @@
  },
  "news": [
   {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "description": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "pubDate": "Fri, 01 Jan 2027 08:05:30 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+  },
+  {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "pubDate": "Fri, 01 Jan 2027 04:10:27 GMT",
    "source": "BBC Business",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "description": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "pubDate": "Fri, 01 Jan 2027 05:01:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
   }
  ]
 }
