@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:45:47.315Z",
+ "generated_at": "2027-01-01T00:01:02.373Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -204,9 +204,9 @@
   },
   "DX-Y.NYB": {
    "price": 107.447,
-   "prev": 107,
-   "change": 0.44700000000000273,
-   "changePct": 0.4177570093457969,
+   "prev": 107.44,
+   "change": 0.007000000000005002,
+   "changePct": 0.00651526433358619,
    "ts": 1798758003000,
    "currency": "USD",
    "exchange": "NYB"
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49224.16,
+   "price": 49323.35,
    "prev": 49941.16,
-   "change": -717,
-   "changePct": -1.435689519426461,
-   "ts": 1798760741000,
+   "change": -617.810000000005,
+   "changePct": -1.237075790790612,
+   "ts": 1798761655000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1594.72,
+   "price": 1597.89,
    "prev": 1594.5442,
-   "change": 0.17579999999998108,
-   "changePct": 0.01102509419306038,
-   "ts": 1798760743000,
+   "change": 3.345800000000054,
+   "changePct": 0.20982798720788387,
+   "ts": 1798761655000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 59.59,
+   "price": 59.71,
    "prev": 60.36486,
-   "change": -0.7748599999999968,
-   "changePct": -1.2836275939346116,
-   "ts": 1798760740000,
+   "change": -0.6548599999999993,
+   "changePct": -1.084836442923912,
+   "ts": 1798761655000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49224.16,
-    "price_change_percentage_24h": -1.435689519426461,
+    "current_price": 49323.35,
+    "price_change_percentage_24h": -1.237075790790612,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1594.72,
-    "price_change_percentage_24h": 0.01102509419306038,
+    "current_price": 1597.89,
+    "price_change_percentage_24h": 0.20982798720788387,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 59.59,
-    "price_change_percentage_24h": -1.2836275939346116,
+    "current_price": 59.71,
+    "price_change_percentage_24h": -1.084836442923912,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.43064614942597,
-    "eth": 10.719669653473995,
-    "usdt": 9.303719302797074,
-    "usdc": 3.7843436255175473,
-    "bnb": 3.338539241225802,
-    "xrp": 2.5862881135234495,
-    "sol": 1.9556669804956943,
-    "figr_heloc": 1.6396994663568396,
-    "trx": 1.4951709883218,
-    "zec": 0.9498681336031878
+    "btc": 54.48359666431739,
+    "eth": 10.722501212879711,
+    "usdt": 9.278938093570941,
+    "usdc": 3.7785092188883076,
+    "bnb": 3.339387362266376,
+    "xrp": 2.582787940163872,
+    "sol": 1.9566172083169309,
+    "figr_heloc": 1.6370144904446347,
+    "trx": 1.4931969531700624,
+    "zec": 0.9482936363004325
    }
   }
  },
@@ -568,18 +568,18 @@
    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
   },
   {
-   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "description": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-   "pubDate": "Thu, 31 Dec 2026 21:18:13 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
-  },
-  {
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "description": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
    "pubDate": "Thu, 31 Dec 2026 20:07:56 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+  },
+  {
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "description": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "pubDate": "Thu, 31 Dec 2026 21:18:13 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
   }
  ]
 }
