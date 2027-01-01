@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:46:05.626Z",
+ "generated_at": "2027-01-01T14:00:50.096Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798811131000,
+   "ts": 1798811761000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49511.99,
+   "price": 49507.99,
    "prev": 49322.438,
-   "change": 189.55199999999604,
-   "changePct": 0.3843119028300994,
-   "ts": 1798811161000,
+   "change": 185.55199999999604,
+   "changePct": 0.3762020036397958,
+   "ts": 1798812044000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1622.96,
+   "price": 1621.14,
    "prev": 1597.6152,
-   "change": 25.344800000000077,
-   "changePct": 1.5864145508881038,
-   "ts": 1798811159000,
+   "change": 23.52480000000014,
+   "changePct": 1.4724947534299961,
+   "ts": 1798812044000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 61.1,
+   "price": 60.98,
    "prev": 59.759136,
-   "change": 1.3408640000000034,
-   "changePct": 2.2437807668437566,
-   "ts": 1798811158000,
+   "change": 1.2208639999999988,
+   "changePct": 2.042974650771388,
+   "ts": 1798812042000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49511.99,
-    "price_change_percentage_24h": 0.3843119028300994,
+    "current_price": 49507.99,
+    "price_change_percentage_24h": 0.3762020036397958,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1622.96,
-    "price_change_percentage_24h": 1.5864145508881038,
+    "current_price": 1621.14,
+    "price_change_percentage_24h": 1.4724947534299961,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 61.1,
-    "price_change_percentage_24h": 2.2437807668437566,
+    "current_price": 60.98,
+    "price_change_percentage_24h": 2.042974650771388,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.32943119851228,
-    "eth": 10.825213174262387,
-    "usdt": 9.22023311258933,
-    "usdc": 3.754549301610741,
-    "bnb": 3.333380216231626,
-    "xrp": 2.6083976834987626,
-    "sol": 1.984355234492497,
-    "figr_heloc": 1.6376080948520118,
-    "trx": 1.489384323874326,
-    "zec": 0.9531626825869827
+    "btc": 54.32309347629508,
+    "eth": 10.814092254040085,
+    "usdt": 9.222552112102802,
+    "usdc": 3.755338788658153,
+    "bnb": 3.332669465559346,
+    "xrp": 2.6106452814466508,
+    "sol": 1.9846488177760486,
+    "figr_heloc": 1.6396734667277324,
+    "trx": 1.488634667564929,
+    "zec": 0.9573170755748733
    }
   }
  },
@@ -553,6 +553,13 @@
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
+  {
+   "title": "How Should Your Child Empty A $2 Million IRA?",
+   "description": "",
+   "pubDate": "2027-01-01T13:31:45.000Z",
+   "source": "Trefis",
+   "link": "https://finance.yahoo.com/markets/options/articles/child-empty-2-million-ira-133145593.html"
+  },
   {
    "title": "Is Your Advisor Worth 1% A Year?",
    "description": "",
