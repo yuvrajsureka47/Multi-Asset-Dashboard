@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:45:46.159Z",
+ "generated_at": "2027-01-01T21:00:45.374Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798836331000,
+   "ts": 1798836961000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 48860.27,
+   "price": 48767.79,
    "prev": 49322.438,
-   "change": -462.1680000000051,
-   "changePct": -0.9370339722460701,
-   "ts": 1798836340000,
+   "change": -554.648000000001,
+   "changePct": -1.1245348415258811,
+   "ts": 1798837239000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1605.34,
+   "price": 1602.15,
    "prev": 1597.6152,
-   "change": 7.724799999999959,
-   "changePct": 0.4835206875848427,
-   "ts": 1798836340000,
+   "change": 4.534800000000132,
+   "changePct": 0.2838480755566254,
+   "ts": 1798837238000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.44,
+   "price": 60.4,
    "prev": 59.759136,
-   "change": 0.6808639999999997,
-   "changePct": 1.1393471284457657,
-   "ts": 1798836338000,
+   "change": 0.6408640000000005,
+   "changePct": 1.0724117564216467,
+   "ts": 1798837236000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 48860.27,
-    "price_change_percentage_24h": -0.9370339722460701,
+    "current_price": 48767.79,
+    "price_change_percentage_24h": -1.1245348415258811,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1605.34,
-    "price_change_percentage_24h": 0.4835206875848427,
+    "current_price": 1602.15,
+    "price_change_percentage_24h": 0.2838480755566254,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.44,
-    "price_change_percentage_24h": 1.1393471284457657,
+    "current_price": 60.4,
+    "price_change_percentage_24h": 1.0724117564216467,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.11503351860711,
-    "eth": 10.808324600785776,
-    "usdt": 9.297077445086565,
-    "usdc": 3.780923329774394,
-    "bnb": 3.3442462684836465,
-    "xrp": 2.6212933237026137,
-    "sol": 1.9857988044292871,
-    "figr_heloc": 1.666774436997897,
-    "trx": 1.4996312392497702,
-    "zec": 0.9631672884610775
+    "btc": 54.08442759546558,
+    "eth": 10.80232494540645,
+    "usdt": 9.315736267648017,
+    "usdc": 3.7881823819619034,
+    "bnb": 3.345978446137185,
+    "xrp": 2.621841674292585,
+    "sol": 1.9859931428107533,
+    "figr_heloc": 1.6695922521257913,
+    "trx": 1.5022510601454482,
+    "zec": 0.9626605072573932
    }
   }
  },
@@ -553,6 +553,13 @@
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "pubDate": "Fri, 01 Jan 2027 20:58:33 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+  },
   {
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
