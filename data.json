@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:01:01.962Z",
+ "generated_at": "2027-01-01T11:15:52.517Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798801063000,
+   "ts": 1798802011000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49537.01,
+   "price": 49565.45,
    "prev": 49322.438,
-   "change": 214.57200000000012,
-   "changePct": 0.4350393222654568,
-   "ts": 1798801257000,
+   "change": 243.01199999999517,
+   "changePct": 0.4927007055085054,
+   "ts": 1798802149000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1618.59,
+   "price": 1618.46,
    "prev": 1597.6152,
-   "change": 20.97479999999996,
-   "changePct": 1.3128818503980157,
-   "ts": 1798801253000,
+   "change": 20.844800000000077,
+   "changePct": 1.304744722008158,
+   "ts": 1798802148000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.93,
+   "price": 60.95,
    "prev": 59.759136,
-   "change": 1.1708640000000017,
-   "changePct": 1.9593054357412425,
-   "ts": 1798801257000,
+   "change": 1.1908640000000048,
+   "changePct": 1.992773121753308,
+   "ts": 1798802148000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49537.01,
-    "price_change_percentage_24h": 0.4350393222654568,
+    "current_price": 49565.45,
+    "price_change_percentage_24h": 0.4927007055085054,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1618.59,
-    "price_change_percentage_24h": 1.3128818503980157,
+    "current_price": 1618.46,
+    "price_change_percentage_24h": 1.304744722008158,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.93,
-    "price_change_percentage_24h": 1.9593054357412425,
+    "current_price": 60.95,
+    "price_change_percentage_24h": 1.992773121753308,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 55.27483359077587,
-    "eth": 10.978058280709531,
-    "usdt": 9.384984042628608,
-    "usdc": 3.820666845919232,
-    "bnb": 3.381383895664647,
-    "xrp": 2.6507528086920695,
-    "sol": 2.0147207433011864,
-    "trx": 1.5143024254870519,
-    "zec": 0.9773280829774881,
-    "hype": 0.9316695604793492
+    "btc": 55.303778410686235,
+    "eth": 10.966633767525005,
+    "usdt": 9.37233111001824,
+    "usdc": 3.81549316326162,
+    "bnb": 3.380887621159038,
+    "xrp": 2.6526057213404735,
+    "sol": 2.0153382692662696,
+    "trx": 1.5137245571118405,
+    "zec": 0.9757903950506831,
+    "hype": 0.9334781030637793
    }
   }
  },
@@ -566,13 +566,6 @@
    "pubDate": "Fri, 01 Jan 2027 08:05:30 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
-  },
-  {
-   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "description": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
-   "pubDate": "Fri, 01 Jan 2027 05:01:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
   }
  ]
 }
