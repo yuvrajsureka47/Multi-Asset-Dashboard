@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:30:46.583Z",
+ "generated_at": "2027-01-01T14:45:48.822Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798813651000,
+   "ts": 1798814594000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49091.23,
+   "price": 48885.48,
    "prev": 49322.438,
-   "change": -231.20799999999872,
-   "changePct": -0.4687683929979266,
-   "ts": 1798813841000,
+   "change": -436.9579999999987,
+   "changePct": -0.8859213325991686,
+   "ts": 1798814745000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1612.44,
+   "price": 1606.81,
    "prev": 1597.6152,
-   "change": 14.824800000000096,
-   "changePct": 0.9279330842620988,
-   "ts": 1798813840000,
+   "change": 9.194799999999987,
+   "changePct": 0.5755328316856265,
+   "ts": 1798814740000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.52,
+   "price": 60.42,
    "prev": 59.759136,
-   "change": 0.7608640000000051,
-   "changePct": 1.273217872494015,
-   "ts": 1798813843000,
+   "change": 0.6608640000000037,
+   "changePct": 1.1058794424337122,
+   "ts": 1798814744000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49091.23,
-    "price_change_percentage_24h": -0.4687683929979266,
+    "current_price": 48885.48,
+    "price_change_percentage_24h": -0.8859213325991686,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1612.44,
-    "price_change_percentage_24h": 0.9279330842620988,
+    "current_price": 1606.81,
+    "price_change_percentage_24h": 0.5755328316856265,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.52,
-    "price_change_percentage_24h": 1.273217872494015,
+    "current_price": 60.42,
+    "price_change_percentage_24h": 1.1058794424337122,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.2507645408719,
-    "eth": 10.817068242514962,
-    "usdt": 9.252530530942359,
-    "usdc": 3.7671866069342856,
-    "bnb": 3.3346789458415858,
-    "xrp": 2.607083543344853,
-    "sol": 1.986312466397941,
-    "figr_heloc": 1.646897314691198,
-    "trx": 1.4947564139033243,
-    "zec": 0.9534928322621323
+    "btc": 54.11793756200586,
+    "eth": 10.807894397761475,
+    "usdt": 9.31413605922234,
+    "usdc": 3.793568395453615,
+    "bnb": 3.341570054988126,
+    "xrp": 2.608002104157838,
+    "sol": 1.9816797338420682,
+    "figr_heloc": 1.6652283086913435,
+    "trx": 1.5041955729811485,
+    "zec": 0.9508388198852721
    }
   }
  },
@@ -561,18 +561,18 @@
    "link": "https://finance.yahoo.com/markets/options/articles/child-empty-2-million-ira-133145593.html"
   },
   {
-   "title": "Is Your Advisor Worth 1% A Year?",
-   "description": "",
-   "pubDate": "2027-01-01T13:15:34.000Z",
-   "source": "Trefis",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/advisor-worth-1-131534600.html"
-  },
-  {
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
    "pubDate": "Fri, 01 Jan 2027 11:00:01 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "title": "Is Your Advisor Worth 1% A Year?",
+   "description": "",
+   "pubDate": "2027-01-01T13:15:34.000Z",
+   "source": "Trefis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/advisor-worth-1-131534600.html"
   },
   {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
