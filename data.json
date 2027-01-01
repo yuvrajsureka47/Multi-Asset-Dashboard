@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:30:47.717Z",
+ "generated_at": "2027-01-01T16:45:47.653Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -198,7 +198,7 @@
    "prev": 162.75,
    "change": -0.19999999999998863,
    "changePct": -0.12288786482334171,
-   "ts": 1798820893000,
+   "ts": 1798821841000,
    "currency": "JPY",
    "exchange": "CCY"
   },
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 49091.81,
+   "price": 49009.65,
    "prev": 49322.438,
-   "change": -230.62800000000425,
-   "changePct": -0.4675924576153438,
-   "ts": 1798821045000,
+   "change": -312.78800000000047,
+   "changePct": -0.6341697869841724,
+   "ts": 1798821943000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1615.97,
+   "price": 1611.67,
    "prev": 1597.6152,
-   "change": 18.35480000000007,
-   "changePct": 1.1488874166945875,
-   "ts": 1798821036000,
+   "change": 14.054800000000114,
+   "changePct": 0.8797362468759758,
+   "ts": 1798821941000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 60.87,
+   "price": 60.57,
    "prev": 59.759136,
-   "change": 1.1108639999999994,
-   "changePct": 1.8589023777050584,
-   "ts": 1798821040000,
+   "change": 0.8108640000000022,
+   "changePct": 1.3568870875241608,
+   "ts": 1798821941000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 49091.81,
-    "price_change_percentage_24h": -0.4675924576153438,
+    "current_price": 49009.65,
+    "price_change_percentage_24h": -0.6341697869841724,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1615.97,
-    "price_change_percentage_24h": 1.1488874166945875,
+    "current_price": 1611.67,
+    "price_change_percentage_24h": 0.8797362468759758,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 60.87,
-    "price_change_percentage_24h": 1.8589023777050584,
+    "current_price": 60.57,
+    "price_change_percentage_24h": 1.3568870875241608,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.150463059823764,
-    "eth": 10.843882510997659,
-    "usdt": 9.25462479707832,
-    "usdc": 3.765167559412854,
-    "bnb": 3.339428111084271,
-    "xrp": 2.618394035416428,
-    "sol": 1.99135071328603,
-    "figr_heloc": 1.6465208350017115,
-    "trx": 1.4919085261527716,
-    "zec": 0.973110727431482
+    "btc": 54.15729109851153,
+    "eth": 10.819064875942377,
+    "usdt": 9.273388586960413,
+    "usdc": 3.7728251395407155,
+    "bnb": 3.3388514540415275,
+    "xrp": 2.618806041244367,
+    "sol": 1.9864020272625162,
+    "figr_heloc": 1.653349256457675,
+    "trx": 1.4938217341464939,
+    "zec": 0.9683128936273343
    }
   }
  },
@@ -566,13 +566,6 @@
    "pubDate": "2027-01-01T13:31:45.000Z",
    "source": "Trefis",
    "link": "https://finance.yahoo.com/markets/options/articles/child-empty-2-million-ira-133145593.html"
-  },
-  {
-   "title": "Energy bills rise for millions as price cap jumps by 26%",
-   "description": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-   "pubDate": "Fri, 01 Jan 2027 10:43:50 GMT",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Is Your Advisor Worth 1% A Year?",
