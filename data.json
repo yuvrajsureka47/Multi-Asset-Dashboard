@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:31:04.886Z",
+ "generated_at": "2027-01-02T07:45:49.950Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "EUR",
+   "currency": "USD",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46909.63,
+   "price": 46798.22,
    "prev": 47337.44,
-   "change": -427.81000000000495,
-   "changePct": -0.9037455341902834,
-   "ts": 1798875059000,
+   "change": -539.2200000000012,
+   "changePct": -1.1390983542836308,
+   "ts": 1798875946000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1525.5,
+   "price": 1521.67,
    "prev": 1548.7233,
-   "change": -23.22330000000011,
-   "changePct": -1.4995125339691155,
-   "ts": 1798875058000,
+   "change": -27.053300000000036,
+   "changePct": -1.7468130039755991,
+   "ts": 1798875943000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 57.45,
+   "price": 57.36,
    "prev": 58.56979,
-   "change": -1.1197899999999947,
-   "changePct": -1.9118900716563858,
-   "ts": 1798875060000,
+   "change": -1.2097899999999981,
+   "changePct": -2.065552907053275,
+   "ts": 1798875947000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46909.63,
-    "price_change_percentage_24h": -0.9037455341902834,
+    "current_price": 46798.22,
+    "price_change_percentage_24h": -1.1390983542836308,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1525.5,
-    "price_change_percentage_24h": -1.4995125339691155,
+    "current_price": 1521.67,
+    "price_change_percentage_24h": -1.7468130039755991,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 57.45,
-    "price_change_percentage_24h": -1.9118900716563858,
+    "current_price": 57.36,
+    "price_change_percentage_24h": -2.065552907053275,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.74894758310109,
-    "eth": 10.829237808402949,
-    "usdt": 9.797226443802394,
-    "usdc": 3.981275891755935,
-    "bnb": 3.404776047203337,
-    "xrp": 2.6524885823198687,
-    "sol": 1.9903954886952506,
-    "trx": 1.5599383956306296,
-    "hype": 0.9296540046128574,
-    "zec": 0.8969054700709825
+    "btc": 54.72928190194503,
+    "eth": 10.823043216053147,
+    "usdt": 9.825493950581945,
+    "usdc": 3.992155983355991,
+    "bnb": 3.406720544653436,
+    "xrp": 2.6541661747016527,
+    "sol": 1.9891146775324042,
+    "trx": 1.5601102390799269,
+    "hype": 0.9263882709606654,
+    "zec": 0.8890328067343835
    }
   }
  },
@@ -556,7 +556,7 @@
   {
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "pubDate": "Sat, 02 Jan 2027 07:11:40 GMT",
+   "pubDate": "Sat, 02 Jan 2027 07:45:15 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
   }
