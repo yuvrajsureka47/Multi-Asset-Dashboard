@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:15:46.247Z",
+ "generated_at": "2027-01-02T09:30:46.101Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46944.8,
+   "price": 46946.83,
    "prev": 47337.44,
-   "change": -392.6399999999994,
-   "changePct": -0.8294491632838604,
-   "ts": 1798881343000,
+   "change": -390.6100000000006,
+   "changePct": -0.8251608029500552,
+   "ts": 1798882242000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1524.64,
+   "price": 1524.19,
    "prev": 1548.7233,
-   "change": -24.08330000000001,
-   "changePct": -1.5550421434222632,
-   "ts": 1798881340000,
+   "change": -24.533300000000054,
+   "changePct": -1.5840983344151955,
+   "ts": 1798882235000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 57.55,
+   "price": 57.49,
    "prev": 58.56979,
-   "change": -1.0197900000000004,
-   "changePct": -1.7411535878820814,
-   "ts": 1798881342000,
+   "change": -1.0797899999999956,
+   "changePct": -1.843595478146662,
+   "ts": 1798882233000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46944.8,
-    "price_change_percentage_24h": -0.8294491632838604,
+    "current_price": 46946.83,
+    "price_change_percentage_24h": -0.8251608029500552,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1524.64,
-    "price_change_percentage_24h": -1.5550421434222632,
+    "current_price": 1524.19,
+    "price_change_percentage_24h": -1.5840983344151955,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 57.55,
-    "price_change_percentage_24h": -1.7411535878820814,
+    "current_price": 57.49,
+    "price_change_percentage_24h": -1.843595478146662,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.77996086758725,
-    "eth": 10.820733045816121,
-    "usdt": 9.796037578904295,
-    "usdc": 3.980654159382645,
-    "bnb": 3.4060562287523,
-    "xrp": 2.651439343612491,
-    "sol": 1.991049029892448,
-    "trx": 1.5557745536412826,
-    "hype": 0.9224054683404426,
-    "zec": 0.9000079109225521
+    "btc": 54.77726926621064,
+    "eth": 10.818872498778816,
+    "usdt": 9.796093148664955,
+    "usdc": 3.9804789032377332,
+    "bnb": 3.4055121442316287,
+    "xrp": 2.6553705857643424,
+    "sol": 1.9928106534706256,
+    "trx": 1.5559175506587901,
+    "hype": 0.9173096234260186,
+    "zec": 0.9033481340696935
    }
   }
  },
@@ -554,18 +554,18 @@
  },
  "news": [
   {
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "pubDate": "Sat, 02 Jan 2027 09:28:20 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+  },
+  {
    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
    "description": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
    "pubDate": "Sat, 02 Jan 2027 08:56:20 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
-  },
-  {
-   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "pubDate": "Sat, 02 Jan 2027 08:16:55 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
   }
  ]
 }
