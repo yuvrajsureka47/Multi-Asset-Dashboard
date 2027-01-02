@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:30:46.094Z",
+ "generated_at": "2027-01-02T10:45:46.579Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47182.23,
+   "price": 47096.87,
    "prev": 47337.44,
-   "change": -155.20999999999913,
-   "changePct": -0.32788000365038567,
-   "ts": 1798885842000,
+   "change": -240.5699999999997,
+   "changePct": -0.5082023869478359,
+   "ts": 1798886740000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1527.01,
+   "price": 1524.73,
    "prev": 1548.7233,
-   "change": -21.713300000000118,
-   "changePct": -1.4020128708595083,
-   "ts": 1798885840000,
+   "change": -23.99330000000009,
+   "changePct": -1.5492309052236826,
+   "ts": 1798886740000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 57.66,
+   "price": 57.55,
    "prev": 58.56979,
-   "change": -0.909790000000001,
-   "changePct": -1.5533434557303363,
-   "ts": 1798885839000,
+   "change": -1.0197900000000004,
+   "changePct": -1.7411535878820814,
+   "ts": 1798886738000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47182.23,
-    "price_change_percentage_24h": -0.32788000365038567,
+    "current_price": 47096.87,
+    "price_change_percentage_24h": -0.5082023869478359,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1527.01,
-    "price_change_percentage_24h": -1.4020128708595083,
+    "current_price": 1524.73,
+    "price_change_percentage_24h": -1.5492309052236826,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 57.66,
-    "price_change_percentage_24h": -1.5533434557303363,
+    "current_price": 57.55,
+    "price_change_percentage_24h": -1.7411535878820814,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.85315547600456,
-    "eth": 10.800425776447225,
-    "usdt": 9.775052994337237,
-    "usdc": 3.972087479010374,
-    "bnb": 3.4106058151251584,
-    "xrp": 2.652952007827042,
-    "sol": 1.9877905339194955,
-    "trx": 1.5543686862489507,
-    "hype": 0.917563451437807,
-    "zec": 0.8991088238483786
+    "btc": 54.83390739403381,
+    "eth": 10.793334857134354,
+    "usdt": 9.778598273298805,
+    "usdc": 3.9742938731309305,
+    "bnb": 3.4168498435404517,
+    "xrp": 2.6546086096736228,
+    "sol": 1.98836389294198,
+    "trx": 1.556476175262987,
+    "hype": 0.9193092082645852,
+    "zec": 0.900537050516137
    }
   }
  },
@@ -554,18 +554,32 @@
  },
  "news": [
   {
-   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "pubDate": "Sat, 02 Jan 2027 10:10:17 GMT",
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "description": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+   "pubDate": "Sat, 02 Jan 2027 10:28:23 GMT",
    "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+   "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
   },
   {
    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
    "description": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
-   "pubDate": "Sat, 02 Jan 2027 08:56:20 GMT",
+   "pubDate": "Sat, 02 Jan 2027 10:42:00 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+  },
+  {
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "pubDate": "Sat, 02 Jan 2027 10:35:50 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+  },
+  {
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "description": "AI startups are hiring for industry know-how, not just engineering skills.",
+   "pubDate": "Sat, 02 Jan 2027 05:01:01 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
   }
  ]
 }
