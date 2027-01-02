@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:30:46.101Z",
+ "generated_at": "2027-01-02T09:45:47.220Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,20 +419,20 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46946.83,
+   "price": 46981.41,
    "prev": 47337.44,
-   "change": -390.6100000000006,
-   "changePct": -0.8251608029500552,
-   "ts": 1798882242000,
+   "change": -356.02999999999884,
+   "changePct": -0.752110802781052,
+   "ts": 1798883141000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1524.19,
+   "price": 1524.41,
    "prev": 1548.7233,
-   "change": -24.533300000000054,
-   "changePct": -1.5840983344151955,
-   "ts": 1798882235000,
+   "change": -24.313300000000027,
+   "changePct": -1.569893085485317,
+   "ts": 1798883135000,
    "currency": "USD",
    "exchange": "CCC"
   },
@@ -441,7 +441,7 @@
    "prev": 58.56979,
    "change": -1.0797899999999956,
    "changePct": -1.843595478146662,
-   "ts": 1798882233000,
+   "ts": 1798883141000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,15 +451,15 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46946.83,
-    "price_change_percentage_24h": -0.8251608029500552,
+    "current_price": 46981.41,
+    "price_change_percentage_24h": -0.752110802781052,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1524.19,
-    "price_change_percentage_24h": -1.5840983344151955,
+    "current_price": 1524.41,
+    "price_change_percentage_24h": -1.569893085485317,
     "total_volume": null
    },
    {
@@ -472,16 +472,16 @@
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.77726926621064,
-    "eth": 10.818872498778816,
-    "usdt": 9.796093148664955,
-    "usdc": 3.9804789032377332,
-    "bnb": 3.4055121442316287,
-    "xrp": 2.6553705857643424,
-    "sol": 1.9928106534706256,
-    "trx": 1.5559175506587901,
-    "hype": 0.9173096234260186,
-    "zec": 0.9033481340696935
+    "btc": 54.81013494590067,
+    "eth": 10.80894657694679,
+    "usdt": 9.793264372690738,
+    "usdc": 3.979352705058245,
+    "bnb": 3.4078105299440278,
+    "xrp": 2.6528057487516308,
+    "sol": 1.9894648157171606,
+    "trx": 1.5537725788141685,
+    "hype": 0.9168669301682522,
+    "zec": 0.8953413559288084
    }
   }
  },
@@ -556,7 +556,7 @@
   {
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "pubDate": "Sat, 02 Jan 2027 09:28:20 GMT",
+   "pubDate": "Sat, 02 Jan 2027 09:37:55 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
   },
