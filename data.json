@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:15:44.929Z",
+ "generated_at": "2027-01-02T11:30:44.937Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -46,7 +46,7 @@
    "change": 3.930000000000291,
    "changePct": 0.062411861112174456,
    "ts": 1798736400000,
-   "currency": "USD",
+   "currency": "EUR",
    "exchange": "ZRH"
   },
   "^FTSE": {
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47104.21,
+   "price": 47184.01,
    "prev": 47337.44,
-   "change": -233.2300000000032,
-   "changePct": -0.492696689977327,
-   "ts": 1798888538000,
+   "change": -153.4300000000003,
+   "changePct": -0.32411976651039914,
+   "ts": 1798889441000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1526.13,
+   "price": 1531.45,
    "prev": 1548.7233,
-   "change": -22.5933,
-   "changePct": -1.4588338665790073,
-   "ts": 1798888540000,
+   "change": -17.273300000000063,
+   "changePct": -1.1153251197292675,
+   "ts": 1798889442000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 57.63,
+   "price": 57.73,
    "prev": 58.56979,
-   "change": -0.939789999999995,
-   "changePct": -1.6045644008626205,
-   "ts": 1798888536000,
+   "change": -0.8397900000000007,
+   "changePct": -1.433827917088316,
+   "ts": 1798889441000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47104.21,
-    "price_change_percentage_24h": -0.492696689977327,
+    "current_price": 47184.01,
+    "price_change_percentage_24h": -0.32411976651039914,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1526.13,
-    "price_change_percentage_24h": -1.4588338665790073,
+    "current_price": 1531.45,
+    "price_change_percentage_24h": -1.1153251197292675,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 57.63,
-    "price_change_percentage_24h": -1.6045644008626205,
+    "current_price": 57.73,
+    "price_change_percentage_24h": -1.433827917088316,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.83565026696039,
-    "eth": 10.800204424483214,
-    "usdt": 9.769346663620993,
-    "usdc": 3.970641076816956,
-    "bnb": 3.4163627013450486,
-    "xrp": 2.6534162989717403,
-    "sol": 1.990012821875346,
-    "trx": 1.5557135093958376,
-    "hype": 0.9234140922304399,
-    "zec": 0.9025743741333353
+    "btc": 54.830204501876686,
+    "eth": 10.804586744604348,
+    "usdt": 9.769271209267243,
+    "usdc": 3.9704905033030724,
+    "bnb": 3.4174845236765234,
+    "xrp": 2.6525542184603492,
+    "sol": 1.9909697754598488,
+    "trx": 1.5547912555814263,
+    "hype": 0.9243521558298573,
+    "zec": 0.9035764410749325
    }
   }
  },
@@ -561,18 +561,18 @@
    "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
   },
   {
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "pubDate": "Sat, 02 Jan 2027 11:23:56 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+  },
+  {
    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
    "description": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
    "pubDate": "Sat, 02 Jan 2027 10:42:00 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
-  },
-  {
-   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "pubDate": "Sat, 02 Jan 2027 10:35:50 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
   }
  ]
 }
