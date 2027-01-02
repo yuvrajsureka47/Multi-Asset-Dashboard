@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:00:49.451Z",
+ "generated_at": "2027-01-02T11:15:44.929Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 47140.78,
+   "price": 47104.21,
    "prev": 47337.44,
-   "change": -196.6600000000035,
-   "changePct": -0.4154428291855315,
-   "ts": 1798887644000,
+   "change": -233.2300000000032,
+   "changePct": -0.492696689977327,
+   "ts": 1798888538000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1526.1,
+   "price": 1526.13,
    "prev": 1548.7233,
-   "change": -22.6233000000002,
-   "changePct": -1.4607709459785487,
-   "ts": 1798887645000,
+   "change": -22.5933,
+   "changePct": -1.4588338665790073,
+   "ts": 1798888540000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 57.64,
+   "price": 57.63,
    "prev": 58.56979,
-   "change": -0.929789999999997,
-   "changePct": -1.5874907524851927,
-   "ts": 1798887647000,
+   "change": -0.939789999999995,
+   "changePct": -1.6045644008626205,
+   "ts": 1798888536000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 47140.78,
-    "price_change_percentage_24h": -0.4154428291855315,
+    "current_price": 47104.21,
+    "price_change_percentage_24h": -0.492696689977327,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1526.1,
-    "price_change_percentage_24h": -1.4607709459785487,
+    "current_price": 1526.13,
+    "price_change_percentage_24h": -1.4588338665790073,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 57.64,
-    "price_change_percentage_24h": -1.5874907524851927,
+    "current_price": 57.63,
+    "price_change_percentage_24h": -1.6045644008626205,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.83960117924129,
-    "eth": 10.788509851228492,
-    "usdt": 9.782660967275977,
-    "usdc": 3.9760430682389902,
-    "bnb": 3.41608917128532,
-    "xrp": 2.6554311242729494,
-    "sol": 1.9875665504296207,
-    "trx": 1.5556836036281327,
-    "hype": 0.9184115373571291,
-    "zec": 0.8954753957507585
+    "btc": 54.83565026696039,
+    "eth": 10.800204424483214,
+    "usdt": 9.769346663620993,
+    "usdc": 3.970641076816956,
+    "bnb": 3.4163627013450486,
+    "xrp": 2.6534162989717403,
+    "sol": 1.990012821875346,
+    "trx": 1.5557135093958376,
+    "hype": 0.9234140922304399,
+    "zec": 0.9025743741333353
    }
   }
  },
@@ -573,13 +573,6 @@
    "pubDate": "Sat, 02 Jan 2027 10:35:50 GMT",
    "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
-  },
-  {
-   "title": "Domain experts: How industry experience can help you land your dream AI job",
-   "description": "AI startups are hiring for industry know-how, not just engineering skills.",
-   "pubDate": "Sat, 02 Jan 2027 05:01:01 GMT",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
   }
  ]
 }
