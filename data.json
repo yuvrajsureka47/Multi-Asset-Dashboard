@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:45:45.468Z",
+ "generated_at": "2027-01-02T09:00:45.110Z",
  "source": "Yahoo Finance chart API + CoinGecko dominance + RSS (all fetched server-side)",
  "count": 49,
  "failed": [],
@@ -419,29 +419,29 @@
    "exchange": "PNK"
   },
   "BTC-USD": {
-   "price": 46795.46,
+   "price": 46892.03,
    "prev": 47337.44,
-   "change": -541.9800000000032,
-   "changePct": -1.1449288343433932,
-   "ts": 1798879540000,
+   "change": -445.4100000000035,
+   "changePct": -0.9409254070351153,
+   "ts": 1798880438000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "ETH-USD": {
-   "price": 1519.96,
+   "price": 1521.71,
    "prev": 1548.7233,
-   "change": -28.763300000000072,
-   "changePct": -1.8572265297487338,
-   "ts": 1798879540000,
+   "change": -27.013300000000072,
+   "changePct": -1.7442302314428968,
+   "ts": 1798880440000,
    "currency": "USD",
    "exchange": "CCC"
   },
   "SOL-USD": {
-   "price": 57.31,
+   "price": 57.38,
    "prev": 58.56979,
-   "change": -1.2597899999999953,
-   "changePct": -2.150921148940427,
-   "ts": 1798879536000,
+   "change": -1.189789999999995,
+   "changePct": -2.031405610298407,
+   "ts": 1798880440000,
    "currency": "USD",
    "exchange": "CCC"
   }
@@ -451,37 +451,37 @@
    {
     "id": "bitcoin",
     "name": "Bitcoin",
-    "current_price": 46795.46,
-    "price_change_percentage_24h": -1.1449288343433932,
+    "current_price": 46892.03,
+    "price_change_percentage_24h": -0.9409254070351153,
     "total_volume": null
    },
    {
     "id": "ethereum",
     "name": "Ethereum",
-    "current_price": 1519.96,
-    "price_change_percentage_24h": -1.8572265297487338,
+    "current_price": 1521.71,
+    "price_change_percentage_24h": -1.7442302314428968,
     "total_volume": null
    },
    {
     "id": "solana",
     "name": "Solana",
-    "current_price": 57.31,
-    "price_change_percentage_24h": -2.150921148940427,
+    "current_price": 57.38,
+    "price_change_percentage_24h": -2.031405610298407,
     "total_volume": null
    }
   ],
   "global": {
    "market_cap_percentage": {
-    "btc": 54.76703891114843,
-    "eth": 10.820018210944877,
-    "usdt": 9.823809334033262,
-    "usdc": 3.99180838761002,
-    "bnb": 3.401656865913206,
-    "xrp": 2.650501439478475,
-    "sol": 1.989764599844404,
-    "trx": 1.5594519229933053,
-    "hype": 0.9198310347552302,
-    "zec": 0.8814084167982263
+    "btc": 54.75052566723373,
+    "eth": 10.809118610180054,
+    "usdt": 9.83090181553392,
+    "usdc": 3.9946772953112517,
+    "bnb": 3.405785923111863,
+    "xrp": 2.6533160622533836,
+    "sol": 1.9908872264479323,
+    "trx": 1.5602922807525343,
+    "hype": 0.920221620146863,
+    "zec": 0.8808442419905894
    }
   }
  },
@@ -553,6 +553,13 @@
   "note": "Each factor is the average percentile of its own inputs over their trailing two years."
  },
  "news": [
+  {
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "description": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+   "pubDate": "Sat, 02 Jan 2027 08:56:20 GMT",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+  },
   {
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
